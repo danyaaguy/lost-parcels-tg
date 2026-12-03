@@ -1,12 +1,12 @@
-import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,k as P,H as ot,J as tt,K as Q,M as st,U as W,N as at,f as nt,r as ct,I as dt,O as ht}from"./bootstrapGame-DBZdhmET.js";import"./index-8xEW5gCp.js";const q=[{id:"garage",x:84,y:336,districtTint:"#F9ECDA",labelAlign:"left"},{id:"pickup",x:268,y:286,districtTint:"#EBF5FB",labelAlign:"right"},{id:"customs",x:80,y:176,districtTint:"#EEF0FA",labelAlign:"left"},{id:"auction_house",x:278,y:134,districtTint:"#F9ECF2",labelAlign:"right"},{id:"secret_vault",x:168,y:64,districtTint:"#E8F6EE",labelAlign:"center"}],j=["M 84 336 C 122 340, 154 370, 175 322 S 198 284, 268 286","M 268 286 C 244 270, 225 255, 211 232 S 174 174, 80 176","M 80 176 C 106 134, 128 134, 158 148 S 198 132, 278 134","M 278 134 C 280 88, 236 64, 168 64"],t="#2B1B12",J="#2B1B12";function pt(h){if(h<=0)return"";let y=j[0];for(let p=1;p<Math.min(h,j.length);p++)y+=" "+j[p].replace(/^M\s+[\d.-]+\s+[\d.-]+\s+/,"");return y}function d(h,y,p=1,i="round"){return i==="pine"?`
-      <g transform="translate(${h}, ${y}) scale(${p})">
+import{b as $,o as Z,l as w,n as et,L as ht,u as H,t as m,s as O,G as pt,a as kt,k as U,H as ft,J as st,K as X,M as yt,U as J,N as gt,f as ut,r as xt,I as $t,O as wt}from"./bootstrapGame-B12dxmPX.js";import"./index-Cfju39pt.js";const j=[{id:"garage",x:84,y:336,districtTint:"#F9ECDA",labelAlign:"left"},{id:"pickup",x:268,y:286,districtTint:"#EBF5FB",labelAlign:"right"},{id:"customs",x:80,y:176,districtTint:"#EEF0FA",labelAlign:"left"},{id:"auction_house",x:278,y:134,districtTint:"#F9ECF2",labelAlign:"right"},{id:"secret_vault",x:168,y:64,districtTint:"#E8F6EE",labelAlign:"center"}],z=["M 84 336 C 122 340, 154 370, 175 322 S 198 284, 268 286","M 268 286 C 244 270, 225 255, 211 232 S 174 174, 80 176","M 80 176 C 106 134, 128 134, 158 148 S 198 132, 278 134","M 278 134 C 280 88, 236 64, 168 64"],t="#2B1B12",ot="#2B1B12";function mt(c){if(c<=0)return"";let y=z[0];for(let p=1;p<Math.min(c,z.length);p++)y+=" "+z[p].replace(/^M\s+[\d.-]+\s+[\d.-]+\s+/,"");return y}function h(c,y,p=1,i="round"){return i==="pine"?`
+      <g transform="translate(${c}, ${y}) scale(${p})">
         <ellipse cx="0" cy="4.5" rx="7" ry="2.6" fill="rgba(32, 68, 46, 0.2)"/>
         <rect x="-1.6" y="0" width="3.2" height="5" rx="1" fill="#7D5838"/>
         <polygon points="0,-13 7.5,-2 -7.5,-2" fill="#3D7D5C" stroke="#285940" stroke-width="1.2" stroke-linejoin="round"/>
         <polygon points="0,-19 6,-8 -6,-8" fill="#509973" stroke="#285940" stroke-width="1.2" stroke-linejoin="round"/>
       </g>
     `:`
-    <g transform="translate(${h}, ${y}) scale(${p})">
+    <g transform="translate(${c}, ${y}) scale(${p})">
       <ellipse cx="0" cy="5.5" rx="8.5" ry="3" fill="rgba(46, 84, 38, 0.18)"/>
       <rect x="-1.8" y="0" width="3.6" height="5.5" rx="1" fill="#8C623E"/>
       <circle cx="-4" cy="-3.5" r="5.6" fill="#75B85B" stroke="#4D8538" stroke-width="1.2"/>
@@ -14,31 +14,31 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
       <circle cx="0" cy="-7" r="6.2" fill="#88CC6B" stroke="#4D8538" stroke-width="1.2"/>
       <circle cx="-1.5" cy="-8.8" r="2.1" fill="#B5E693" opacity="0.7"/>
     </g>
-  `}function z(h,y,p=1){return`
-    <g transform="translate(${h}, ${y}) scale(${p})">
+  `}function tt(c,y,p=1){return`
+    <g transform="translate(${c}, ${y}) scale(${p})">
       <ellipse cx="0" cy="3.2" rx="7.5" ry="2.4" fill="rgba(46, 84, 38, 0.16)"/>
       <circle cx="-3.6" cy="0.5" r="3.8" fill="#6BB352" stroke="#487D36" stroke-width="1.1"/>
       <circle cx="3.8" cy="0.8" r="3.4" fill="#61A44A" stroke="#487D36" stroke-width="1.1"/>
       <circle cx="0" cy="-1.6" r="4.4" fill="#82C964" stroke="#487D36" stroke-width="1.1"/>
       <circle cx="-1.2" cy="-2.8" r="1.4" fill="#B8EA98" opacity="0.72"/>
     </g>
-  `}function U(h,y,p,i="#FFF8E8"){return`
-    <g transform="translate(${h}, ${y})">
+  `}function q(c,y,p,i="#FFF8E8"){return`
+    <g transform="translate(${c}, ${y})">
       <ellipse cx="0" cy="8.5" rx="13" ry="4" fill="rgba(72, 54, 34, 0.14)"/>
       <rect x="-10" y="-2" width="20" height="10" rx="2" fill="${i}" stroke="#9B8265" stroke-width="1.3"/>
       <polygon points="-12,-1.5 0,-10 12,-1.5" fill="${p}" stroke="#875940" stroke-width="1.3" stroke-linejoin="round"/>
       <rect x="-6.5" y="1" width="4" height="4" rx="0.8" fill="#BAE6FD" stroke="#8C7A66" stroke-width="0.9"/>
       <rect x="2" y="2" width="4.2" height="6" rx="0.8" fill="#C99663" stroke="#8C7A66" stroke-width="0.9"/>
     </g>
-  `}function V(h,y,p,i=22,f=10){return`
-    <g transform="translate(${h}, ${y})">
+  `}function _(c,y,p,i=22,f=10){return`
+    <g transform="translate(${c}, ${y})">
       <rect x="1.5" y="2" width="${i}" height="${f}" rx="2" fill="rgba(43, 55, 72, 0.18)"/>
       <rect x="0" y="0" width="${i}" height="${f}" rx="2" fill="${p}" stroke="#52627A" stroke-width="1.2"/>
       <line x1="${i*.28}" y1="1.5" x2="${i*.28}" y2="${f-1.5}" stroke="rgba(255,255,255,0.34)" stroke-width="1.1"/>
       <line x1="${i*.54}" y1="1.5" x2="${i*.54}" y2="${f-1.5}" stroke="rgba(255,255,255,0.34)" stroke-width="1.1"/>
       <line x1="${i*.78}" y1="1.5" x2="${i*.78}" y2="${f-1.5}" stroke="rgba(255,255,255,0.34)" stroke-width="1.1"/>
     </g>
-  `}function kt(h,y){const p=y?'opacity="0.74" filter="saturate(0.32)"':"";let i="";switch(h){case"garage":i=`
+  `}function Ft(c,y){const p=y?'opacity="0.74" filter="saturate(0.32)"':"";let i="";switch(c){case"garage":i=`
         <ellipse cx="0" cy="20" rx="25" ry="4.5" fill="rgba(43,27,18,0.18)"/>
         <!-- Brick chimney behind right roof slope -->
         <rect x="10" y="-21" width="7" height="13" rx="1.8" fill="#D97136" stroke="${t}" stroke-width="1.9"/>
@@ -245,9 +245,9 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
         <circle cx="-0.7" cy="3.2" r="0.8" fill="#FFFDF6"/>
         <!-- Armored base step -->
         <rect x="-28" y="16.8" width="56" height="3.8" rx="1.6" fill="#3A4743" stroke="${t}" stroke-width="1.8"/>
-      `;break}return`<g ${p}>${i}</g>`}function ft(h,y,p){let i=x.data.currentLocation;const f=new Set(x.data.unlockedLocations),M=x.data.currentLocation;let D=0;for(;D+1<q.length&&f.has(q[D].id)&&f.has(q[D+1].id);)D++;const L=pt(D),r=Math.max(6,D*3.4),o=e=>f.has(q[e].id)&&f.has(q[e+1].id),s=j.map((e,n)=>{const l=o(n);return`
+      `;break}return`<g ${p}>${i}</g>`}function bt(c,y,p){let i=$.data.currentLocation;const f=new Set($.data.unlockedLocations),T=$.data.currentLocation;let B=0;for(;B+1<j.length&&f.has(j[B].id)&&f.has(j[B+1].id);)B++;const S=mt(B),r=Math.max(6,B*3.4),o=e=>f.has(j[e].id)&&f.has(j[e+1].id),s=z.map((e,n)=>{const l=o(n);return`
       <path d="${e}" fill="none" stroke="${l?"rgba(54, 72, 34, 0.22)":"rgba(72, 58, 36, 0.14)"}" stroke-width="${l?17:13}" stroke-linecap="round" stroke-linejoin="round" transform="translate(0, ${l?2.6:1.8})"/>
-    `}).join("")+j.map((e,n)=>o(n)?`
+    `}).join("")+z.map((e,n)=>o(n)?`
         <!-- 3D Raised Embankment Ledge -->
         <path d="${e}" fill="none" stroke="${t}" stroke-width="13.8" stroke-linecap="round" transform="translate(0, 1.9)"/>
         <!-- Crisp Ink Outer Outline -->
@@ -274,7 +274,7 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
           <path d="${e}" fill="none" stroke="#E8DAB9" stroke-width="6.8" stroke-linecap="round"/>
           <path d="${e}" fill="none" stroke="#F5EDD8" stroke-width="3" stroke-linecap="round" opacity="0.72" transform="translate(0, -0.8)"/>
           <path d="${e}" fill="none" stroke="#B59E7C" stroke-width="1.7" stroke-dasharray="4 6" stroke-linecap="round" opacity="0.78"/>
-        `).join(""),c=L?`
+        `).join(""),d=S?`
         <g class="map-courier-van" pointer-events="none">
           <animateMotion dur="${r.toFixed(1)}s" repeatCount="indefinite" rotate="auto">
             <mpath href="#unlockedRouteMotion"/>
@@ -285,7 +285,7 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
           <rect x="-5.5" y="-3.2" width="7.2" height="6.4" rx="1.4" fill="#FFE44D"/>
           <rect x="2.6" y="-3" width="3" height="6" rx="1" fill="#38BDF8" stroke="${t}" stroke-width="1"/>
         </g>
-      `:"",a=q.map(e=>{const n=O(e.id),l=f.has(e.id),F=M===e.id,u=i===e.id,m=!l&&x.canUnlockLocation(e.id)&&x.data.money>=n.unlockCost,C=F?"url(#npGradActive)":l?"url(#npGradUnlocked)":m?"url(#npGradGold)":"url(#npGradLocked)",B=F?"#0D8238":l?"#E6D4B4":m?"#C77406":"#D5C3A3",G=F?"#FFFDF6":l||m?J:"#7A604E",H=F?`
+      `:"",a=j.map(e=>{const n=Z(e.id),l=f.has(e.id),F=T===e.id,g=i===e.id,x=!l&&$.canUnlockLocation(e.id)&&$.data.money>=n.unlockCost,A=F?"url(#npGradActive)":l?"url(#npGradUnlocked)":x?"url(#npGradGold)":"url(#npGradLocked)",L=F?"#0D8238":l?"#E6D4B4":x?"#C77406":"#D5C3A3",P=F?"#FFFDF6":l||x?ot:"#7A604E",N=F?`
           <g transform="translate(27, -21)">
             <ellipse cx="0" cy="14" rx="5.5" ry="2" fill="rgba(43,27,18,0.22)"/>
             <g class="map-pin-bob">
@@ -297,27 +297,27 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
           </g>
         `:l?"":`
             <g transform="translate(27, -18)">
-              <g data-lock-pulse class="${m?"map-lock-pulse":""}">
-                <circle data-lock-circle cx="0" cy="0" r="11" fill="${m?"#FFE44D":"#EFE2C8"}" stroke="${t}" stroke-width="2" filter="url(#mapBadgeShadow)"/>
+              <g data-lock-pulse class="${x?"map-lock-pulse":""}">
+                <circle data-lock-circle cx="0" cy="0" r="11" fill="${x?"#FFE44D":"#EFE2C8"}" stroke="${t}" stroke-width="2" filter="url(#mapBadgeShadow)"/>
                 <path d="M-6.5,-5.5 A7.8,7.8 0 0,1 3.5,-7.5" fill="none" stroke="rgba(255,253,246,0.75)" stroke-width="1.8" stroke-linecap="round"/>
                 <path d="M-3.4,-1 V-3.6 C-3.4,-6.2 3.4,-6.2 3.4,-3.6 V-1" fill="none" stroke="${t}" stroke-width="2"/>
-                <rect data-lock-body x="-5.2" y="-1" width="10.4" height="7.6" rx="2" fill="${m?"#FFAD14":"#D9C3A3"}" stroke="${t}" stroke-width="1.7"/>
+                <rect data-lock-body x="-5.2" y="-1" width="10.4" height="7.6" rx="2" fill="${x?"#FFAD14":"#D9C3A3"}" stroke="${t}" stroke-width="1.7"/>
                 <circle cx="0" cy="2.6" r="1.3" fill="${t}"/>
               </g>
             </g>
-          `,S=$(n.name),A=Math.min(162,Math.max(84,S.length*7.5+24)),_=e.labelAlign==="left"?-A/2+8:e.labelAlign==="right"?-A/2-12:-A/2,K=l?"":Y(n.unlockCost),Z=Math.max(82,Math.round(K.length*6.2+20)),et=l?"":`
-          <g transform="translate(${_+A/2-Z/2}, 49)" filter="url(#mapBadgeShadow)">
-            <rect x="0" y="0" width="${Z}" height="18" rx="9" fill="#FFFDF6" stroke="${t}" stroke-width="1.8"/>
-            <text data-price-text x="${Z/2}" y="9.1" text-anchor="middle" dominant-baseline="central" font-size="9.4" font-weight="900" fill="${m?"#A35706":"#7A604E"}">${K}</text>
+          `,M=w(n.name),D=Math.min(162,Math.max(84,M.length*7.5+24)),it=e.labelAlign==="left"?-D/2+8:e.labelAlign==="right"?-D/2-12:-D/2,rt=l?"":et(n.unlockCost),K=Math.max(82,Math.round(rt.length*6.2+20)),dt=l?"":`
+          <g transform="translate(${it+D/2-K/2}, 49)" filter="url(#mapBadgeShadow)">
+            <rect x="0" y="0" width="${K}" height="18" rx="9" fill="#FFFDF6" stroke="${t}" stroke-width="1.8"/>
+            <text data-price-text x="${K/2}" y="9.1" text-anchor="middle" dominant-baseline="central" font-size="9.4" font-weight="900" fill="${x?"#A35706":"#7A604E"}">${rt}</text>
           </g>
-        `,X=`np-clip-${e.id}`;return`
+        `,lt=`np-clip-${e.id}`;return`
         <g
-          class="map-node ${u?"selected":""} ${m?"can-unlock":""}"
+          class="map-node ${g?"selected":""} ${x?"can-unlock":""}"
           transform="translate(${e.x}, ${e.y})"
           data-map-loc="${e.id}"
           role="button"
           tabindex="0"
-          aria-label="${S}"
+          aria-label="${M}"
         >
           <!-- Selection Beacon Ring (unified warm Pop-Craft gold across all locations!) -->
           <ellipse
@@ -329,7 +329,7 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
             fill="rgba(255, 228, 77, 0.28)"
             stroke="#D98200"
             stroke-width="2.4"
-            style="display:${u?"":"none"}"
+            style="display:${g?"":"none"}"
           />
           <!-- Grounded 3D Beveled District Pedestal -->
           <ellipse cx="0" cy="17.5" rx="37" ry="14" fill="rgba(43,27,18,0.2)"/>
@@ -339,7 +339,7 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
             cy="16"
             rx="36"
             ry="13.5"
-            fill="${u?"#E09A12":"#C9B799"}"
+            fill="${g?"#E09A12":"#C9B799"}"
             stroke="${t}"
             stroke-width="2"
           />
@@ -350,61 +350,61 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
             cy="13.5"
             rx="36"
             ry="13"
-            fill="${u?"#FFE44D":e.districtTint}"
+            fill="${g?"#FFE44D":e.districtTint}"
             stroke="${t}"
-            stroke-width="${u?"2.3":"1.9"}"
+            stroke-width="${g?"2.3":"1.9"}"
           />
           <ellipse cx="0" cy="13.5" rx="28" ry="9" fill="#FFFDF6" opacity="0.65"/>
 
-          <g class="map-landmark-art" transform="translate(0, -1) scale(1.12)">
-            ${kt(e.id,!l)}
+          <g class="map-landmark-art" transform="translate(0, -1) scale(1.02)">
+            ${Ft(e.id,!l)}
           </g>
-          ${H}
+          ${N}
 
           <!-- Tactile Pop-Craft Name Plate with True Curved Bottom Inset & Soft Feathered Shadow -->
-          <g transform="translate(${_}, 24)" filter="url(#mapBadgeShadow)">
-            <clipPath id="${X}">
-              <rect x="0" y="0" width="${A}" height="22" rx="11"/>
+          <g transform="translate(${it}, 24)" filter="url(#mapBadgeShadow)">
+            <clipPath id="${lt}">
+              <rect x="0" y="0" width="${D}" height="22" rx="11"/>
             </clipPath>
-            <g clip-path="url(#${X})">
-              <rect data-plate-ledge x="0" y="0" width="${A}" height="22" rx="11" fill="${B}"/>
-              <rect data-plate-fill x="0" y="-5.4" width="${A}" height="24.8" rx="11" fill="${C}"/>
+            <g clip-path="url(#${lt})">
+              <rect data-plate-ledge x="0" y="0" width="${D}" height="22" rx="11" fill="${L}"/>
+              <rect data-plate-fill x="0" y="-5.4" width="${D}" height="24.8" rx="11" fill="${A}"/>
             </g>
-            <rect x="0" y="0" width="${A}" height="22" rx="11" fill="none" stroke="${t}" stroke-width="2"/>
+            <rect x="0" y="0" width="${D}" height="22" rx="11" fill="none" stroke="${t}" stroke-width="2"/>
             <text
               data-plate-text
-              x="${A/2}"
+              x="${D/2}"
               y="10.5"
               text-anchor="middle"
               dominant-baseline="central"
               font-size="10.6"
               font-weight="900"
-              fill="${G}"
-            >${S}</text>
+              fill="${P}"
+            >${M}</text>
           </g>
-          ${et}
+          ${dt}
         </g>
-      `}).join(""),g=e=>{const n=O(e),l=f.has(e),F=M===e,m=x.canUnlockLocation(e)&&x.data.money>=n.unlockCost,C=Object.entries(n.parcelWeights).filter(([,G])=>G>0).map(([G])=>{const H=lt[G],S=$(H.name);return`<span class="map-tier-dot" style="--tier-color:${H.badgeColor}" title="${S}"><span class="tier-dot"></span><span class="map-tier-label">${S}</span></span>`}).join("");let B="";return F?B=`<button class="btn btn-secondary btn-disabled loc-btn" type="button" disabled>${P("check","sm")} ${w("locActive")}</button>`:l?B=`<button class="btn btn-primary loc-btn" type="button" data-act="go">${P("parcel","sm")} ${w("locSelect")}</button>`:B=`<button class="btn ${m?"btn-gold":"btn-secondary btn-disabled"} loc-btn" type="button" data-act="go">${P("lock","sm")} ${Y(n.unlockCost)}</button>`,`
+      `}).join(""),u=e=>{const n=Z(e),l=f.has(e),F=T===e,x=$.canUnlockLocation(e)&&$.data.money>=n.unlockCost,A=Object.entries(n.parcelWeights).filter(([,P])=>P>0).map(([P])=>{const N=kt[P],M=w(N.name);return`<span class="map-tier-dot" style="--tier-color:${N.badgeColor}" title="${M}"><span class="tier-dot"></span><span class="map-tier-label">${M}</span></span>`}).join("");let L="";return F?L=`<button class="btn btn-secondary btn-disabled loc-btn" type="button" disabled>${U("check","sm")} ${m("locActive")}</button>`:l?L=`<button class="btn btn-primary loc-btn" type="button" data-act="go">${U("parcel","sm")} ${m("locSelect")}</button>`:L=`<button class="btn ${x?"btn-gold":"btn-secondary btn-disabled"} loc-btn" type="button" data-act="go">${U("lock","sm")} ${et(n.unlockCost)}</button>`,`
       <div class="map-detail-top">
         <div class="map-detail-info">
-          <div class="loc-name">${$(n.name)}</div>
-          <div class="loc-sub">${$(n.subtitle)}</div>
+          <div class="loc-name">${w(n.name)}</div>
+          <div class="loc-sub">${w(n.subtitle)}</div>
           <div class="loc-stats">
-            <span class="loc-stat">${I("ruble","sm")} ×${ot(n.valueMultiplier,2)}</span>
-            <span class="loc-stat loc-stat-luck">${I("clover","sm")} ${tt(Math.round(n.rarityBonus*100),{signed:!0})}</span>
+            <span class="loc-stat">${H("ruble","sm")} ×${ft(n.valueMultiplier,2)}</span>
+            <span class="loc-stat loc-stat-luck">${H("clover","sm")} ${st(Math.round(n.rarityBonus*100),{signed:!0})}</span>
           </div>
         </div>
-        ${B}
+        ${L}
       </div>
-      <div class="map-tiers-row">${C}</div>
-    `},b=O(i);h.innerHTML=`
+      <div class="map-tiers-row">${A}</div>
+    `},b=Z(i);c.innerHTML=`
       <div class="location-map-shell">
         <div class="map-canvas-card">
           <div class="map-top-badge">
-            ${I("map","sm")} <span>${w("locationsTitle")} (${x.data.unlockedLocations.length}/${it.length})</span>
+            ${H("map","sm")} <span>${m("locationsTitle")} (${$.data.unlockedLocations.length}/${ht.length})</span>
           </div>
 
-          <svg class="location-map-svg" viewBox="2 4 356 394" preserveAspectRatio="xMidYMid meet" aria-label="${w("locationsTitle")}">
+          <svg class="location-map-svg" viewBox="2 4 356 394" preserveAspectRatio="xMidYMid meet" aria-label="${m("locationsTitle")}">
             <defs>
               <linearGradient id="meadowTerrain" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" stop-color="#CBE3B8"/>
@@ -440,16 +440,16 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
                 <stop offset="0%" stop-color="#F5EBDA"/>
                 <stop offset="100%" stop-color="#E9DBC1"/>
               </linearGradient>
-              ${L?`<path id="unlockedRouteMotion" d="${L}"/>`:""}
+              ${S?`<path id="unlockedRouteMotion" d="${S}"/>`:""}
             </defs>
 
             <!-- ==================== LAYER 0: SUNLIT POP-CRAFT VALLEY TERRAIN ==================== -->
-            <rect x="-620" y="-80" width="1600" height="570" fill="url(#meadowTerrain)"/>
+            <rect x="-720" y="-180" width="1800" height="780" fill="url(#meadowTerrain)"/>
 
             <!-- Soft rolling meadow hill contours -->
-            <path d="M-620,350 Q-40,316 140,348 T980,320 L980,490 L-620,490 Z" fill="#D4E8A3" opacity="0.72"/>
-            <path d="M-620,295 Q60,268 230,296 T980,256 L980,360 L-620,380 Z" fill="#EBF6CA" opacity="0.58"/>
-            <path d="M-620,120 Q80,152 240,118 T980,140 L980,210 L-620,240 Z" fill="#C7E2AC" opacity="0.55"/>
+            <path d="M-720,350 Q-40,316 140,348 T1080,320 L1080,620 L-720,620 Z" fill="#D4E8A3" opacity="0.72"/>
+            <path d="M-720,295 Q60,268 230,296 T1080,256 L1080,380 L-720,400 Z" fill="#EBF6CA" opacity="0.58"/>
+            <path d="M-720,120 Q80,152 240,118 T1080,140 L1080,210 L-720,240 Z" fill="#C7E2AC" opacity="0.55"/>
 
             <!-- ==================== LAYER 1: 5 DISTINCT ILLUSTRATED CITY BIOMES ==================== -->
             <!-- 1) NORTH MOUNTAIN FORTRESS (Secret Vault rocky ridge & pine forest) -->
@@ -463,13 +463,13 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
               <polygon points="108,34 86,68 118,70 130,48" fill="#9AC2AC" opacity="0.45"/>
               <polygon points="234,32 214,60 240,70 256,62" fill="#517A67" opacity="0.45"/>
               <!-- Pine forest flanking the fortress & mountain hairpin -->
-              ${d(56,94,.92,"pine")}
-              ${d(76,104,.82,"pine")}
-              ${d(100,78,.78,"pine")}
-              ${d(242,58,.8,"pine")}
-              ${d(292,86,.9,"pine")}
-              ${d(310,102,.76,"pine")}
-              ${d(26,84,.85,"pine")}
+              ${h(56,94,.92,"pine")}
+              ${h(76,104,.82,"pine")}
+              ${h(100,78,.78,"pine")}
+              ${h(242,58,.8,"pine")}
+              ${h(292,86,.9,"pine")}
+              ${h(310,102,.76,"pine")}
+              ${h(26,84,.85,"pine")}
             </g>
 
             <!-- 2) WEST HARBOR DOCKYARD (Bounded Pop-Craft concrete quay + mini shipping containers) -->
@@ -477,25 +477,25 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
               <path d="M-24,154 L150,154 Q166,154 164,174 L156,228 Q154,240 138,242 L-16,256 Q-36,257 -36,238 L-36,170 Q-36,154 -24,154 Z" fill="#DCE5EE" stroke="#9AAABF" stroke-width="1.8"/>
               <path d="M-20,162 L144,162 Q154,162 153,174 L147,222 Q145,230 134,232 L-14,245 Q-26,246 -26,234 L-26,174 Q-26,162 -20,162 Z" fill="#E8EFF5" opacity="0.65"/>
               <!-- Mini stacked shipping containers -->
-              ${V(12,162,"#E07A5F",24,10)}
-              ${V(16,151,"#F2CC6B",20,9)}
-              ${V(10,180,"#6B9FD4",26,10)}
-              ${V(118,160,"#7CB59A",22,9)}
+              ${_(12,162,"#E07A5F",24,10)}
+              ${_(16,151,"#F2CC6B",20,9)}
+              ${_(10,180,"#6B9FD4",26,10)}
+              ${_(118,160,"#7CB59A",22,9)}
               <!-- Widescreen flanking valley scenery (trees & cozy hillside cottages beyond mobile frame) -->
-              ${d(-64,178,.92,"pine")}
-              ${d(-92,198,.84,"round")}
-              ${d(-148,214,.95,"pine")}
-              ${U(-118,326,"#E3844E")}
-              ${d(-84,340,.86,"round")}
-              ${d(-156,344,.9,"round")}
-              ${d(-56,104,.82,"pine")}
-              ${d(412,134,.88,"round")}
-              ${d(446,154,.78,"pine")}
-              ${U(428,286,"#5AAEE0")}
-              ${d(394,314,.86,"round")}
-              ${d(468,304,.92,"round")}
-              ${d(512,140,.85,"round")}
-              ${d(530,266,.9,"round")}
+              ${h(-64,178,.92,"pine")}
+              ${h(-92,198,.84,"round")}
+              ${h(-148,214,.95,"pine")}
+              ${q(-118,326,"#E3844E")}
+              ${h(-84,340,.86,"round")}
+              ${h(-156,344,.9,"round")}
+              ${h(-56,104,.82,"pine")}
+              ${h(412,134,.88,"round")}
+              ${h(446,154,.78,"pine")}
+              ${q(428,286,"#5AAEE0")}
+              ${h(394,314,.86,"round")}
+              ${h(468,304,.92,"round")}
+              ${h(512,140,.85,"round")}
+              ${h(530,266,.9,"round")}
             </g>
 
             <!-- 3) NORTH-EAST HISTORIC PLAZA (Auction House sandstone square + fountain + cypresses) -->
@@ -510,34 +510,34 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
                 <circle cx="0" cy="-1.5" r="2" fill="#FFFDF6"/>
               </g>
               <!-- Neat manicured park trees around plaza -->
-              ${d(224,124,.72,"round")}
-              ${d(336,124,.82,"round")}
-              ${d(324,190,.74,"round")}
+              ${h(224,124,.72,"round")}
+              ${h(336,124,.82,"round")}
+              ${h(324,190,.74,"round")}
             </g>
 
             <!-- 4) SOUTH-EAST RESIDENTIAL QUARTER (Pickup neighborhood blocks, homes & pocket park) -->
             <g>
               <rect x="210" y="256" width="146" height="118" rx="22" fill="#F1E4C6" stroke="#D4C09A" stroke-width="1.7"/>
               <rect x="220" y="264" width="126" height="102" rx="16" fill="#F7EED8" opacity="0.72"/>
-              ${U(328,286,"#5AAEE0")}
-              ${U(326,336,"#E8836B")}
-              ${U(244,368,"#E6B35A")}
-              ${d(186,272,.74,"round")}
-              ${d(342,314,.75,"round")}
+              ${q(328,286,"#5AAEE0")}
+              ${q(326,336,"#E8836B")}
+              ${q(244,368,"#E6B35A")}
+              ${h(186,272,.74,"round")}
+              ${h(342,314,.75,"round")}
             </g>
 
             <!-- 5) SOUTH-WEST SUBURBS (Garage cozy green yard, cottages, trees & roadside hedges) -->
             <g>
               <ellipse cx="92" cy="348" rx="74" ry="40" fill="#EBF4C3" stroke="#C5DA92" stroke-width="1.6"/>
-              ${U(28,320,"#E3844E")}
-              ${U(160,376,"#D97B4A")}
-              ${d(34,362,.88,"round")}
-              ${d(56,304,.76,"round")}
-              ${d(142,314,.76,"round")}
-              ${d(196,362,.82,"round")}
-              ${z(150,330,.86)}
-              ${z(182,166,.85)}
-              ${z(284,244,.84)}
+              ${q(28,320,"#E3844E")}
+              ${q(160,376,"#D97B4A")}
+              ${h(34,362,.88,"round")}
+              ${h(56,304,.76,"round")}
+              ${h(142,314,.76,"round")}
+              ${h(196,362,.82,"round")}
+              ${tt(150,330,.86)}
+              ${tt(182,166,.85)}
+              ${tt(284,244,.84)}
             </g>
 
             <!-- ==================== LAYER 2: LIVING HARBOR RIVER & CARGO BARGE ==================== -->
@@ -621,7 +621,7 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
             </g>
 
             <!-- Live Animated Mini Courier Delivery Van on Unlocked Highway -->
-            ${c}
+            ${d}
 
             <!-- ==================== LAYER 4: INTERACTIVE LANDMARKS ==================== -->
             ${a}
@@ -647,97 +647,97 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
 
         <!-- Docked Selected Location Inspector Card (updated in-place without resetting SVG animations!) -->
         <div class="map-detail-card" style="--loc-accent:${b.themeAccent}">
-          ${g(i)}
+          ${u(i)}
         </div>
       </div>
-    `;const v=h.querySelector(".map-detail-card"),T=Array.from(h.querySelectorAll("[data-map-loc]")),R=e=>{i=e;const n=O(i);for(const l of T){const F=l.dataset.mapLoc===i;l.classList.toggle("selected",F);const u=l.querySelector(".map-sel-ring");u&&(u.style.display=F?"":"none");const m=l.querySelector("[data-ped-rim]");m&&m.setAttribute("fill",F?"#E09A12":"#C9B799");const C=l.querySelector("[data-ped-top]");C&&(C.setAttribute("fill",F?"#FFE44D":C.dataset.tint||"#FFFDF6"),C.setAttribute("stroke-width",F?"2.3":"1.9"))}v&&(v.style.setProperty("--loc-accent",n.themeAccent),v.innerHTML=g(i))};for(const e of T){const n=()=>{const l=e.dataset.mapLoc;l&&l!==i&&(N.playClick(),R(l))};e.addEventListener("click",n),e.addEventListener("keydown",l=>{(l.key==="Enter"||l.key===" ")&&(l.preventDefault(),n())})}return v?.addEventListener("click",e=>{if(e.target?.closest('[data-act="go"]'))if(x.unlockOrSelectLocation(i))p();else if(x.canUnlockLocation(i))N.playError(),y(w("notEnoughCoins"));else{N.playError();const l=rt(i);y(l?`${w("locLockedPrev")} ${$(l.name)}`:w("locLockedPrev"))}}),{refresh:()=>{for(const e of T){const n=e.dataset.mapLoc;if(!n)continue;const l=O(n);if(f.has(n))continue;const u=x.canUnlockLocation(n)&&x.data.money>=l.unlockCost;e.classList.toggle("can-unlock",u);const m=e.querySelector("[data-plate-ledge]");m&&m.setAttribute("fill",u?"#C77406":"#D5C3A3");const C=e.querySelector("[data-plate-fill]");C&&C.setAttribute("fill",u?"url(#npGradGold)":"url(#npGradLocked)");const B=e.querySelector("[data-plate-text]");B&&B.setAttribute("fill",u?J:"#7A604E");const G=e.querySelector("[data-lock-pulse]");G&&G.classList.toggle("map-lock-pulse",u);const H=e.querySelector("[data-lock-circle]");H&&H.setAttribute("fill",u?"#FFE44D":"#EFE2C8");const S=e.querySelector("[data-lock-body]");S&&S.setAttribute("fill",u?"#FFAD14":"#D9C3A3");const A=e.querySelector("[data-price-text]");A&&A.setAttribute("fill",u?"#A35706":"#7A604E")}v&&(v.innerHTML=g(i))}}}function ut(h,y){const p=new Set(x.data.collectionIds);let i="all";const f=Q.map(s=>{const c=st(s.id),a=c.filter(g=>p.has(g.id)).length;return{col:s,items:c,haveCount:a,complete:a===c.length}}),M=()=>(i==="all"?f:f.filter(c=>c.col.id===i)).map(({col:c,items:a,haveCount:g,complete:b})=>{const v=Math.round(g/Math.max(1,a.length)*100),T=a.map(E=>{const e=p.has(E.id),n=nt[E.rarity],l=E.rarity==="mythic",F=l?58:48;return`
+    `;const v=c.querySelector(".map-detail-card"),R=Array.from(c.querySelectorAll("[data-map-loc]")),G=e=>{i=e;const n=Z(i);for(const l of R){const F=l.dataset.mapLoc===i;l.classList.toggle("selected",F);const g=l.querySelector(".map-sel-ring");g&&(g.style.display=F?"":"none");const x=l.querySelector("[data-ped-rim]");x&&x.setAttribute("fill",F?"#E09A12":"#C9B799");const A=l.querySelector("[data-ped-top]");A&&(A.setAttribute("fill",F?"#FFE44D":A.dataset.tint||"#FFFDF6"),A.setAttribute("stroke-width",F?"2.3":"1.9"))}v&&(v.style.setProperty("--loc-accent",n.themeAccent),v.innerHTML=u(i))};for(const e of R){const n=()=>{const l=e.dataset.mapLoc;l&&l!==i&&(O.playClick(),G(l))};e.addEventListener("click",n),e.addEventListener("keydown",l=>{(l.key==="Enter"||l.key===" ")&&(l.preventDefault(),n())})}v?.addEventListener("click",e=>{if(e.target?.closest('[data-act="go"]'))if($.unlockOrSelectLocation(i))p();else if($.canUnlockLocation(i))O.playError(),y(m("notEnoughCoins"));else{O.playError();const l=pt(i);y(l?`${m("locLockedPrev")} ${w(l.name)}`:m("locLockedPrev"))}});const E=()=>{for(const e of R){const n=e.dataset.mapLoc;if(!n)continue;const l=Z(n);if(f.has(n))continue;const g=$.canUnlockLocation(n)&&$.data.money>=l.unlockCost;e.classList.toggle("can-unlock",g);const x=e.querySelector("[data-plate-ledge]");x&&x.setAttribute("fill",g?"#C77406":"#D5C3A3");const A=e.querySelector("[data-plate-fill]");A&&A.setAttribute("fill",g?"url(#npGradGold)":"url(#npGradLocked)");const L=e.querySelector("[data-plate-text]");L&&L.setAttribute("fill",g?ot:"#7A604E");const P=e.querySelector("[data-lock-pulse]");P&&P.classList.toggle("map-lock-pulse",g);const N=e.querySelector("[data-lock-circle]");N&&N.setAttribute("fill",g?"#FFE44D":"#EFE2C8");const M=e.querySelector("[data-lock-body]");M&&M.setAttribute("fill",g?"#FFAD14":"#D9C3A3");const D=e.querySelector("[data-price-text]");D&&D.setAttribute("fill",g?"#A35706":"#7A604E")}v&&(v.innerHTML=u(i))},C=c.querySelector(".map-canvas-card"),I=c.querySelector(".location-map-svg"),V=356,Y=394,at=180,nt=201,ct=1.16,W=()=>{if(!C||!I)return;const e=C.clientWidth,n=C.clientHeight;if(e<=0||n<=0)return;const l=Math.min(e/V,n/Y),F=Math.min(ct,l),g=e/F,x=n/F,A=at-g/2,L=nt-x/2;I.setAttribute("viewBox",`${A.toFixed(1)} ${L.toFixed(1)} ${g.toFixed(1)} ${x.toFixed(1)}`)};W();let Q=null;return typeof ResizeObserver<"u"&&C&&(Q=new ResizeObserver(W),Q.observe(C)),window.addEventListener("resize",W),{refresh:E,destroy:()=>{Q?.disconnect(),Q=null,window.removeEventListener("resize",W)}}}function Ct(c,y){const p=new Set($.data.collectionIds);let i="all";const f=X.map(s=>{const d=yt(s.id),a=d.filter(u=>p.has(u.id)).length;return{col:s,items:d,haveCount:a,complete:a===d.length}}),T=()=>(i==="all"?f:f.filter(d=>d.col.id===i)).map(({col:d,items:a,haveCount:u,complete:b})=>{const v=Math.round(u/Math.max(1,a.length)*100),R=a.map(E=>{const C=p.has(E.id),I=ut[E.rarity],V=E.rarity==="mythic",Y=V?58:48;return`
               <button
                 type="button"
-                class="museum-slot ${e?"owned":"locked"} ${l?"is-mythic":""}"
-                style="--rar:${n.color}; --rar-glow:${n.glow}"
+                class="museum-slot ${C?"owned":"locked"} ${V?"is-mythic":""}"
+                style="--rar:${I.color}; --rar-glow:${I.glow}"
                 data-exhibit-id="${E.id}"
-                title="${e?$(E.name):$(n.name)}"
+                title="${C?w(E.name):w(I.name)}"
               >
                 <span class="museum-slot-bar"></span>
                 <div class="museum-slot-art">
-                  ${ct(E,{size:F})}
+                  ${xt(E,{size:Y})}
                 </div>
-                ${l?`
+                ${V?`
                       <div class="museum-mythic-meta">
-                        <span class="museum-masterpiece-tag">${P("star","xs")} ${w("museumMasterpiece")}</span>
+                        <span class="museum-masterpiece-tag">${U("star","xs")} ${m("museumMasterpiece")}</span>
                         <div class="museum-slot-name">
-                          ${e?$(E.name):`<span class="museum-rar-hint" style="color:${n.color}">${$(n.name)} • ???</span>`}
+                          ${C?w(E.name):`<span class="museum-rar-hint" style="color:${I.color}">${w(I.name)} • ???</span>`}
                         </div>
                       </div>
-                    `:`<div class="museum-slot-name">${e?$(E.name):"???"}</div>`}
+                    `:`<div class="museum-slot-name">${C?w(E.name):"???"}</div>`}
               </button>
-            `}).join(""),R=w("museumSetReward").replace("{pct}",`<b>${tt(c.setBonusPct,{signed:!0})}</b>`);return`
-          <section class="museum-collection ${b?"complete":""}" style="--hall-color:${c.color}">
+            `}).join(""),G=m("museumSetReward").replace("{pct}",`<b>${st(d.setBonusPct,{signed:!0})}</b>`);return`
+          <section class="museum-collection ${b?"complete":""}" style="--hall-color:${d.color}">
             <div class="museum-col-head">
-              <span class="hall-ico-badge">${I(c.icon,"md")}</span>
+              <span class="hall-ico-badge">${H(d.icon,"md")}</span>
               <div class="hall-title-stack">
                 <div class="hall-top-row">
-                  <b>${$(c.name)}</b>
-                  <span class="hall-count-pill ${b?"is-done":""}">${g}/${a.length}</span>
+                  <b>${w(d.name)}</b>
+                  <span class="hall-count-pill ${b?"is-done":""}">${u}/${a.length}</span>
                 </div>
                 <div class="hall-progress-row">
                   <div class="hall-progress-track">
                     <div class="hall-progress-fill" style="width:${v}%"></div>
                   </div>
                   <span class="hall-set-note ${b?"is-done":""}">
-                    ${b?P("check","xs"):""}<span>${R}</span>
+                    ${b?U("check","xs"):""}<span>${G}</span>
                   </span>
                 </div>
               </div>
             </div>
-            <div class="museum-grid">${T}</div>
+            <div class="museum-grid">${R}</div>
           </section>
-        `}).join(""),D=()=>{const s=`
+        `}).join(""),B=()=>{const s=`
       <button type="button" class="hall-filter-chip ${i==="all"?"active":""}" data-hall="all">
-        <span>${w("museumAll")}</span>
-        <span class="hall-filter-num">${p.size}/${at.length}</span>
+        <span>${m("museumAll")}</span>
+        <span class="hall-filter-num">${p.size}/${gt.length}</span>
       </button>
-    `,c=f.map(({col:a,items:g,haveCount:b,complete:v})=>`
+    `,d=f.map(({col:a,items:u,haveCount:b,complete:v})=>`
         <button
           type="button"
           class="hall-filter-chip ${i===a.id?"active":""} ${v?"is-done":""}"
           style="--hall-color:${a.color}"
           data-hall="${a.id}"
-          title="${$(a.name)}"
+          title="${w(a.name)}"
         >
-          ${I(a.icon,"sm")}
-          <span class="hall-filter-name">${$(a.name)}</span>
-          <span class="hall-filter-num">${b}/${g.length}</span>
+          ${H(a.icon,"sm")}
+          <span class="hall-filter-name">${w(a.name)}</span>
+          <span class="hall-filter-num">${b}/${u.length}</span>
         </button>
-      `).join("");return s+c};h.innerHTML=`
+      `).join("");return s+d};c.innerHTML=`
     <div class="museum-shell">
       <div class="panel-header-card">
-        <div class="panel-title">${I("museum","lg")} ${w("museumTitle")}</div>
+        <div class="panel-title">${H("museum","lg")} ${m("museumTitle")}</div>
       </div>
 
-      <div class="museum-filter-bar" role="tablist">${D()}</div>
+      <div class="museum-filter-bar" role="tablist">${B()}</div>
 
-      <div class="panel-scroll museum-halls-host">${M()}</div>
+      <div class="panel-scroll museum-halls-host">${T()}</div>
     </div>
-  `;const L=h.querySelector(".museum-filter-bar"),r=h.querySelector(".museum-halls-host"),o=()=>{r?.querySelectorAll("[data-exhibit-id]").forEach(s=>{s.addEventListener("click",()=>{const c=s.dataset.exhibitId;if(!c)return;const a=dt[c];if(!a)return;const g=Q.find(b=>b.id===a.collection)||Q[0];N.playClick(),y(a,g,p.has(a.id))})})};(()=>{L?.querySelectorAll("[data-hall]").forEach(s=>{s.addEventListener("click",()=>{const c=s.dataset.hall||"all";c!==i&&(N.playClick(),i=c,L.querySelectorAll("[data-hall]").forEach(a=>{a.classList.toggle("active",a.dataset.hall===i)}),s.scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"}),r&&(r.innerHTML=M(),r.scrollTop=0,o()))})})})(),o()}function xt(h,y){const p=r=>{const o=x.data.upgrades[r.id],k=o>=r.maxLevel,s=ht(r.id,o),c=x.data.money>=s,a=Math.round(o/r.maxLevel*100);return{lv:o,isMax:k,cost:s,canAfford:c,pct:a}},i=(r,o)=>r.milestones.filter(k=>k.level>0&&k.level<r.maxLevel).map(k=>{const s=Math.round(k.level/r.maxLevel*1e3)/10;return`<span class="upgrade-bar-tick ${o>=k.level?"is-hit":""}" data-tick-lv="${k.level}" style="left:${s}%"></span>`}).join(""),f=(r,o)=>r?`${P("check","xs")}<span>${w("maxLevel")}</span>`:`${P("arrowUp","xs")}<span>${Y(o)}</span>`,M=(r,o)=>!r.milestones||r.milestones.length===0?"":r.milestones.map(k=>{const s=o>=k.level;return`
+  `;const S=c.querySelector(".museum-filter-bar"),r=c.querySelector(".museum-halls-host"),o=()=>{r?.querySelectorAll("[data-exhibit-id]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.exhibitId;if(!d)return;const a=$t[d];if(!a)return;const u=X.find(b=>b.id===a.collection)||X[0];O.playClick(),y(a,u,p.has(a.id))})})};(()=>{S?.querySelectorAll("[data-hall]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.hall||"all";d!==i&&(O.playClick(),i=d,S.querySelectorAll("[data-hall]").forEach(a=>{a.classList.toggle("active",a.dataset.hall===i)}),s.scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"}),r&&(r.innerHTML=T(),r.scrollTop=0,o()))})})})(),o()}function Dt(c,y){const p=r=>{const o=$.data.upgrades[r.id],k=o>=r.maxLevel,s=wt(r.id,o),d=$.data.money>=s,a=Math.round(o/r.maxLevel*100);return{lv:o,isMax:k,cost:s,canAfford:d,pct:a}},i=(r,o)=>r.milestones.filter(k=>k.level>0&&k.level<r.maxLevel).map(k=>{const s=Math.round(k.level/r.maxLevel*1e3)/10;return`<span class="upgrade-bar-tick ${o>=k.level?"is-hit":""}" data-tick-lv="${k.level}" style="left:${s}%"></span>`}).join(""),f=(r,o)=>r?`${U("check","xs")}<span>${m("maxLevel")}</span>`:`${U("arrowUp","xs")}<span>${et(o)}</span>`,T=(r,o)=>!r.milestones||r.milestones.length===0?"":r.milestones.map(k=>{const s=o>=k.level;return`
           <span class="upgrade-ms-chip ${s?"is-unlocked":""}">
-            ${s?P("check","xs"):`<span class="ms-lv">${w("levelShort")}${k.level}</span>`}
-            <span>${$(k.label)}</span>
+            ${s?U("check","xs"):`<span class="ms-lv">${m("levelShort")}${k.level}</span>`}
+            <span>${w(k.label)}</span>
           </span>
-        `}).join(""),D=W.map(r=>{const{lv:o,isMax:k,cost:s,canAfford:c,pct:a}=p(r);return`
+        `}).join(""),B=J.map(r=>{const{lv:o,isMax:k,cost:s,canAfford:d,pct:a}=p(r);return`
       <div
-        class="upgrade-card ${k?"is-maxed":c?"is-affordable":""}"
+        class="upgrade-card ${k?"is-maxed":d?"is-affordable":""}"
         data-upgrade-card="${r.id}"
       >
         <div class="upgrade-main">
           <div class="upgrade-head-row">
-            <div class="upgrade-icon">${I(r.icon,"lg")}</div>
+            <div class="upgrade-icon">${H(r.icon,"lg")}</div>
             <div class="upgrade-info">
               <div class="upgrade-top">
-                <b>${$(r.name)}</b>
-                <span class="upgrade-lv ${k?"is-max":""}" data-role="lv">${w("levelShort")} ${o}/${r.maxLevel}</span>
+                <b>${w(r.name)}</b>
+                <span class="upgrade-lv ${k?"is-max":""}" data-role="lv">${m("levelShort")} ${o}/${r.maxLevel}</span>
               </div>
-              <div class="upgrade-desc">${$(r.desc)}</div>
+              <div class="upgrade-desc">${w(r.desc)}</div>
             </div>
           </div>
           <div class="upgrade-action-row">
@@ -748,7 +748,7 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
               </div>
             </div>
             <button
-              class="btn ${k?"btn-maxed":c?"btn-primary":"btn-secondary btn-disabled"} upgrade-btn"
+              class="btn ${k?"btn-maxed":d?"btn-primary":"btn-secondary btn-disabled"} upgrade-btn"
               type="button"
               data-upgrade="${r.id}"
               ${k?"disabled":""}
@@ -757,15 +757,15 @@ import{b as x,o as O,l as $,n as Y,L as it,u as I,t as w,s as N,G as rt,a as lt,
             </button>
           </div>
         </div>
-        <div class="upgrade-milestones" data-role="milestones">${M(r,o)}</div>
+        <div class="upgrade-milestones" data-role="milestones">${T(r,o)}</div>
       </div>
-    `}).join("");h.innerHTML=`
+    `}).join("");c.innerHTML=`
     <div class="upgrades-shell">
       <div class="panel-header-card">
-        <div class="panel-title">${I("upgrade","lg")} ${w("upgradesTitle")}</div>
+        <div class="panel-title">${H("upgrade","lg")} ${m("upgradesTitle")}</div>
       </div>
       <div class="panel-scroll">
-        <div class="upgrade-list">${D}</div>
+        <div class="upgrade-list">${B}</div>
       </div>
     </div>
-  `;const L=()=>{for(const r of W){const o=h.querySelector(`[data-upgrade-card="${r.id}"]`);if(!o)continue;const{lv:k,isMax:s,cost:c,canAfford:a,pct:g}=p(r);o.classList.toggle("is-maxed",s),o.classList.toggle("is-affordable",!s&&a);const b=o.querySelector('[data-role="lv"]');b&&(b.textContent=`${w("levelShort")} ${k}/${r.maxLevel}`,b.classList.toggle("is-max",s));const v=o.querySelector('[data-role="bar"]');v&&(v.style.width=`${g}%`),o.querySelectorAll("[data-tick-lv]").forEach(E=>{const e=Number(E.dataset.tickLv||0);E.classList.toggle("is-hit",k>=e)});const T=o.querySelector('[data-role="milestones"]');T&&(T.innerHTML=M(r,k));const R=o.querySelector("[data-upgrade]");R&&(R.className=`btn ${s?"btn-maxed":a?"btn-primary":"btn-secondary btn-disabled"} upgrade-btn`,R.disabled=s,R.innerHTML=f(s,c))}};return h.querySelectorAll("[data-upgrade]").forEach(r=>{r.addEventListener("click",()=>{const o=r.dataset.upgrade,k=x.data.upgrades[o];if(x.buyUpgrade(o)){const s=x.data.upgrades[o],a=W.find(g=>g.id===o)?.milestones.find(g=>g.level===s&&k<g.level);a&&(N.playRarityFanfare("rare"),y(`${$(a.label)}!`,"star")),L()}else N.playError(),y(w("notEnoughCoins"))})}),{refresh:L}}function $t(h,y,p){return ft(h,y,p)}export{$t as renderLocationsPanel,ut as renderMuseumPanel,xt as renderUpgradesPanel};
+  `;const S=()=>{for(const r of J){const o=c.querySelector(`[data-upgrade-card="${r.id}"]`);if(!o)continue;const{lv:k,isMax:s,cost:d,canAfford:a,pct:u}=p(r);o.classList.toggle("is-maxed",s),o.classList.toggle("is-affordable",!s&&a);const b=o.querySelector('[data-role="lv"]');b&&(b.textContent=`${m("levelShort")} ${k}/${r.maxLevel}`,b.classList.toggle("is-max",s));const v=o.querySelector('[data-role="bar"]');v&&(v.style.width=`${u}%`),o.querySelectorAll("[data-tick-lv]").forEach(E=>{const C=Number(E.dataset.tickLv||0);E.classList.toggle("is-hit",k>=C)});const R=o.querySelector('[data-role="milestones"]');R&&(R.innerHTML=T(r,k));const G=o.querySelector("[data-upgrade]");G&&(G.className=`btn ${s?"btn-maxed":a?"btn-primary":"btn-secondary btn-disabled"} upgrade-btn`,G.disabled=s,G.innerHTML=f(s,d))}};return c.querySelectorAll("[data-upgrade]").forEach(r=>{r.addEventListener("click",()=>{const o=r.dataset.upgrade,k=$.data.upgrades[o];if($.buyUpgrade(o)){const s=$.data.upgrades[o],a=J.find(u=>u.id===o)?.milestones.find(u=>u.level===s&&k<u.level);a&&(O.playRarityFanfare("rare"),y(`${w(a.label)}!`,"star")),S()}else O.playError(),y(m("notEnoughCoins"))})}),{refresh:S}}function Lt(c,y,p){return bt(c,y,p)}export{Lt as renderLocationsPanel,Ct as renderMuseumPanel,Dt as renderUpgradesPanel};
