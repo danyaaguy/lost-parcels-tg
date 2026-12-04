@@ -1,4 +1,4 @@
-import{u as g,t as e,n as S,b as x,f as u,s as w,D as R,C as U,g as Z,l as A,r as N,E as P,F as O}from"./bootstrapGame-sKV-HBMt.js";import{p as h}from"./index-Bh7CKPWu.js";import{T as B,c as V,o as _,b as X,a as q,d as j}from"./telegramShare-DITlyLfy.js";function D(c){return c.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function z(c,a,n,p){const t=h.isRewardedAvailable();c.open(`
+import{u as g,t as e,n as S,b as x,f as u,s as w,D as R,C as U,g as Z,l as A,r as N,E as P,F as O}from"./bootstrapGame-2akxPN7V.js";import{p as h}from"./index-DsVwWUlh.js";import{T as B,c as V,o as _,b as X,a as q,d as j}from"./telegramShare-DITlyLfy.js";function D(c){return c.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function z(c,a,n,p){const t=h.isRewardedAvailable();c.open(`
     <div class="modal-card" role="dialog" aria-modal="true">
       <div class="modal-emoji">${g("manager","hero")} ${g("ruble","hero")}</div>
       <div class="modal-title">${e("offlineTitle")}</div>
