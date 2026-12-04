@@ -1,12 +1,12 @@
-import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt,k as U,H as ft,J as st,K as X,M as yt,U as J,N as gt,f as ut,r as xt,I as $t,O as wt}from"./bootstrapGame-wTBttRDQ.js";import"./index-kk2wRRKc.js";const j=[{id:"garage",x:84,y:336,districtTint:"#F9ECDA",labelAlign:"left"},{id:"pickup",x:268,y:286,districtTint:"#EBF5FB",labelAlign:"right"},{id:"customs",x:80,y:176,districtTint:"#EEF0FA",labelAlign:"left"},{id:"auction_house",x:278,y:134,districtTint:"#F9ECF2",labelAlign:"right"},{id:"secret_vault",x:168,y:64,districtTint:"#E8F6EE",labelAlign:"center"}],Z=["M 84 336 C 122 340, 154 370, 175 322 S 198 284, 268 286","M 268 286 C 244 270, 225 255, 211 232 S 174 174, 80 176","M 80 176 C 106 134, 128 134, 158 148 S 198 132, 278 134","M 278 134 C 280 88, 236 64, 168 64"],t="#2B1B12",ot="#2B1B12";function mt(c){if(c<=0)return"";let y=Z[0];for(let p=1;p<Math.min(c,Z.length);p++)y+=" "+Z[p].replace(/^M\s+[\d.-]+\s+[\d.-]+\s+/,"");return y}function h(c,y,p=1,i="round"){return i==="pine"?`
-      <g transform="translate(${c}, ${y}) scale(${p})">
+import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt,c as U,H as yt,J as st,K as X,M as ft,U as J,N as gt,g as ut,r as xt,I as $t,O as wt}from"./bootstrapGame-DfdfJ2Pv.js";import"./index-hhLRETQe.js";const j=[{id:"garage",x:84,y:336,districtTint:"#F9ECDA",labelAlign:"left"},{id:"pickup",x:268,y:286,districtTint:"#EBF5FB",labelAlign:"right"},{id:"customs",x:80,y:176,districtTint:"#EEF0FA",labelAlign:"left"},{id:"auction_house",x:278,y:134,districtTint:"#F9ECF2",labelAlign:"right"},{id:"secret_vault",x:168,y:64,districtTint:"#E8F6EE",labelAlign:"center"}],Z=["M 84 336 C 122 340, 154 370, 175 322 S 198 284, 268 286","M 268 286 C 244 270, 225 255, 211 232 S 174 174, 80 176","M 80 176 C 106 134, 128 134, 158 148 S 198 132, 278 134","M 278 134 C 280 88, 236 64, 168 64"],t="#2B1B12",ot="#2B1B12";function mt(c){if(c<=0)return"";let f=Z[0];for(let p=1;p<Math.min(c,Z.length);p++)f+=" "+Z[p].replace(/^M\s+[\d.-]+\s+[\d.-]+\s+/,"");return f}function h(c,f,p=1,i="round"){return i==="pine"?`
+      <g transform="translate(${c}, ${f}) scale(${p})">
         <ellipse cx="0" cy="4.5" rx="7" ry="2.6" fill="rgba(32, 68, 46, 0.2)"/>
         <rect x="-1.6" y="0" width="3.2" height="5" rx="1" fill="#7D5838"/>
         <polygon points="0,-13 7.5,-2 -7.5,-2" fill="#3D7D5C" stroke="#285940" stroke-width="1.2" stroke-linejoin="round"/>
         <polygon points="0,-19 6,-8 -6,-8" fill="#509973" stroke="#285940" stroke-width="1.2" stroke-linejoin="round"/>
       </g>
     `:`
-    <g transform="translate(${c}, ${y}) scale(${p})">
+    <g transform="translate(${c}, ${f}) scale(${p})">
       <ellipse cx="0" cy="5.5" rx="8.5" ry="3" fill="rgba(46, 84, 38, 0.18)"/>
       <rect x="-1.8" y="0" width="3.6" height="5.5" rx="1" fill="#8C623E"/>
       <circle cx="-4" cy="-3.5" r="5.6" fill="#75B85B" stroke="#4D8538" stroke-width="1.2"/>
@@ -14,31 +14,31 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
       <circle cx="0" cy="-7" r="6.2" fill="#88CC6B" stroke="#4D8538" stroke-width="1.2"/>
       <circle cx="-1.5" cy="-8.8" r="2.1" fill="#B5E693" opacity="0.7"/>
     </g>
-  `}function tt(c,y,p=1){return`
-    <g transform="translate(${c}, ${y}) scale(${p})">
+  `}function tt(c,f,p=1){return`
+    <g transform="translate(${c}, ${f}) scale(${p})">
       <ellipse cx="0" cy="3.2" rx="7.5" ry="2.4" fill="rgba(46, 84, 38, 0.16)"/>
       <circle cx="-3.6" cy="0.5" r="3.8" fill="#6BB352" stroke="#487D36" stroke-width="1.1"/>
       <circle cx="3.8" cy="0.8" r="3.4" fill="#61A44A" stroke="#487D36" stroke-width="1.1"/>
       <circle cx="0" cy="-1.6" r="4.4" fill="#82C964" stroke="#487D36" stroke-width="1.1"/>
       <circle cx="-1.2" cy="-2.8" r="1.4" fill="#B8EA98" opacity="0.72"/>
     </g>
-  `}function O(c,y,p,i="#FFF8E8"){return`
-    <g transform="translate(${c}, ${y})">
+  `}function O(c,f,p,i="#FFF8E8"){return`
+    <g transform="translate(${c}, ${f})">
       <ellipse cx="0" cy="8.5" rx="13" ry="4" fill="rgba(72, 54, 34, 0.14)"/>
       <rect x="-10" y="-2" width="20" height="10" rx="2" fill="${i}" stroke="#9B8265" stroke-width="1.3"/>
       <polygon points="-12,-1.5 0,-10 12,-1.5" fill="${p}" stroke="#875940" stroke-width="1.3" stroke-linejoin="round"/>
       <rect x="-6.5" y="1" width="4" height="4" rx="0.8" fill="#BAE6FD" stroke="#8C7A66" stroke-width="0.9"/>
       <rect x="2" y="2" width="4.2" height="6" rx="0.8" fill="#C99663" stroke="#8C7A66" stroke-width="0.9"/>
     </g>
-  `}function Q(c,y,p,i=22,f=10){return`
-    <g transform="translate(${c}, ${y})">
-      <rect x="1.5" y="2" width="${i}" height="${f}" rx="2" fill="rgba(43, 55, 72, 0.18)"/>
-      <rect x="0" y="0" width="${i}" height="${f}" rx="2" fill="${p}" stroke="#52627A" stroke-width="1.2"/>
-      <line x1="${i*.28}" y1="1.5" x2="${i*.28}" y2="${f-1.5}" stroke="rgba(255,255,255,0.34)" stroke-width="1.1"/>
-      <line x1="${i*.54}" y1="1.5" x2="${i*.54}" y2="${f-1.5}" stroke="rgba(255,255,255,0.34)" stroke-width="1.1"/>
-      <line x1="${i*.78}" y1="1.5" x2="${i*.78}" y2="${f-1.5}" stroke="rgba(255,255,255,0.34)" stroke-width="1.1"/>
+  `}function Q(c,f,p,i=22,y=10){return`
+    <g transform="translate(${c}, ${f})">
+      <rect x="1.5" y="2" width="${i}" height="${y}" rx="2" fill="rgba(43, 55, 72, 0.18)"/>
+      <rect x="0" y="0" width="${i}" height="${y}" rx="2" fill="${p}" stroke="#52627A" stroke-width="1.2"/>
+      <line x1="${i*.28}" y1="1.5" x2="${i*.28}" y2="${y-1.5}" stroke="rgba(255,255,255,0.34)" stroke-width="1.1"/>
+      <line x1="${i*.54}" y1="1.5" x2="${i*.54}" y2="${y-1.5}" stroke="rgba(255,255,255,0.34)" stroke-width="1.1"/>
+      <line x1="${i*.78}" y1="1.5" x2="${i*.78}" y2="${y-1.5}" stroke="rgba(255,255,255,0.34)" stroke-width="1.1"/>
     </g>
-  `}function Ft(c,y){const p=y?'opacity="0.74" filter="saturate(0.32)"':"";let i="";switch(c){case"garage":i=`
+  `}function Ft(c,f){const p=f?'opacity="0.74" filter="saturate(0.32)"':"";let i="";switch(c){case"garage":i=`
         <ellipse cx="0" cy="20" rx="25" ry="4.5" fill="rgba(43,27,18,0.18)"/>
         <!-- Brick chimney behind right roof slope -->
         <rect x="10" y="-21" width="7" height="13" rx="1.8" fill="#D97136" stroke="${t}" stroke-width="1.9"/>
@@ -187,10 +187,10 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
         <circle cx="-1.8" cy="10" r="1" fill="${t}"/>
         <circle cx="1.8" cy="10" r="1" fill="${t}"/>
         <!-- 4 crisp ivory columns with capitals & bases flanking the entrance -->
-        ${[-19.5,-11.8,7.6,15.3].map(f=>`
-          <rect x="${f}" y="-6.2" width="4.2" height="20.4" fill="#FFFDF6" stroke="${t}" stroke-width="1.4"/>
-          <rect x="${f-1}" y="-7.6" width="6.2" height="2.4" rx="0.8" fill="#FFF3D6" stroke="${t}" stroke-width="1.2"/>
-          <rect x="${f-1}" y="13.2" width="6.2" height="2.3" rx="0.8" fill="#FFF3D6" stroke="${t}" stroke-width="1.2"/>
+        ${[-19.5,-11.8,7.6,15.3].map(y=>`
+          <rect x="${y}" y="-6.2" width="4.2" height="20.4" fill="#FFFDF6" stroke="${t}" stroke-width="1.4"/>
+          <rect x="${y-1}" y="-7.6" width="6.2" height="2.4" rx="0.8" fill="#FFF3D6" stroke="${t}" stroke-width="1.2"/>
+          <rect x="${y-1}" y="13.2" width="6.2" height="2.3" rx="0.8" fill="#FFF3D6" stroke="${t}" stroke-width="1.2"/>
         `).join("")}
         <!-- Golden triangular pediment with recessed tympanum & emblem -->
         <polygon points="-28.5,-7.5 0,-19 28.5,-7.5" fill="#FFE252" stroke="${t}" stroke-width="2.1" stroke-linejoin="round"/>
@@ -245,7 +245,7 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
         <circle cx="-0.7" cy="3.2" r="0.8" fill="#FFFDF6"/>
         <!-- Armored base step -->
         <rect x="-28" y="16.8" width="56" height="3.8" rx="1.6" fill="#3A4743" stroke="${t}" stroke-width="1.8"/>
-      `;break}return`<g ${p}>${i}</g>`}function bt(c,y,p){let i=$.data.currentLocation;const f=new Set($.data.unlockedLocations),T=$.data.currentLocation;let S=0;for(;S+1<j.length&&f.has(j[S].id)&&f.has(j[S+1].id);)S++;const L=mt(S),r=Math.max(6,S*3.4),o=e=>f.has(j[e].id)&&f.has(j[e+1].id),s=Z.map((e,n)=>{const l=o(n);return`
+      `;break}return`<g ${p}>${i}</g>`}function bt(c,f,p){let i=$.data.currentLocation;const y=new Set($.data.unlockedLocations),T=$.data.currentLocation;let S=0;for(;S+1<j.length&&y.has(j[S].id)&&y.has(j[S+1].id);)S++;const L=mt(S),r=Math.max(6,S*3.4),o=e=>y.has(j[e].id)&&y.has(j[e+1].id),s=Z.map((e,n)=>{const l=o(n);return`
       <path d="${e}" fill="none" stroke="${l?"rgba(54, 72, 34, 0.22)":"rgba(72, 58, 36, 0.14)"}" stroke-width="${l?17:13}" stroke-linecap="round" stroke-linejoin="round" transform="translate(0, ${l?2.6:1.8})"/>
     `}).join("")+Z.map((e,n)=>o(n)?`
         <!-- 3D Raised Embankment Ledge -->
@@ -285,7 +285,7 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
           <rect x="-5.5" y="-3.2" width="7.2" height="6.4" rx="1.4" fill="#FFE44D"/>
           <rect x="2.6" y="-3" width="3" height="6" rx="1" fill="#38BDF8" stroke="${t}" stroke-width="1"/>
         </g>
-      `:"",a=j.map(e=>{const n=W(e.id),l=f.has(e.id),F=T===e.id,g=i===e.id,x=!l&&$.canUnlockLocation(e.id)&&$.data.money>=n.unlockCost,A=F?"url(#npGradActive)":l?"url(#npGradUnlocked)":x?"url(#npGradGold)":"url(#npGradLocked)",B=F?"#0D8238":l?"#E6D4B4":x?"#C77406":"#D5C3A3",P=F?"#FFFDF6":l||x?ot:"#7A604E",N=F?`
+      `:"",a=j.map(e=>{const n=W(e.id),l=y.has(e.id),F=T===e.id,g=i===e.id,x=!l&&$.canUnlockLocation(e.id)&&$.data.money>=n.unlockCost,A=F?"url(#npGradActive)":l?"url(#npGradUnlocked)":x?"url(#npGradGold)":"url(#npGradLocked)",B=F?"#0D8238":l?"#E6D4B4":x?"#C77406":"#D5C3A3",P=F?"#FFFDF6":l||x?ot:"#7A604E",N=F?`
           <g transform="translate(27, -21)">
             <ellipse cx="0" cy="14" rx="5.5" ry="2" fill="rgba(43,27,18,0.22)"/>
             <g class="map-pin-bob">
@@ -384,13 +384,13 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
           </g>
           ${dt}
         </g>
-      `}).join(""),u=e=>{const n=W(e),l=f.has(e),F=T===e,x=$.canUnlockLocation(e)&&$.data.money>=n.unlockCost,A=Object.entries(n.parcelWeights).filter(([,P])=>P>0).map(([P])=>{const N=kt[P],M=w(N.name);return`<span class="map-tier-dot" style="--tier-color:${N.badgeColor}" title="${M}"><span class="tier-dot"></span><span class="map-tier-label">${M}</span></span>`}).join("");let B="";return F?B=`<button class="btn btn-secondary btn-disabled loc-btn" type="button" disabled>${U("check","sm")} ${m("locActive")}</button>`:l?B=`<button class="btn btn-primary loc-btn" type="button" data-act="go">${U("parcel","sm")} ${m("locSelect")}</button>`:B=`<button class="btn ${x?"btn-gold":"btn-secondary btn-disabled"} loc-btn" type="button" data-act="go">${U("lock","sm")} ${et(n.unlockCost)}</button>`,`
+      `}).join(""),u=e=>{const n=W(e),l=y.has(e),F=T===e,x=$.canUnlockLocation(e)&&$.data.money>=n.unlockCost,A=Object.entries(n.parcelWeights).filter(([,P])=>P>0).map(([P])=>{const N=kt[P],M=w(N.name);return`<span class="map-tier-dot" style="--tier-color:${N.badgeColor}" title="${M}"><span class="tier-dot"></span><span class="map-tier-label">${M}</span></span>`}).join("");let B="";return F?B=`<button class="btn btn-secondary btn-disabled loc-btn" type="button" disabled>${U("check","sm")} ${m("locActive")}</button>`:l?B=`<button class="btn btn-primary loc-btn" type="button" data-act="go">${U("parcel","sm")} ${m("locSelect")}</button>`:B=`<button class="btn ${x?"btn-gold":"btn-secondary btn-disabled"} loc-btn" type="button" data-act="go">${U("lock","sm")} ${et(n.unlockCost)}</button>`,`
       <div class="map-detail-top">
         <div class="map-detail-info">
           <div class="loc-name">${w(n.name)}</div>
           <div class="loc-sub">${w(n.subtitle)}</div>
           <div class="loc-stats">
-            <span class="loc-stat">${H("ruble","sm")} ×${ft(n.valueMultiplier,2)}</span>
+            <span class="loc-stat">${H("ruble","sm")} ×${yt(n.valueMultiplier,2)}</span>
             <span class="loc-stat loc-stat-luck">${H("clover","sm")} ${st(Math.round(n.rarityBonus*100),{signed:!0})}</span>
           </div>
         </div>
@@ -645,7 +645,7 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
           ${u(i)}
         </div>
       </div>
-    `;const v=c.querySelector(".map-detail-card"),R=Array.from(c.querySelectorAll("[data-map-loc]")),G=e=>{i=e;const n=W(i);for(const l of R){const F=l.dataset.mapLoc===i;l.classList.toggle("selected",F);const g=l.querySelector(".map-sel-ring");g&&(g.style.display=F?"":"none");const x=l.querySelector("[data-ped-rim]");x&&x.setAttribute("fill",F?"#E09A12":"#C9B799");const A=l.querySelector("[data-ped-top]");A&&(A.setAttribute("fill",F?"#FFE44D":A.dataset.tint||"#FFFDF6"),A.setAttribute("stroke-width",F?"2.3":"1.9"))}v&&(v.style.setProperty("--loc-accent",n.themeAccent),v.innerHTML=u(i))};for(const e of R){const n=()=>{const l=e.dataset.mapLoc;l&&l!==i&&(q.playClick(),G(l))};e.addEventListener("click",n),e.addEventListener("keydown",l=>{(l.key==="Enter"||l.key===" ")&&(l.preventDefault(),n())})}v?.addEventListener("click",e=>{if(e.target?.closest('[data-act="go"]'))if($.unlockOrSelectLocation(i))p();else if($.canUnlockLocation(i))q.playError(),y(m("notEnoughCoins"));else{q.playError();const l=pt(i);y(l?`${m("locLockedPrev")} ${w(l.name)}`:m("locLockedPrev"))}});const E=()=>{for(const e of R){const n=e.dataset.mapLoc;if(!n)continue;const l=W(n);if(f.has(n))continue;const g=$.canUnlockLocation(n)&&$.data.money>=l.unlockCost;e.classList.toggle("can-unlock",g);const x=e.querySelector("[data-plate-ledge]");x&&x.setAttribute("fill",g?"#C77406":"#D5C3A3");const A=e.querySelector("[data-plate-fill]");A&&A.setAttribute("fill",g?"url(#npGradGold)":"url(#npGradLocked)");const B=e.querySelector("[data-plate-text]");B&&B.setAttribute("fill",g?ot:"#7A604E");const P=e.querySelector("[data-lock-pulse]");P&&P.classList.toggle("map-lock-pulse",g);const N=e.querySelector("[data-lock-circle]");N&&N.setAttribute("fill",g?"#FFE44D":"#EFE2C8");const M=e.querySelector("[data-lock-body]");M&&M.setAttribute("fill",g?"#FFAD14":"#D9C3A3");const D=e.querySelector("[data-price-text]");D&&D.setAttribute("fill",g?"#A35706":"#7A604E")}v&&(v.innerHTML=u(i))},C=c.querySelector(".map-canvas-card"),I=c.querySelector(".location-map-svg"),V=356,Y=394,at=180,nt=201,ct=1.32,z=()=>{if(!C||!I)return;const e=C.clientWidth,n=C.clientHeight;if(e<=0||n<=0)return;const l=Math.min(e/V,n/Y),F=Math.min(ct,l),g=e/F,x=n/F,A=at-g/2,B=nt-x/2;I.setAttribute("viewBox",`${A.toFixed(1)} ${B.toFixed(1)} ${g.toFixed(1)} ${x.toFixed(1)}`)};z();let _=null;return typeof ResizeObserver<"u"&&C&&(_=new ResizeObserver(z),_.observe(C)),window.addEventListener("resize",z),{refresh:E,destroy:()=>{_?.disconnect(),_=null,window.removeEventListener("resize",z)}}}function Ct(c,y){const p=new Set($.data.collectionIds);let i="all";const f=X.map(s=>{const d=yt(s.id),a=d.filter(u=>p.has(u.id)).length;return{col:s,items:d,haveCount:a,complete:a===d.length}}),T=()=>(i==="all"?f:f.filter(d=>d.col.id===i)).map(({col:d,items:a,haveCount:u,complete:b})=>{const v=Math.round(u/Math.max(1,a.length)*100),R=a.map(E=>{const C=p.has(E.id),I=ut[E.rarity],V=E.rarity==="mythic",Y=V?58:48;return`
+    `;const v=c.querySelector(".map-detail-card"),R=Array.from(c.querySelectorAll("[data-map-loc]")),G=e=>{i=e;const n=W(i);for(const l of R){const F=l.dataset.mapLoc===i;l.classList.toggle("selected",F);const g=l.querySelector(".map-sel-ring");g&&(g.style.display=F?"":"none");const x=l.querySelector("[data-ped-rim]");x&&x.setAttribute("fill",F?"#E09A12":"#C9B799");const A=l.querySelector("[data-ped-top]");A&&(A.setAttribute("fill",F?"#FFE44D":A.dataset.tint||"#FFFDF6"),A.setAttribute("stroke-width",F?"2.3":"1.9"))}v&&(v.style.setProperty("--loc-accent",n.themeAccent),v.innerHTML=u(i))};for(const e of R){const n=()=>{const l=e.dataset.mapLoc;l&&l!==i&&(q.playClick(),G(l))};e.addEventListener("click",n),e.addEventListener("keydown",l=>{(l.key==="Enter"||l.key===" ")&&(l.preventDefault(),n())})}v?.addEventListener("click",e=>{if(e.target?.closest('[data-act="go"]'))if($.unlockOrSelectLocation(i))p();else if($.canUnlockLocation(i))q.playError(),f(m("notEnoughCoins"));else{q.playError();const l=pt(i);f(l?`${m("locLockedPrev")} ${w(l.name)}`:m("locLockedPrev"))}});const E=()=>{for(const e of R){const n=e.dataset.mapLoc;if(!n)continue;const l=W(n);if(y.has(n))continue;const g=$.canUnlockLocation(n)&&$.data.money>=l.unlockCost;e.classList.toggle("can-unlock",g);const x=e.querySelector("[data-plate-ledge]");x&&x.setAttribute("fill",g?"#C77406":"#D5C3A3");const A=e.querySelector("[data-plate-fill]");A&&A.setAttribute("fill",g?"url(#npGradGold)":"url(#npGradLocked)");const B=e.querySelector("[data-plate-text]");B&&B.setAttribute("fill",g?ot:"#7A604E");const P=e.querySelector("[data-lock-pulse]");P&&P.classList.toggle("map-lock-pulse",g);const N=e.querySelector("[data-lock-circle]");N&&N.setAttribute("fill",g?"#FFE44D":"#EFE2C8");const M=e.querySelector("[data-lock-body]");M&&M.setAttribute("fill",g?"#FFAD14":"#D9C3A3");const D=e.querySelector("[data-price-text]");D&&D.setAttribute("fill",g?"#A35706":"#7A604E")}v&&(v.innerHTML=u(i))},C=c.querySelector(".map-canvas-card"),I=c.querySelector(".location-map-svg"),V=356,Y=394,at=180,nt=201,ct=1.32,z=()=>{if(!C||!I)return;const e=C.clientWidth,n=C.clientHeight;if(e<=0||n<=0)return;const l=Math.min(e/V,n/Y),F=Math.min(ct,l),g=e/F,x=n/F,A=at-g/2,B=nt-x/2;I.setAttribute("viewBox",`${A.toFixed(1)} ${B.toFixed(1)} ${g.toFixed(1)} ${x.toFixed(1)}`)};z();let _=null;return typeof ResizeObserver<"u"&&C&&(_=new ResizeObserver(z),_.observe(C)),window.addEventListener("resize",z),{refresh:E,destroy:()=>{_?.disconnect(),_=null,window.removeEventListener("resize",z)}}}function Ct(c,f){const p=new Set($.data.collectionIds);let i="all";const y=X.map(s=>{const d=ft(s.id),a=d.filter(u=>p.has(u.id)).length;return{col:s,items:d,haveCount:a,complete:a===d.length}}),T=()=>(i==="all"?y:y.filter(d=>d.col.id===i)).map(({col:d,items:a,haveCount:u,complete:b})=>{const v=Math.round(u/Math.max(1,a.length)*100),R=a.map(E=>{const C=p.has(E.id),I=ut[E.rarity],V=E.rarity==="mythic",Y=V?58:48;return`
               <button
                 type="button"
                 class="museum-slot ${C?"owned":"locked"} ${V?"is-mythic":""}"
@@ -692,7 +692,7 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
         <span>${m("museumAll")}</span>
         <span class="hall-filter-num">${p.size}/${gt.length}</span>
       </button>
-    `,d=f.map(({col:a,items:u,haveCount:b,complete:v})=>`
+    `,d=y.map(({col:a,items:u,haveCount:b,complete:v})=>`
         <button
           type="button"
           class="hall-filter-chip ${i===a.id?"active":""} ${v?"is-done":""}"
@@ -714,7 +714,7 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
 
       <div class="panel-scroll museum-halls-host">${T()}</div>
     </div>
-  `;const L=c.querySelector(".museum-filter-bar"),r=c.querySelector(".museum-halls-host"),o=()=>{r?.querySelectorAll("[data-exhibit-id]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.exhibitId;if(!d)return;const a=$t[d];if(!a)return;const u=X.find(b=>b.id===a.collection)||X[0];q.playClick(),y(a,u,p.has(a.id))})})};(()=>{L?.querySelectorAll("[data-hall]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.hall||"all";d!==i&&(q.playClick(),i=d,L.querySelectorAll("[data-hall]").forEach(a=>{a.classList.toggle("active",a.dataset.hall===i)}),s.scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"}),r&&(r.innerHTML=T(),r.scrollTop=0,o()))})})})(),o()}function Dt(c,y){const p=r=>{const o=$.data.upgrades[r.id],k=o>=r.maxLevel,s=wt(r.id,o),d=$.data.money>=s,a=Math.round(o/r.maxLevel*100);return{lv:o,isMax:k,cost:s,canAfford:d,pct:a}},i=(r,o)=>r.milestones.filter(k=>k.level>0&&k.level<r.maxLevel).map(k=>{const s=Math.round(k.level/r.maxLevel*1e3)/10;return`<span class="upgrade-bar-tick ${o>=k.level?"is-hit":""}" data-tick-lv="${k.level}" style="left:${s}%"></span>`}).join(""),f=(r,o)=>r?`${U("check","xs")}<span>${m("maxLevel")}</span>`:`${U("arrowUp","xs")}<span>${et(o)}</span>`,T=(r,o)=>!r.milestones||r.milestones.length===0?"":r.milestones.map(k=>{const s=o>=k.level;return`
+  `;const L=c.querySelector(".museum-filter-bar"),r=c.querySelector(".museum-halls-host"),o=()=>{r?.querySelectorAll("[data-exhibit-id]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.exhibitId;if(!d)return;const a=$t[d];if(!a)return;const u=X.find(b=>b.id===a.collection)||X[0];q.playClick(),f(a,u,p.has(a.id))})})};(()=>{L?.querySelectorAll("[data-hall]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.hall||"all";d!==i&&(q.playClick(),i=d,L.querySelectorAll("[data-hall]").forEach(a=>{a.classList.toggle("active",a.dataset.hall===i)}),s.scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"}),r&&(r.innerHTML=T(),r.scrollTop=0,o()))})})})(),o()}function Dt(c,f){const p=r=>{const o=$.data.upgrades[r.id],k=o>=r.maxLevel,s=wt(r.id,o),d=$.data.money>=s,a=Math.round(o/r.maxLevel*100);return{lv:o,isMax:k,cost:s,canAfford:d,pct:a}},i=(r,o)=>r.milestones.filter(k=>k.level>0&&k.level<r.maxLevel).map(k=>{const s=Math.round(k.level/r.maxLevel*1e3)/10;return`<span class="upgrade-bar-tick ${o>=k.level?"is-hit":""}" data-tick-lv="${k.level}" style="left:${s}%"></span>`}).join(""),y=(r,o)=>r?`${U("check","xs")}<span>${m("maxLevel")}</span>`:`${U("arrowUp","xs")}<span>${et(o)}</span>`,T=(r,o)=>!r.milestones||r.milestones.length===0?"":r.milestones.map(k=>{const s=o>=k.level;return`
           <span class="upgrade-ms-chip ${s?"is-unlocked":""}">
             ${s?U("check","xs"):`<span class="ms-lv">${m("levelShort")}${k.level}</span>`}
             <span>${w(k.label)}</span>
@@ -748,7 +748,7 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
               data-upgrade="${r.id}"
               ${k?"disabled":""}
             >
-              ${f(k,s)}
+              ${y(k,s)}
             </button>
           </div>
         </div>
@@ -763,4 +763,4 @@ import{b as $,o as W,l as w,n as et,L as ht,u as H,t as m,s as q,G as pt,a as kt
         <div class="upgrade-list">${S}</div>
       </div>
     </div>
-  `;const L=()=>{for(const r of J){const o=c.querySelector(`[data-upgrade-card="${r.id}"]`);if(!o)continue;const{lv:k,isMax:s,cost:d,canAfford:a,pct:u}=p(r);o.classList.toggle("is-maxed",s),o.classList.toggle("is-affordable",!s&&a);const b=o.querySelector('[data-role="lv"]');b&&(b.textContent=`${m("levelShort")} ${k}/${r.maxLevel}`,b.classList.toggle("is-max",s));const v=o.querySelector('[data-role="bar"]');v&&(v.style.width=`${u}%`),o.querySelectorAll("[data-tick-lv]").forEach(E=>{const C=Number(E.dataset.tickLv||0);E.classList.toggle("is-hit",k>=C)});const R=o.querySelector('[data-role="milestones"]');R&&(R.innerHTML=T(r,k));const G=o.querySelector("[data-upgrade]");G&&(G.className=`btn ${s?"btn-maxed":a?"btn-primary":"btn-secondary btn-disabled"} upgrade-btn`,G.disabled=s,G.innerHTML=f(s,d))}};return c.querySelectorAll("[data-upgrade]").forEach(r=>{r.addEventListener("click",()=>{const o=r.dataset.upgrade,k=$.data.upgrades[o];if($.buyUpgrade(o)){const s=$.data.upgrades[o],a=J.find(u=>u.id===o)?.milestones.find(u=>u.level===s&&k<u.level);a&&(q.playRarityFanfare("rare"),y(`${w(a.label)}!`,"star")),L()}else q.playError(),y(m("notEnoughCoins"))})}),{refresh:L}}function Bt(c,y,p){return bt(c,y,p)}export{Bt as renderLocationsPanel,Ct as renderMuseumPanel,Dt as renderUpgradesPanel};
+  `;const L=()=>{for(const r of J){const o=c.querySelector(`[data-upgrade-card="${r.id}"]`);if(!o)continue;const{lv:k,isMax:s,cost:d,canAfford:a,pct:u}=p(r);o.classList.toggle("is-maxed",s),o.classList.toggle("is-affordable",!s&&a);const b=o.querySelector('[data-role="lv"]');b&&(b.textContent=`${m("levelShort")} ${k}/${r.maxLevel}`,b.classList.toggle("is-max",s));const v=o.querySelector('[data-role="bar"]');v&&(v.style.width=`${u}%`),o.querySelectorAll("[data-tick-lv]").forEach(E=>{const C=Number(E.dataset.tickLv||0);E.classList.toggle("is-hit",k>=C)});const R=o.querySelector('[data-role="milestones"]');R&&(R.innerHTML=T(r,k));const G=o.querySelector("[data-upgrade]");G&&(G.className=`btn ${s?"btn-maxed":a?"btn-primary":"btn-secondary btn-disabled"} upgrade-btn`,G.disabled=s,G.innerHTML=y(s,d))}};return c.querySelectorAll("[data-upgrade]").forEach(r=>{r.addEventListener("click",()=>{const o=r.dataset.upgrade,k=$.data.upgrades[o];if($.buyUpgrade(o)){const s=$.data.upgrades[o],a=J.find(u=>u.id===o)?.milestones.find(u=>u.level===s&&k<u.level);a&&(q.playRarityFanfare("rare"),f(`${w(a.label)}!`,"star")),L()}else q.playError(),f(m("notEnoughCoins"))})}),{refresh:L}}function Bt(c,f,p){return bt(c,f,p)}export{Bt as renderLocationsPanel,Ct as renderMuseumPanel,Dt as renderUpgradesPanel};
