@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danyaaguy.github.io/lost-parcels-tg/sitemap.xml
