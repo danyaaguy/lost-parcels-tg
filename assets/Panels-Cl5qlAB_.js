@@ -1,4 +1,4 @@
-import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as kt,a as ft,b as U,a5 as yt,a6 as at,a7 as J,a8 as gt,a9 as tt,aa as ut,g as xt,r as $t,I as wt,ab as mt}from"./bootstrapGame-8Mfp6Rnz.js";import"./index-PfcxtNJu.js";const j=[{id:"garage",x:84,y:336,districtTint:"#F9ECDA",labelAlign:"left"},{id:"pickup",x:268,y:286,districtTint:"#EBF5FB",labelAlign:"right"},{id:"customs",x:80,y:176,districtTint:"#EEF0FA",labelAlign:"left"},{id:"auction_house",x:278,y:134,districtTint:"#F9ECF2",labelAlign:"right"},{id:"secret_vault",x:168,y:64,districtTint:"#E8F6EE",labelAlign:"center"}],Z=["M 84 336 C 122 340, 154 370, 175 322 S 198 284, 268 286","M 268 286 C 244 270, 225 255, 211 232 S 174 174, 80 176","M 80 176 C 106 134, 128 134, 158 148 S 198 132, 278 134","M 278 134 C 280 88, 236 64, 168 64"],t="#2B1B12",st="#2B1B12";function Ft(c){if(c<=0)return"";let y=Z[0];for(let p=1;p<Math.min(c,Z.length);p++)y+=" "+Z[p].replace(/^M\s+[\d.-]+\s+[\d.-]+\s+/,"");return y}function h(c,y,p=1,i="round"){return i==="pine"?`
+import{f as $,o as W,l as w,L as K,n as it,M as pt,u as H,t as m,s as q,N as kt,a as ft,b as U,O as yt,Q as at,S as J,T as gt,U as tt,V as ut,g as xt,r as $t,I as wt,X as mt}from"./bootstrapGame-LTkoPupa.js";import"./index-12C7gBD7.js";import"./telegramShare-CmYquGc8.js";const j=[{id:"garage",x:84,y:336,districtTint:"#F9ECDA",labelAlign:"left"},{id:"pickup",x:268,y:286,districtTint:"#EBF5FB",labelAlign:"right"},{id:"customs",x:80,y:176,districtTint:"#EEF0FA",labelAlign:"left"},{id:"auction_house",x:278,y:134,districtTint:"#F9ECF2",labelAlign:"right"},{id:"secret_vault",x:168,y:64,districtTint:"#E8F6EE",labelAlign:"center"}],Z=["M 84 336 C 122 340, 154 370, 175 322 S 198 284, 268 286","M 268 286 C 244 270, 225 255, 211 232 S 174 174, 80 176","M 80 176 C 106 134, 128 134, 158 148 S 198 132, 278 134","M 278 134 C 280 88, 236 64, 168 64"],t="#2B1B12",st="#2B1B12";function Ft(c){if(c<=0)return"";let y=Z[0];for(let p=1;p<Math.min(c,Z.length);p++)y+=" "+Z[p].replace(/^M\s+[\d.-]+\s+[\d.-]+\s+/,"");return y}function h(c,y,p=1,i="round"){return i==="pine"?`
       <g transform="translate(${c}, ${y}) scale(${p})">
         <ellipse cx="0" cy="4.5" rx="7" ry="2.6" fill="rgba(32, 68, 46, 0.2)"/>
         <rect x="-1.6" y="0" width="3.2" height="5" rx="1" fill="#7D5838"/>
@@ -22,7 +22,7 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
       <circle cx="0" cy="-1.6" r="4.4" fill="#82C964" stroke="#487D36" stroke-width="1.1"/>
       <circle cx="-1.2" cy="-2.8" r="1.4" fill="#B8EA98" opacity="0.72"/>
     </g>
-  `}function N(c,y,p,i="#FFF8E8"){return`
+  `}function O(c,y,p,i="#FFF8E8"){return`
     <g transform="translate(${c}, ${y})">
       <ellipse cx="0" cy="8.5" rx="13" ry="4" fill="rgba(72, 54, 34, 0.14)"/>
       <rect x="-10" y="-2" width="20" height="10" rx="2" fill="${i}" stroke="#9B8265" stroke-width="1.3"/>
@@ -285,7 +285,7 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
           <rect x="-5.5" y="-3.2" width="7.2" height="6.4" rx="1.4" fill="#FFE44D"/>
           <rect x="2.6" y="-3" width="3" height="6" rx="1" fill="#38BDF8" stroke="${t}" stroke-width="1"/>
         </g>
-      `:"",a=j.map(e=>{const n=W(e.id),l=f.has(e.id),F=T===e.id,g=i===e.id,x=!l&&$.canUnlockLocation(e.id)&&$.data.money>=n.unlockCost,A=F?"url(#npGradActive)":l?"url(#npGradUnlocked)":x?"url(#npGradGold)":"url(#npGradLocked)",B=F?"#0D8238":l?"#E6D4B4":x?"#C77406":"#D5C3A3",P=F?"#FFFDF6":l||x?st:"#7A604E",q=F?`
+      `:"",a=j.map(e=>{const n=W(e.id),l=f.has(e.id),F=T===e.id,g=i===e.id,x=!l&&$.canUnlockLocation(e.id)&&$.data.money>=n.unlockCost,A=F?"url(#npGradActive)":l?"url(#npGradUnlocked)":x?"url(#npGradGold)":"url(#npGradLocked)",B=F?"#0D8238":l?"#E6D4B4":x?"#C77406":"#D5C3A3",P=F?"#FFFDF6":l||x?st:"#7A604E",N=F?`
           <g transform="translate(27, -21)">
             <ellipse cx="0" cy="14" rx="5.5" ry="2" fill="rgba(43,27,18,0.22)"/>
             <g class="map-pin-bob">
@@ -359,7 +359,7 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
           <g class="map-landmark-art" transform="translate(0, -1) scale(1.06)">
             ${bt(e.id,!l)}
           </g>
-          ${q}
+          ${N}
 
           <!-- Tactile Pop-Craft Name Plate with True Curved Bottom Inset & Soft Feathered Shadow -->
           <g transform="translate(${rt}, 24)" filter="url(#mapBadgeShadow)">
@@ -384,7 +384,7 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
           </g>
           ${ht}
         </g>
-      `}).join(""),u=e=>{const n=W(e),l=f.has(e),F=T===e,x=$.canUnlockLocation(e)&&$.data.money>=n.unlockCost,A=Object.entries(n.parcelWeights).filter(([,P])=>P>0).map(([P])=>{const q=ft[P],M=w(q.name);return`<span class="map-tier-dot" style="--tier-color:${q.badgeColor}" title="${M}"><span class="tier-dot"></span><span class="map-tier-label">${M}</span></span>`}).join("");let B="";return F?B=`<button class="btn btn-secondary btn-disabled loc-btn" type="button" disabled>${U("check","sm")} ${m("locActive")}</button>`:l?B=`<button class="btn btn-primary loc-btn" type="button" data-act="go">${U("parcel","sm")} ${m("locSelect")}</button>`:K(n.order)||(B=`<button class="btn ${x?"btn-gold":"btn-secondary btn-disabled"} loc-btn" type="button" data-act="go">${U("lock","sm")} ${it(n.unlockCost)}</button>`),`
+      `}).join(""),u=e=>{const n=W(e),l=f.has(e),F=T===e,x=$.canUnlockLocation(e)&&$.data.money>=n.unlockCost,A=Object.entries(n.parcelWeights).filter(([,P])=>P>0).map(([P])=>{const N=ft[P],M=w(N.name);return`<span class="map-tier-dot" style="--tier-color:${N.badgeColor}" title="${M}"><span class="tier-dot"></span><span class="map-tier-label">${M}</span></span>`}).join("");let B="";return F?B=`<button class="btn btn-secondary btn-disabled loc-btn" type="button" disabled>${U("check","sm")} ${m("locActive")}</button>`:l?B=`<button class="btn btn-primary loc-btn" type="button" data-act="go">${U("parcel","sm")} ${m("locSelect")}</button>`:K(n.order)||(B=`<button class="btn ${x?"btn-gold":"btn-secondary btn-disabled"} loc-btn" type="button" data-act="go">${U("lock","sm")} ${it(n.unlockCost)}</button>`),`
       <div class="map-detail-top">
         <div class="map-detail-info">
           <div class="loc-name">${w(n.name)}</div>
@@ -480,13 +480,13 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
               ${h(-64,178,.92,"pine")}
               ${h(-92,198,.84,"round")}
               ${h(-148,214,.95,"pine")}
-              ${N(-118,326,"#E3844E")}
+              ${O(-118,326,"#E3844E")}
               ${h(-84,340,.86,"round")}
               ${h(-156,344,.9,"round")}
               ${h(-56,104,.82,"pine")}
               ${h(412,134,.88,"round")}
               ${h(446,154,.78,"pine")}
-              ${N(428,286,"#5AAEE0")}
+              ${O(428,286,"#5AAEE0")}
               ${h(394,314,.86,"round")}
               ${h(468,304,.92,"round")}
               ${h(512,140,.85,"round")}
@@ -514,9 +514,9 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
             <g>
               <rect x="210" y="256" width="146" height="118" rx="22" fill="#F1E4C6" stroke="#D4C09A" stroke-width="1.7"/>
               <rect x="220" y="264" width="126" height="102" rx="16" fill="#F7EED8" opacity="0.72"/>
-              ${N(328,286,"#5AAEE0")}
-              ${N(326,336,"#E8836B")}
-              ${N(244,368,"#E6B35A")}
+              ${O(328,286,"#5AAEE0")}
+              ${O(326,336,"#E8836B")}
+              ${O(244,368,"#E6B35A")}
               ${h(186,272,.74,"round")}
               ${h(342,314,.75,"round")}
             </g>
@@ -524,8 +524,8 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
             <!-- 5) SOUTH-WEST SUBURBS (Garage cozy green yard, cottages, trees & roadside hedges) -->
             <g>
               <ellipse cx="92" cy="348" rx="74" ry="40" fill="#EBF4C3" stroke="#C5DA92" stroke-width="1.6"/>
-              ${N(28,320,"#E3844E")}
-              ${N(160,376,"#D97B4A")}
+              ${O(28,320,"#E3844E")}
+              ${O(160,376,"#D97B4A")}
               ${h(34,362,.88,"round")}
               ${h(56,304,.76,"round")}
               ${h(142,314,.76,"round")}
@@ -645,7 +645,7 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
           ${u(i)}
         </div>
       </div>
-    `;const v=c.querySelector(".map-detail-card"),R=Array.from(c.querySelectorAll("[data-map-loc]")),G=e=>{i=e;const n=W(i);for(const l of R){const F=l.dataset.mapLoc===i;l.classList.toggle("selected",F);const g=l.querySelector(".map-sel-ring");g&&(g.style.display=F?"":"none");const x=l.querySelector("[data-ped-rim]");x&&x.setAttribute("fill",F?"#E09A12":"#C9B799");const A=l.querySelector("[data-ped-top]");A&&(A.setAttribute("fill",F?"#FFE44D":A.dataset.tint||"#FFFDF6"),A.setAttribute("stroke-width",F?"2.3":"1.9"))}v&&(v.style.setProperty("--loc-accent",n.themeAccent),v.innerHTML=u(i))};for(const e of R){const n=()=>{const l=e.dataset.mapLoc;l&&l!==i&&(O.playClick(),G(l))};e.addEventListener("click",n),e.addEventListener("keydown",l=>{(l.key==="Enter"||l.key===" ")&&(l.preventDefault(),n())})}v?.addEventListener("click",e=>{if(e.target?.closest('[data-act="go"]'))if($.unlockOrSelectLocation(i))p();else if($.canUnlockLocation(i))O.playError(),y(m("notEnoughCoins"));else{O.playError();const l=kt(i);y(l?`${m("locLockedPrev")} ${w(l.name)}`:m("locLockedPrev"))}});const E=()=>{for(const e of R){const n=e.dataset.mapLoc;if(!n)continue;const l=W(n);if(f.has(n))continue;const g=$.canUnlockLocation(n)&&$.data.money>=l.unlockCost;e.classList.toggle("can-unlock",g);const x=e.querySelector("[data-plate-ledge]");x&&x.setAttribute("fill",g?"#C77406":"#D5C3A3");const A=e.querySelector("[data-plate-fill]");A&&A.setAttribute("fill",g?"url(#npGradGold)":"url(#npGradLocked)");const B=e.querySelector("[data-plate-text]");B&&B.setAttribute("fill",g?st:"#7A604E");const P=e.querySelector("[data-lock-pulse]");P&&P.classList.toggle("map-lock-pulse",g);const q=e.querySelector("[data-lock-circle]");q&&q.setAttribute("fill",g?"#FFE44D":"#EFE2C8");const M=e.querySelector("[data-lock-body]");M&&M.setAttribute("fill",g?"#FFAD14":"#D9C3A3"),K(l.order);const D=e.querySelector("[data-price-text]");D&&D.setAttribute("fill",g?"#A35706":"#7A604E")}v&&(v.innerHTML=u(i))},C=c.querySelector(".map-canvas-card"),I=c.querySelector(".location-map-svg"),V=356,Y=394,nt=180,ct=201,dt=1.32,z=()=>{if(!C||!I)return;const e=C.clientWidth,n=C.clientHeight;if(e<=0||n<=0)return;const l=Math.min(e/V,n/Y),F=Math.min(dt,l),g=e/F,x=n/F,A=nt-g/2,B=ct-x/2;I.setAttribute("viewBox",`${A.toFixed(1)} ${B.toFixed(1)} ${g.toFixed(1)} ${x.toFixed(1)}`)};z();let _=null;return typeof ResizeObserver<"u"&&C&&(_=new ResizeObserver(z),_.observe(C)),window.addEventListener("resize",z),{refresh:E,destroy:()=>{_?.disconnect(),_=null,window.removeEventListener("resize",z)}}}function Dt(c,y){const p=new Set($.data.collectionIds);let i="all";const f=J.map(s=>{const d=gt(s.id),a=d.filter(u=>p.has(u.id)).length;return{col:s,items:d,haveCount:a,complete:a===d.length}}),T=()=>(i==="all"?f:f.filter(d=>d.col.id===i)).map(({col:d,items:a,haveCount:u,complete:b})=>{const v=Math.round(u/Math.max(1,a.length)*100),R=a.map(E=>{const C=p.has(E.id),I=xt[E.rarity],V=E.rarity==="mythic",Y=V?58:48;return`
+    `;const v=c.querySelector(".map-detail-card"),R=Array.from(c.querySelectorAll("[data-map-loc]")),G=e=>{i=e;const n=W(i);for(const l of R){const F=l.dataset.mapLoc===i;l.classList.toggle("selected",F);const g=l.querySelector(".map-sel-ring");g&&(g.style.display=F?"":"none");const x=l.querySelector("[data-ped-rim]");x&&x.setAttribute("fill",F?"#E09A12":"#C9B799");const A=l.querySelector("[data-ped-top]");A&&(A.setAttribute("fill",F?"#FFE44D":A.dataset.tint||"#FFFDF6"),A.setAttribute("stroke-width",F?"2.3":"1.9"))}v&&(v.style.setProperty("--loc-accent",n.themeAccent),v.innerHTML=u(i))};for(const e of R){const n=()=>{const l=e.dataset.mapLoc;l&&l!==i&&(q.playClick(),G(l))};e.addEventListener("click",n),e.addEventListener("keydown",l=>{(l.key==="Enter"||l.key===" ")&&(l.preventDefault(),n())})}v?.addEventListener("click",e=>{if(e.target?.closest('[data-act="go"]'))if($.unlockOrSelectLocation(i))p();else if($.canUnlockLocation(i))q.playError(),y(m("notEnoughCoins"));else{q.playError();const l=kt(i);y(l?`${m("locLockedPrev")} ${w(l.name)}`:m("locLockedPrev"))}});const E=()=>{for(const e of R){const n=e.dataset.mapLoc;if(!n)continue;const l=W(n);if(f.has(n))continue;const g=$.canUnlockLocation(n)&&$.data.money>=l.unlockCost;e.classList.toggle("can-unlock",g);const x=e.querySelector("[data-plate-ledge]");x&&x.setAttribute("fill",g?"#C77406":"#D5C3A3");const A=e.querySelector("[data-plate-fill]");A&&A.setAttribute("fill",g?"url(#npGradGold)":"url(#npGradLocked)");const B=e.querySelector("[data-plate-text]");B&&B.setAttribute("fill",g?st:"#7A604E");const P=e.querySelector("[data-lock-pulse]");P&&P.classList.toggle("map-lock-pulse",g);const N=e.querySelector("[data-lock-circle]");N&&N.setAttribute("fill",g?"#FFE44D":"#EFE2C8");const M=e.querySelector("[data-lock-body]");M&&M.setAttribute("fill",g?"#FFAD14":"#D9C3A3"),K(l.order);const D=e.querySelector("[data-price-text]");D&&D.setAttribute("fill",g?"#A35706":"#7A604E")}v&&(v.innerHTML=u(i))},C=c.querySelector(".map-canvas-card"),I=c.querySelector(".location-map-svg"),V=356,Y=394,nt=180,ct=201,dt=1.32,z=()=>{if(!C||!I)return;const e=C.clientWidth,n=C.clientHeight;if(e<=0||n<=0)return;const l=Math.min(e/V,n/Y),F=Math.min(dt,l),g=e/F,x=n/F,A=nt-g/2,B=ct-x/2;I.setAttribute("viewBox",`${A.toFixed(1)} ${B.toFixed(1)} ${g.toFixed(1)} ${x.toFixed(1)}`)};z();let _=null;return typeof ResizeObserver<"u"&&C&&(_=new ResizeObserver(z),_.observe(C)),window.addEventListener("resize",z),{refresh:E,destroy:()=>{_?.disconnect(),_=null,window.removeEventListener("resize",z)}}}function Bt(c,y){const p=new Set($.data.collectionIds);let i="all";const f=J.map(s=>{const d=gt(s.id),a=d.filter(u=>p.has(u.id)).length;return{col:s,items:d,haveCount:a,complete:a===d.length}}),T=()=>(i==="all"?f:f.filter(d=>d.col.id===i)).map(({col:d,items:a,haveCount:u,complete:b})=>{const v=Math.round(u/Math.max(1,a.length)*100),R=a.map(E=>{const C=p.has(E.id),I=xt[E.rarity],V=E.rarity==="mythic",Y=V?58:48;return`
               <button
                 type="button"
                 class="museum-slot ${C?"owned":"locked"} ${V?"is-mythic":""}"
@@ -714,7 +714,7 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
 
       <div class="panel-scroll museum-halls-host">${T()}</div>
     </div>
-  `;const L=c.querySelector(".museum-filter-bar"),r=c.querySelector(".museum-halls-host"),o=()=>{r?.querySelectorAll("[data-exhibit-id]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.exhibitId;if(!d)return;const a=wt[d];if(!a)return;const u=J.find(b=>b.id===a.collection)||J[0];O.playClick(),y(a,u,p.has(a.id))})})};(()=>{L?.querySelectorAll("[data-hall]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.hall||"all";d!==i&&(O.playClick(),i=d,L.querySelectorAll("[data-hall]").forEach(a=>{a.classList.toggle("active",a.dataset.hall===i)}),s.scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"}),r&&(r.innerHTML=T(),r.scrollTop=0,o()))})})})(),o()}function Bt(c,y){const p=r=>{const o=$.data.upgrades[r.id],k=o>=r.maxLevel,s=mt(r.id,o),d=$.data.money>=s,a=Math.round(o/r.maxLevel*100);return{lv:o,isMax:k,cost:s,canAfford:d,pct:a}},i=(r,o)=>r.milestones.filter(k=>k.level>0&&k.level<r.maxLevel).map(k=>{const s=Math.round(k.level/r.maxLevel*1e3)/10;return`<span class="upgrade-bar-tick ${o>=k.level?"is-hit":""}" data-tick-lv="${k.level}" style="left:${s}%"></span>`}).join(""),f=(r,o)=>r?`${U("check","xs")}<span>${m("maxLevel")}</span>`:`${U("arrowUp","xs")}<span>${it(o)}</span>`,T=(r,o)=>!r.milestones||r.milestones.length===0?"":r.milestones.map(k=>{const s=o>=k.level;return`
+  `;const L=c.querySelector(".museum-filter-bar"),r=c.querySelector(".museum-halls-host"),o=()=>{r?.querySelectorAll("[data-exhibit-id]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.exhibitId;if(!d)return;const a=wt[d];if(!a)return;const u=J.find(b=>b.id===a.collection)||J[0];q.playClick(),y(a,u,p.has(a.id))})})};(()=>{L?.querySelectorAll("[data-hall]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.hall||"all";d!==i&&(q.playClick(),i=d,L.querySelectorAll("[data-hall]").forEach(a=>{a.classList.toggle("active",a.dataset.hall===i)}),s.scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"}),r&&(r.innerHTML=T(),r.scrollTop=0,o()))})})})(),o()}function St(c,y){const p=r=>{const o=$.data.upgrades[r.id],k=o>=r.maxLevel,s=mt(r.id,o),d=$.data.money>=s,a=Math.round(o/r.maxLevel*100);return{lv:o,isMax:k,cost:s,canAfford:d,pct:a}},i=(r,o)=>r.milestones.filter(k=>k.level>0&&k.level<r.maxLevel).map(k=>{const s=Math.round(k.level/r.maxLevel*1e3)/10;return`<span class="upgrade-bar-tick ${o>=k.level?"is-hit":""}" data-tick-lv="${k.level}" style="left:${s}%"></span>`}).join(""),f=(r,o)=>r?`${U("check","xs")}<span>${m("maxLevel")}</span>`:`${U("arrowUp","xs")}<span>${it(o)}</span>`,T=(r,o)=>!r.milestones||r.milestones.length===0?"":r.milestones.map(k=>{const s=o>=k.level;return`
           <span class="upgrade-ms-chip ${s?"is-unlocked":""}">
             ${s?U("check","xs"):`<span class="ms-lv">${m("levelShort")}${k.level}</span>`}
             <span>${w(k.label)}</span>
@@ -763,4 +763,4 @@ import{f as $,o as W,l as w,a2 as K,n as it,a3 as pt,u as H,t as m,s as O,a4 as 
         <div class="upgrade-list">${S}</div>
       </div>
     </div>
-  `;const L=()=>{for(const r of tt){const o=c.querySelector(`[data-upgrade-card="${r.id}"]`);if(!o)continue;const{lv:k,isMax:s,cost:d,canAfford:a,pct:u}=p(r);o.classList.toggle("is-maxed",s),o.classList.toggle("is-affordable",!s&&a);const b=o.querySelector('[data-role="lv"]');b&&(b.textContent=`${m("levelShort")} ${k}/${r.maxLevel}`,b.classList.toggle("is-max",s));const v=o.querySelector('[data-role="bar"]');v&&(v.style.width=`${u}%`),o.querySelectorAll("[data-tick-lv]").forEach(E=>{const C=Number(E.dataset.tickLv||0);E.classList.toggle("is-hit",k>=C)});const R=o.querySelector('[data-role="milestones"]');R&&(R.innerHTML=T(r,k));const G=o.querySelector("[data-upgrade]");G&&(G.className=`btn ${s?"btn-maxed":a?"btn-primary":"btn-secondary btn-disabled"} upgrade-btn`,G.disabled=s,G.innerHTML=f(s,d))}};return c.querySelectorAll("[data-upgrade]").forEach(r=>{r.addEventListener("click",()=>{const o=r.dataset.upgrade,k=$.data.upgrades[o];if($.buyUpgrade(o)){const s=$.data.upgrades[o],a=tt.find(u=>u.id===o)?.milestones.find(u=>u.level===s&&k<u.level);a&&(O.playRarityFanfare("rare"),y(`${w(a.label)}!`,"star")),L()}else O.playError(),y(m("notEnoughCoins"))})}),{refresh:L}}function St(c,y,p){return vt(c,y,p)}export{St as renderLocationsPanel,Dt as renderMuseumPanel,Bt as renderUpgradesPanel};
+  `;const L=()=>{for(const r of tt){const o=c.querySelector(`[data-upgrade-card="${r.id}"]`);if(!o)continue;const{lv:k,isMax:s,cost:d,canAfford:a,pct:u}=p(r);o.classList.toggle("is-maxed",s),o.classList.toggle("is-affordable",!s&&a);const b=o.querySelector('[data-role="lv"]');b&&(b.textContent=`${m("levelShort")} ${k}/${r.maxLevel}`,b.classList.toggle("is-max",s));const v=o.querySelector('[data-role="bar"]');v&&(v.style.width=`${u}%`),o.querySelectorAll("[data-tick-lv]").forEach(E=>{const C=Number(E.dataset.tickLv||0);E.classList.toggle("is-hit",k>=C)});const R=o.querySelector('[data-role="milestones"]');R&&(R.innerHTML=T(r,k));const G=o.querySelector("[data-upgrade]");G&&(G.className=`btn ${s?"btn-maxed":a?"btn-primary":"btn-secondary btn-disabled"} upgrade-btn`,G.disabled=s,G.innerHTML=f(s,d))}};return c.querySelectorAll("[data-upgrade]").forEach(r=>{r.addEventListener("click",()=>{const o=r.dataset.upgrade,k=$.data.upgrades[o];if($.buyUpgrade(o)){const s=$.data.upgrades[o],a=tt.find(u=>u.id===o)?.milestones.find(u=>u.level===s&&k<u.level);a&&(q.playRarityFanfare("rare"),y(`${w(a.label)}!`,"star")),L()}else q.playError(),y(m("notEnoughCoins"))})}),{refresh:L}}function Lt(c,y,p){return vt(c,y,p)}export{Lt as renderLocationsPanel,Bt as renderMuseumPanel,St as renderUpgradesPanel};

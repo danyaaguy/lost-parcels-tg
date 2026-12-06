@@ -172,6 +172,7 @@
           <li>Mobile &amp; desktop</li>
         </ul>
         <a
+          id="tg-cta"
           class="cta"
           href="https://t.me/LostParcelsGameBot/play?startapp=ref_pin"
           rel="noopener noreferrer"
@@ -180,11 +181,136 @@
         </a>
         <p class="bonus">Opens @LostParcelsGameBot inside Telegram. No wallet needed.</p>
         <p class="sub">
-          No Telegram? <a href="https://danpixelgames.itch.io/lost-parcels" rel="noopener noreferrer">Try the 5-parcel browser demo on itch.io</a>
+          No Telegram? <a id="itch-cta" href="https://danpixelgames.itch.io/lost-parcels" rel="noopener noreferrer">Try the 5-parcel browser demo on itch.io</a>
           &middot;
           <a href="./privacy.html">Privacy</a>
         </p>
       </div>
     </main>
+    <script>
+      (function () {
+        var host = location.hostname;
+        var qs = new URLSearchParams(location.search);
+        var rawRef = (qs.get('ref') || '').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '');
+        var utmSrc = (qs.get('utm_source') || '').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '');
+        var utmMed = (qs.get('utm_medium') || '').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 32);
+        var refHost = '';
+        try {
+          if (document.referrer) refHost = new URL(document.referrer).hostname.toLowerCase().slice(0, 48);
+        } catch (e) {}
+
+        function pickTag() {
+          if (rawRef) return rawRef.indexOf('ref_') === 0 ? rawRef.slice(0, 40) : ('ref_' + rawRef).slice(0, 40);
+          var hint = utmSrc || refHost;
+          if (/pinterest|pin\.it/.test(hint)) return 'ref_pin';
+          if (/threads/.test(hint)) return 'ref_threads';
+          if (/^x$|(^|\.)x\.com$|^t\.co$|twitter/.test(hint)) return 'ref_x';
+          if (/youtube|youtu\.be/.test(hint)) return 'ref_yt';
+          if (/instagram|l\.instagram/.test(hint)) return 'ref_ig';
+          if (/tiktok/.test(hint)) return 'ref_tt';
+          if (/reddit|redd\.it/.test(hint)) return 'ref_reddit';
+          if (/ycombinator/.test(hint)) return 'ref_hn';
+          if (/producthunt/.test(hint)) return 'ref_ph';
+          if (/itch\.io/.test(hint)) return 'ref_webdemo';
+          if (/google|bing|duckduckgo|yahoo|yandex|ecosia|brave/.test(hint)) return 'ref_seo';
+          if (utmSrc) return ('ref_' + utmSrc).slice(0, 40);
+          return 'ref_play';
+        }
+
+        var sourceTag = pickTag();
+        var tgBtn = document.getElementById('tg-cta');
+        var itchBtn = document.getElementById('itch-cta');
+        if (tgBtn) {
+          tgBtn.href = 'https://t.me/LostParcelsGameBot/play?startapp=' + encodeURIComponent(sourceTag);
+        }
+
+        var pid = 'lost-parcels-stats';
+        var key = 'AIzaSyDZcDrbERf-if2Ae6p4jKdFamshaM8Konc';
+        if (!pid || !key || pid.indexOf('__PLAY_') === 0) return;
+        if (host === 'localhost' || host === '127.0.0.1' || host === '') return;
+        if (navigator.webdriver) return;
+        var ua = navigator.userAgent || '';
+        if (/bot|crawl|spider|preview|facebookexternalhit|slackbot|twitterbot|telegrambot|pinterestbot|whatsapp|headless/i.test(ua)) return;
+
+        function randId(len) {
+          var c = 'abcdefghijklmnopqrstuvwxyz0123456789', o = '';
+          if (window.crypto && crypto.getRandomValues) {
+            var b = new Uint8Array(len);
+            crypto.getRandomValues(b);
+            for (var i = 0; i < len; i++) o += c[b[i] % c.length];
+            return o;
+          }
+          for (var j = 0; j < len; j++) o += c[Math.floor(Math.random() * c.length)];
+          return o;
+        }
+
+        var uid = '';
+        try {
+          uid = localStorage.getItem('lpe_anon_uid_v1') || '';
+          if (!/^[a-zA-Z0-9_-]{8,64}$/.test(uid)) {
+            uid = 'u_' + randId(18);
+            localStorage.setItem('lpe_anon_uid_v1', uid);
+          }
+        } catch (e) {
+          uid = 'u_' + randId(18);
+        }
+
+        var sid = 's_' + randId(18);
+        var started = Date.now();
+        var seq = 0;
+        var rawLang = String(navigator.language || 'en').toLowerCase().slice(0, 2);
+        var lang = (rawLang === 'ru' || rawLang === 'be' || rawLang === 'kk' || rawLang === 'uk')
+          ? 'ru'
+          : (rawLang === 'tr' || rawLang === 'es' || rawLang === 'de') ? rawLang : 'en';
+        var dev = /android|iphone|ipad|ipod|mobile/i.test(ua) ? 'mobile' : 'desktop';
+        var endpoint = 'https://firestore.googleapis.com/v1/projects/' + encodeURIComponent(pid) + '/databases/(default)/documents:commit?key=' + encodeURIComponent(key);
+
+        function send(name, keepalive) {
+          var s = seq++;
+          var d = { start_param: { stringValue: sourceTag } };
+          if (refHost) d.ref_host = { stringValue: refHost };
+          if (utmMed) d.utm_medium = { stringValue: utmMed };
+          var body = JSON.stringify({
+            writes: [{
+              update: {
+                name: 'projects/' + pid + '/databases/(default)/documents/telemetry_batches/' + sid + '_' + s,
+                fields: {
+                  platform: { stringValue: 'telegram' },
+                  sessionId: { stringValue: sid },
+                  anonUserId: { stringValue: uid },
+                  buildVersion: { stringValue: 'play-landing' },
+                  deviceType: { stringValue: dev },
+                  lang: { stringValue: lang },
+                  clientPlatform: { stringValue: 'landing' },
+                  seq: { integerValue: String(s) },
+                  events: {
+                    arrayValue: {
+                      values: [{
+                        mapValue: {
+                          fields: {
+                            name: { stringValue: name },
+                            t: { integerValue: String(Math.max(0, Math.min(86400000, Date.now() - started))) },
+                            d: { mapValue: { fields: d } }
+                          }
+                        }
+                      }]
+                    }
+                  }
+                }
+              },
+              updateTransforms: [{ fieldPath: 'createdAt', setToServerValue: 'REQUEST_TIME' }],
+              currentDocument: { exists: false }
+            }]
+          });
+          try {
+            fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: body, keepalive: !!keepalive }).catch(function () {});
+          } catch (e) {}
+        }
+
+        send('play_page_view', false);
+        if (tgBtn) tgBtn.addEventListener('click', function () { send('play_cta_telegram', true); });
+        if (itchBtn) itchBtn.addEventListener('click', function () { send('play_cta_itch', true); });
+      })();
+    </script>
   </body>
 </html>
