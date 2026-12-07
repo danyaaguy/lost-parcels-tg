@@ -1,4 +1,4 @@
-import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,H as pa,J as sa,K as ia,g as Z,L as ya,M as $a,N as ha,O as G,l as M,Q as va,S as la,T as ba,r as fa,U as I,V as oa,X as ma,Y as ga}from"./bootstrapGame-BW4y09Y0.js";import{p as r}from"./index-BawfxZ3m.js";import{a as J,b as ka,d as j,e as E,f as N,o as K,g as P,h as X,i as xa,j as da,k as wa,l as Sa,m as Y,n as Ta,p as aa,q as Ca}from"./telegramShare-t0oyvyh3.js";function L(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function Fa(s,t,l,c){const o=r.isRewardedAvailable();s.open(`
+import{u as m,t as a,n as T,b as k,f as n,s as p,D as z,E as ra,F as ca,G as ua,H as pa,J as sa,K as ia,g as Z,L as ya,M as $a,N as ha,O as G,l as M,Q as va,S as la,T as ba,r as fa,U as I,V as oa,X as ma,Y as ga}from"./bootstrapGame-j-RReuq5.js";import{p as r}from"./index-BDlxjLdl.js";import{a as J,b as ka,d as j,e as E,f as N,o as K,g as P,h as X,i as xa,j as da,k as wa,l as Sa,m as Y,n as Ta,p as aa,q as Ca}from"./telegramShare-t0oyvyh3.js";function L(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function Fa(s,t,l,c){const o=r.isRewardedAvailable();s.open(`
     <div class="modal-card" role="dialog" aria-modal="true">
       <div class="modal-emoji">${m("manager","hero")} ${m("ruble","hero")}</div>
       <div class="modal-title">${a("offlineTitle")}</div>
@@ -9,25 +9,25 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
                 ${a("collectDoubleAd")} • +${T(t*2)}
               </button>`:""}
         <button class="btn btn-primary btn-wide" type="button" data-act="normal">
-          ${g("ruble","md")} ${a("collectNormal")} (+${T(t)})
+          ${k("ruble","md")} ${a("collectNormal")} (+${T(t)})
         </button>
       </div>
     </div>
-  `,f=>{let y=!1;const S=Array.from(f.querySelectorAll("button")),$=b=>{S.forEach(e=>{e.disabled=b})};f.querySelector('[data-act="normal"]')?.addEventListener("click",()=>{y||d.pendingOfflineCoins<=0||(y=!0,$(!0),d.claimOfflineCoins(1),p.playCoins(),s.close(),l())}),f.querySelector('[data-act="double"]')?.addEventListener("click",async()=>{if(y||d.pendingOfflineCoins<=0)return;y=!0,$(!0);const b=await r.showRewardedVideo();if(f.isConnected){if(d.pendingOfflineCoins<=0){s.close();return}b?(d.claimOfflineCoins(2),p.playRarityFanfare("epic"),s.close(),l()):(y=!1,$(!1),c?.(a("adUnavailable")))}})},{dismissible:!1})}function ta(s){const t="#2B1B12",l="#FFF394",c="#FFE44D",o="#FFAD14",f="#DF8708",y="#FFFDF6",S=(e,i,n,v,k=!1)=>{const B=n*.72,u=v?Math.max(2,n*.14):Math.max(1.8,n*.12),h=k?o:c,x=k?"#EA930C":o,w=n/16,R=v?`<path d="M${(e+3.4*w).toFixed(1)} ${(i-3*w).toFixed(1)} A${(4.4*w).toFixed(1)} ${(4.4*w).toFixed(1)} 0 1 0 ${(e+3.4*w).toFixed(1)} ${(i+3*w).toFixed(1)} M${e.toFixed(1)} ${(i-5.8*w).toFixed(1)} V${(i+5.8*w).toFixed(1)}" fill="none" stroke="${t}" stroke-width="${(2.3*w).toFixed(1)}"/>`:"";return`
-      <circle cx="${e}" cy="${(i+u).toFixed(1)}" r="${n}" fill="${f}" stroke="${t}" stroke-width="2.5"/>
-      <circle cx="${e}" cy="${i}" r="${n}" fill="${h}" stroke="${t}" stroke-width="2.5"/>
+  `,f=>{let y=!1;const S=Array.from(f.querySelectorAll("button")),$=b=>{S.forEach(e=>{e.disabled=b})};f.querySelector('[data-act="normal"]')?.addEventListener("click",()=>{y||n.pendingOfflineCoins<=0||(y=!0,$(!0),n.claimOfflineCoins(1),p.playCoins(),s.close(),l())}),f.querySelector('[data-act="double"]')?.addEventListener("click",async()=>{if(y||n.pendingOfflineCoins<=0)return;y=!0,$(!0);const b=await r.showRewardedVideo();if(f.isConnected){if(n.pendingOfflineCoins<=0){s.close();return}b?(n.claimOfflineCoins(2),p.playRarityFanfare("epic"),s.close(),l()):(y=!1,$(!1),c?.(a("adUnavailable")))}})},{dismissible:!1})}function ta(s){const t="#2B1B12",l="#FFF394",c="#FFE44D",o="#FFAD14",f="#DF8708",y="#FFFDF6",S=(e,i,d,h,g=!1)=>{const B=d*.72,u=h?Math.max(2,d*.14):Math.max(1.8,d*.12),v=g?o:c,x=g?"#EA930C":o,w=d/16,R=h?`<path d="M${(e+3.4*w).toFixed(1)} ${(i-3*w).toFixed(1)} A${(4.4*w).toFixed(1)} ${(4.4*w).toFixed(1)} 0 1 0 ${(e+3.4*w).toFixed(1)} ${(i+3*w).toFixed(1)} M${e.toFixed(1)} ${(i-5.8*w).toFixed(1)} V${(i+5.8*w).toFixed(1)}" fill="none" stroke="${t}" stroke-width="${(2.3*w).toFixed(1)}"/>`:"";return`
+      <circle cx="${e}" cy="${(i+u).toFixed(1)}" r="${d}" fill="${f}" stroke="${t}" stroke-width="2.5"/>
+      <circle cx="${e}" cy="${i}" r="${d}" fill="${v}" stroke="${t}" stroke-width="2.5"/>
       <circle cx="${e}" cy="${i}" r="${B.toFixed(1)}" fill="${x}"/>
-      <path d="M${(e-n*.62).toFixed(1)} ${(i-n*.34).toFixed(1)} A${(n*.72).toFixed(1)} ${(n*.72).toFixed(1)} 0 0 1 ${(e+n*.25).toFixed(1)} ${(i-n*.68).toFixed(1)}" fill="none" stroke="${y}" stroke-width="2.2" opacity="0.88"/>
+      <path d="M${(e-d*.62).toFixed(1)} ${(i-d*.34).toFixed(1)} A${(d*.72).toFixed(1)} ${(d*.72).toFixed(1)} 0 0 1 ${(e+d*.25).toFixed(1)} ${(i-d*.68).toFixed(1)}" fill="none" stroke="${y}" stroke-width="2.2" opacity="0.88"/>
       ${R}
-    `},$=(e,i,n,v,k,B=!1)=>{const u=(e-n).toFixed(1),h=(e+n).toFixed(1),x=(i+k).toFixed(1),w=i.toFixed(1),R=`M${u} ${w} V${x} A${n} ${v} 0 0 0 ${h} ${x} V${w} Z`,q=`M${(e+n*.25).toFixed(1)} ${w} V${(i+k+v*.968).toFixed(1)} A${n} ${v} 0 0 0 ${h} ${x} V${w} Z`,H=`M${(e-n*.68).toFixed(1)} ${(i+v*.62).toFixed(1)} V${(i+k+v*.62).toFixed(1)}`,V=B?`
-        <ellipse cx="${e}" cy="${w}" rx="${(n*.64).toFixed(1)}" ry="${(v*.56).toFixed(1)}" fill="${o}"/>
-        <path d="M${(e-n*.56).toFixed(1)} ${(i-v*.2).toFixed(1)} Q${e} ${(i-v*.78).toFixed(1)} ${(e+n*.44).toFixed(1)} ${(i-v*.26).toFixed(1)}" fill="none" stroke="${y}" stroke-width="1.9" opacity="0.86"/>
+    `},$=(e,i,d,h,g,B=!1)=>{const u=(e-d).toFixed(1),v=(e+d).toFixed(1),x=(i+g).toFixed(1),w=i.toFixed(1),R=`M${u} ${w} V${x} A${d} ${h} 0 0 0 ${v} ${x} V${w} Z`,q=`M${(e+d*.25).toFixed(1)} ${w} V${(i+g+h*.968).toFixed(1)} A${d} ${h} 0 0 0 ${v} ${x} V${w} Z`,H=`M${(e-d*.68).toFixed(1)} ${(i+h*.62).toFixed(1)} V${(i+g+h*.62).toFixed(1)}`,V=B?`
+        <ellipse cx="${e}" cy="${w}" rx="${(d*.64).toFixed(1)}" ry="${(h*.56).toFixed(1)}" fill="${o}"/>
+        <path d="M${(e-d*.56).toFixed(1)} ${(i-h*.2).toFixed(1)} Q${e} ${(i-h*.78).toFixed(1)} ${(e+d*.44).toFixed(1)} ${(i-h*.26).toFixed(1)}" fill="none" stroke="${y}" stroke-width="1.9" opacity="0.86"/>
       `:"";return`
       <path d="${R}" fill="${o}"/>
       <path d="${q}" fill="${f}" opacity="0.72"/>
       <path d="${H}" stroke="${l}" stroke-width="3" opacity="0.7"/>
       <path d="${R}" fill="none" stroke="${t}" stroke-width="2.4"/>
-      <ellipse cx="${e}" cy="${w}" rx="${n}" ry="${v}" fill="${c}" stroke="${t}" stroke-width="2.4"/>
+      <ellipse cx="${e}" cy="${w}" rx="${d}" ry="${h}" fill="${c}" stroke="${t}" stroke-width="2.4"/>
       ${V}
     `};let b="";switch(s){case 1:b=`
         <ellipse cx="32" cy="49" rx="15" ry="3.8" fill="rgba(43,27,18,0.15)"/>
@@ -122,13 +122,13 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
         <circle cx="31" cy="23.7" r="1.2" fill="#FFA3B5"/>
         <!-- Crisp well-spaced floating sparkle cleanly outside box -->
         <path d="M56 7 L57.4 10.6 L61 12 L57.4 13.4 L56 17 L54.6 13.4 L51 12 L54.6 10.6 Z" fill="${y}" stroke="${t}" stroke-width="1.3"/>
-      `,`<svg class="daily-hero-svg is-vip" viewBox="0 0 64 64" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round">${b}</g></svg>`}return`<svg class="daily-hero-svg" viewBox="0 0 64 56" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round">${b}</g></svg>`}function ea(){const s=new Date,t=new Date(s.getFullYear(),s.getMonth(),s.getDate()+1,0,0,0),l=Math.max(0,Math.floor((t.getTime()-s.getTime())/1e3)),c=String(Math.floor(l/3600)).padStart(2,"0"),o=String(Math.floor(l%3600/60)).padStart(2,"0"),f=String(l%60).padStart(2,"0");return`${c}:${o}:${f}`}function Ea(s,t,l,c,o){const f=d.canClaimDaily(),y=d.data.dailyStreak%z.length,S=f?y:-1,$=z.map((C,D)=>ra(D,d.data)),b=$[y],e=ca(),i=ua(),n=pa(),v=sa(),k=Z[v.topRarity],B=!!o,u=B?ia():0,h=C=>f?C<y:y===0?!0:C<y,x=(C,D)=>{const U=h(D),A=D===S;return`
+      `,`<svg class="daily-hero-svg is-vip" viewBox="0 0 64 64" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round">${b}</g></svg>`}return`<svg class="daily-hero-svg" viewBox="0 0 64 56" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round">${b}</g></svg>`}function ea(){const s=new Date,t=new Date(s.getFullYear(),s.getMonth(),s.getDate()+1,0,0,0),l=Math.max(0,Math.floor((t.getTime()-s.getTime())/1e3)),c=String(Math.floor(l/3600)).padStart(2,"0"),o=String(Math.floor(l%3600/60)).padStart(2,"0"),f=String(l%60).padStart(2,"0");return`${c}:${o}:${f}`}function Ea(s,t,l,c,o){const f=n.canClaimDaily(),y=n.data.dailyStreak%z.length,S=f?y:-1,$=z.map((C,D)=>ra(D,n.data)),b=$[y],e=ca(),i=ua(),d=pa(),h=sa(),g=Z[h.topRarity],B=!!o,u=B?ia():0,v=C=>f?C<y:y===0?!0:C<y,x=(C,D)=>{const U=v(D),A=D===S;return`
       <div
         class="daily-cell ${U?"claimed":""} ${A?"today":""}"
         ${A?'data-act="claim" role="button" tabindex="0"':""}
       >
         <div class="daily-cell-head">
-          ${U?g("check","xs"):""}
+          ${U?k("check","xs"):""}
           <span>${A?a("dailyTodayTag"):`${a("dayLabel")} ${C.day}`}</span>
         </div>
         <div class="daily-cell-art">
@@ -136,10 +136,10 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
         </div>
         <div class="daily-cell-foot">
           <div class="daily-coins">${T(C.coins)}</div>
-          <div class="daily-xray-chip">${g("xray","xs")} <span>+${C.xrayCharges}</span></div>
+          <div class="daily-xray-chip">${k("xray","xs")} <span>+${C.xrayCharges}</span></div>
         </div>
       </div>
-    `},w=$.slice(0,6).map(x).join(""),R=$[6],q=h(6),H=S===6,V=`
+    `},w=$.slice(0,6).map(x).join(""),R=$[6],q=v(6),H=S===6,V=`
     <div
       class="daily-cell day7 ${q?"claimed":""} ${H?"today":""}"
       ${H?'data-act="claim" role="button" tabindex="0"':""}
@@ -149,15 +149,15 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
       </div>
       <div class="daily-day7-info">
         <div class="daily-day7-head">
-          <span class="daily-day7-label">${q?`${g("check","xs")} `:""}${a("dayLabel")} 7</span>
+          <span class="daily-day7-label">${q?`${k("check","xs")} `:""}${a("dayLabel")} 7</span>
           ${H?`<span class="daily-grand-pill">${a("dailyTodayTag")}</span>`:""}
         </div>
         <div class="daily-day7-chips">
           <span class="daily-d7-coins">${T(R.coins)}</span>
           <span class="daily-d7-dot" aria-hidden="true">·</span>
-          <span class="daily-d7-item is-xray">${g("xray","xs")} +${R.xrayCharges}</span>
+          <span class="daily-d7-item is-xray">${k("xray","xs")} +${R.xrayCharges}</span>
           <span class="daily-d7-dot" aria-hidden="true">·</span>
-          <span class="daily-d7-item is-vip">${g("parcel","xs")} ${a("dailyVipShort")}</span>
+          <span class="daily-d7-item is-vip">${k("parcel","xs")} ${a("dailyVipShort")}</span>
         </div>
       </div>
     </div>
@@ -179,16 +179,16 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
                 <div class="daily-challenge-title">
                   <span>${a("dailyBoxTitle")} #${i?i.num:e}</span>
                   ${i?`<span class="shop-active-pill" style="--pill-accent:#23A858">${T(i.totalValue)}</span>`:""}
-                  ${n.current>0?`<span class="shop-active-pill" style="--pill-accent:#D97706">${a("dailyBoxStreakBadge")} ${n.current}d</span>`:""}
+                  ${d.current>0?`<span class="shop-active-pill" style="--pill-accent:#D97706">${a("dailyBoxStreakBadge")} ${d.current}d</span>`:""}
                 </div>
                 <div class="daily-challenge-desc">
                   ${i?G(i.rarities):a("dailyBoxDesc")}
                 </div>
                 <div class="daily-challenge-meta">
-                  ${i?`${a("dailyBoxTomorrowHint")} #${v.num}: <b style="color:${k.color}">${M(k.name)}</b>`:`${a("dailyBoxStreakReward")}: ${ya}d = +${$a} ${a("xrayScan")}`}
+                  ${i?`${a("dailyBoxTomorrowHint")} #${h.num}: <b style="color:${g.color}">${M(g.name)}</b>`:`${a("dailyBoxStreakReward")}: ${ya}d = +${$a} ${a("xrayScan")}`}
                 </div>
               </div>
-              ${i?`<button class="btn btn-tg-share" type="button" data-act="daily-box-share">${g("share","sm")} ${a("duelShareBtn")}</button>`:`<button class="btn btn-tg-home" type="button" data-act="daily-box-open">${a("dailyBoxOpenBtn")}</button>`}
+              ${i?`<button class="btn btn-tg-share" type="button" data-act="daily-box-share">${k("share","sm")} ${a("duelShareBtn")}</button>`:`<button class="btn btn-tg-home" type="button" data-act="daily-box-open">${a("dailyBoxOpenBtn")}</button>`}
             </div>
           `:""}
       ${B?`
@@ -211,14 +211,14 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
       <div class="modal-actions daily-actions">
         ${f?`
               <button class="btn btn-primary btn-wide" type="button" data-act="claim">
-                ${g("check","md")} ${a("claimBtn")} ${T(b.coins)}
+                ${k("check","md")} ${a("claimBtn")} ${T(b.coins)}
               </button>
               ${r.isRewardedAvailable()?`<button class="btn btn-ad btn-wide" type="button" data-act="claim-double">
                       ${a("collectDoubleAd")} • ${T(b.coins*2)}
                     </button>`:""}
             `:`
               <div class="daily-claimed-banner">
-                <div class="daily-claimed-title">${g("check","xs")} <span>${a("claimedToday")}</span></div>
+                <div class="daily-claimed-title">${k("check","xs")} <span>${a("claimedToday")}</span></div>
                 <div class="daily-countdown-row">
                   <span>${a("dailyNextIn")}</span>
                   <b class="daily-timer" data-role="daily-timer">${ea()}</b>
@@ -227,7 +227,7 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
             `}
       </div>
     </div>
-  `,C=>{let D=!1;const U=Array.from(C.querySelectorAll('[data-act="claim"], [data-act="claim-double"]')),A=_=>{U.forEach(F=>{F.disabled=_})},Q=_=>{const F=d.claimDaily(_);F&&(l(`+${T(F.coins)} • +${F.xrayCharges} ${a("xrayScan")}`),s.close(),F.freeGolden&&t())};C.querySelectorAll('[data-act="claim"]').forEach(_=>{const F=()=>{D||(D=!0,A(!0),Q(1))};_.addEventListener("click",F),_.tagName!=="BUTTON"&&_.addEventListener("keydown",W=>{(W.key==="Enter"||W.key===" ")&&(W.preventDefault(),F())})}),C.querySelector('[data-act="claim-double"]')?.addEventListener("click",async()=>{if(D)return;D=!0,A(!0);const _=await r.showRewardedVideo();if(!C.isConnected){if(_){const F=d.claimDaily(2);F&&(l(`+${T(F.coins)} • +${F.xrayCharges} ${a("xrayScan")}`),F.freeGolden&&t())}return}_?Q(2):(D=!1,A(!1),l(a("adUnavailable")))}),C.querySelector('[data-act="daily-box-open"]')?.addEventListener("click",()=>{D||(p.playClick(),s.close(),c?.())}),C.querySelector('[data-act="daily-box-share"]')?.addEventListener("click",()=>{i&&(p.playClick(),na(i,l))}),C.querySelector('[data-act="friend-duel-open"]')?.addEventListener("click",()=>{D||u<=0||(p.playClick(),s.close(),o?.())}),C.querySelectorAll('[data-act="close"]').forEach(_=>{_.addEventListener("click",()=>{p.playClick(),s.close()})});const O=C.querySelector('[data-role="daily-timer"]');if(O){const _=window.setInterval(()=>{if(!O.isConnected){window.clearInterval(_);return}if(d.canClaimDaily()){window.clearInterval(_),Ea(s,t,l,c,o);return}O.textContent=ea()},1e3)}})}function na(s,t){const l=T(s.totalValue),c=la(I(),s,l);{const o=s.totalValue>0?oa(`d${s.num}`,s.totalValue):wa;X(c,o),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`daily_duel_${s.num}`,location_id:d.data.currentLocation}),P()&&(d.refillXray(E),p.playUpgrade(),t(`+${E} ${a("xrayScan")}!`));return}}function Ba(s,t){const l=T(s.totalValue),c=ga(I(),s,l);{const o=oa(s.seed,Math.max(1,s.totalValue));X(c,o),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`duel_${s.seed}`,location_id:d.data.currentLocation}),P()&&(d.refillXray(E),p.playUpgrade(),t(`+${E} ${a("xrayScan")}!`));return}}function Ra(s,t,l){const c=T(t.totalValue),o=G(t.rarities),f=j(),y=sa(t.date),S=Z[y.topRarity];s.open(`
+  `,C=>{let D=!1;const U=Array.from(C.querySelectorAll('[data-act="claim"], [data-act="claim-double"]')),A=_=>{U.forEach(F=>{F.disabled=_})},Q=_=>{const F=n.claimDaily(_);F&&(l(`+${T(F.coins)} • +${F.xrayCharges} ${a("xrayScan")}`),s.close(),F.freeGolden&&t())};C.querySelectorAll('[data-act="claim"]').forEach(_=>{const F=()=>{D||(D=!0,A(!0),Q(1))};_.addEventListener("click",F),_.tagName!=="BUTTON"&&_.addEventListener("keydown",W=>{(W.key==="Enter"||W.key===" ")&&(W.preventDefault(),F())})}),C.querySelector('[data-act="claim-double"]')?.addEventListener("click",async()=>{if(D)return;D=!0,A(!0);const _=await r.showRewardedVideo();if(!C.isConnected){if(_){const F=n.claimDaily(2);F&&(l(`+${T(F.coins)} • +${F.xrayCharges} ${a("xrayScan")}`),F.freeGolden&&t())}return}_?Q(2):(D=!1,A(!1),l(a("adUnavailable")))}),C.querySelector('[data-act="daily-box-open"]')?.addEventListener("click",()=>{D||(p.playClick(),s.close(),c?.())}),C.querySelector('[data-act="daily-box-share"]')?.addEventListener("click",()=>{i&&(p.playClick(),na(i,l))}),C.querySelector('[data-act="friend-duel-open"]')?.addEventListener("click",()=>{D||u<=0||(p.playClick(),s.close(),o?.())}),C.querySelectorAll('[data-act="close"]').forEach(_=>{_.addEventListener("click",()=>{p.playClick(),s.close()})});const O=C.querySelector('[data-role="daily-timer"]');if(O){const _=window.setInterval(()=>{if(!O.isConnected){window.clearInterval(_);return}if(n.canClaimDaily()){window.clearInterval(_),Ea(s,t,l,c,o);return}O.textContent=ea()},1e3)}})}function na(s,t){const l=T(s.totalValue),c=la(I(),s,l);{const o=s.totalValue>0?oa(`d${s.num}`,s.totalValue):wa;X(c,o),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`daily_duel_${s.num}`,location_id:n.data.currentLocation}),P()&&(n.refillXray(E),p.playUpgrade(),t(`+${E} ${a("xrayScan")}!`));return}}function Ba(s,t){const l=T(s.totalValue),c=ga(I(),s,l);{const o=oa(s.seed,Math.max(1,s.totalValue));X(c,o),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`duel_${s.seed}`,location_id:n.data.currentLocation}),P()&&(n.refillXray(E),p.playUpgrade(),t(`+${E} ${a("xrayScan")}!`));return}}function Ra(s,t,l){const c=T(t.totalValue),o=G(t.rarities),f=j(),y=sa(t.date),S=Z[y.topRarity];s.open(`
     <div class="modal-card daily-result-modal" role="dialog" aria-modal="true">
       <button class="modal-close-x" type="button" data-act="close" aria-label="${a("closeBtn")}">${m("close","sm")}</button>
       <div class="web-demo-icon">${m("trophy","xl")}</div>
@@ -243,15 +243,15 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
       <div class="daily-result-sub">${a("dailyBoxResultSub")}</div>
       <div class="daily-result-actions">
         <button class="btn btn-tg-share btn-wide" type="button" data-act="share-daily">
-          ${g("share","sm")} ${`${a("duelShareBtn")}${N()?` (+${E} ${a("xrayScan")})`:""}`}
+          ${k("share","sm")} ${`${a("duelShareBtn")}${N()?` (+${E} ${a("xrayScan")})`:""}`}
         </button>
         ${f?`<button class="btn btn-tg-story btn-wide" type="button" data-act="story-daily">
-                ${g("sparkle","sm")} ${a("tgStoryTitle")}
+                ${k("sparkle","sm")} ${a("tgStoryTitle")}
               </button>`:""}
         <button class="btn btn-secondary btn-wide" type="button" data-act="close">${a("closeBtn")}</button>
       </div>
     </div>
-    `,$=>{$.querySelector('[data-act="share-daily"]')?.addEventListener("click",()=>{p.playClick(),na(t,l)}),$.querySelector('[data-act="story-daily"]')?.addEventListener("click",()=>{p.playClick();const b=la(I(),t,c).replace(/\n/g," | ");K(b,a("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:`daily_box_${t.num}`,location_id:d.data.currentLocation}),P()&&(d.refillXray(E),p.playUpgrade(),l(`+${E} ${a("xrayScan")}!`)))}),$.querySelectorAll('[data-act="close"]').forEach(b=>{b.addEventListener("click",()=>{p.playClick(),s.close()})})})}function Aa(s,t,l){const c=t.dailyNum?`${a("dailyBoxTitle")} #${t.dailyNum}`:va(t.seed);s.open(`
+    `,$=>{$.querySelector('[data-act="share-daily"]')?.addEventListener("click",()=>{p.playClick(),na(t,l)}),$.querySelector('[data-act="story-daily"]')?.addEventListener("click",()=>{p.playClick();const b=la(I(),t,c).replace(/\n/g," | ");K(b,a("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:`daily_box_${t.num}`,location_id:n.data.currentLocation}),P()&&(n.refillXray(E),p.playUpgrade(),l(`+${E} ${a("xrayScan")}!`)))}),$.querySelectorAll('[data-act="close"]').forEach(b=>{b.addEventListener("click",()=>{p.playClick(),s.close()})})})}function Aa(s,t,l){const c=t.dailyNum?`${a("dailyBoxTitle")} #${t.dailyNum}`:va(t.seed);s.open(`
     <div class="modal-card daily-result-modal" role="dialog" aria-modal="true">
       <button class="modal-close-x" type="button" data-act="close" aria-label="${a("closeBtn")}">${m("close","sm")}</button>
       <div class="web-demo-icon">${m("trophy","xl")}</div>
@@ -262,7 +262,7 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
       <div class="daily-result-sub">${a("duelInviteSub")}</div>
       <div class="daily-result-actions">
         <button class="btn btn-primary btn-wide" type="button" data-act="accept-duel">
-          ${g("parcel","md")} ${a("duelInviteAccept")}
+          ${k("parcel","md")} ${a("duelInviteAccept")}
         </button>
         <button class="btn btn-secondary btn-wide" type="button" data-act="close">${a("closeBtn")}</button>
       </div>
@@ -294,13 +294,13 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
           `}
       <div class="daily-result-actions">
         <button class="btn btn-tg-share btn-wide" type="button" data-act="share-duel">
-          ${g("share","sm")} ${`${a("duelShareBtn")}${N()?` (+${E} ${a("xrayScan")})`:""}`}
+          ${k("share","sm")} ${`${a("duelShareBtn")}${N()?` (+${E} ${a("xrayScan")})`:""}`}
         </button>
         ${y?`<button class="btn btn-primary btn-wide" type="button" data-act="rematch-duel">${a("duelRematchBtn")}</button>`:""}
         <button class="btn btn-secondary btn-wide" type="button" data-act="close">${a("closeBtn")}</button>
       </div>
     </div>
-    `,b=>{b.querySelector('[data-act="share-duel"]')?.addEventListener("click",()=>{p.playClick(),Ba(t,c)}),b.querySelector('[data-act="rematch-duel"]')?.addEventListener("click",()=>{p.playClick(),s.close(),l()}),b.querySelectorAll('[data-act="close"]').forEach(e=>{e.addEventListener("click",()=>{p.playClick(),s.close()})})})}async function Ha(s){let t=null,l=null;const c=async()=>{await r.submitWealthScore(d.data.totalEarned);const o=await r.getWealthLeaderboard();if(!t||!t.isConnected)return;const f=o.length===0?`<div class="modal-hint">${a("leaderboardEmpty")}</div>`:o.map(y=>{const S=y.isPlayer&&y.name==="YOU"?a("playerYou"):y.name||a("playerGuest"),$=L(S);return`
+    `,b=>{b.querySelector('[data-act="share-duel"]')?.addEventListener("click",()=>{p.playClick(),Ba(t,c)}),b.querySelector('[data-act="rematch-duel"]')?.addEventListener("click",()=>{p.playClick(),s.close(),l()}),b.querySelectorAll('[data-act="close"]').forEach(e=>{e.addEventListener("click",()=>{p.playClick(),s.close()})})})}async function Ha(s){let t=null,l=null;const c=async()=>{await r.submitWealthScore(n.data.totalEarned);const o=await r.getWealthLeaderboard();if(!t||!t.isConnected)return;const f=o.length===0?`<div class="modal-hint">${a("leaderboardEmpty")}</div>`:o.map(y=>{const S=y.isPlayer&&y.name==="YOU"?a("playerYou"):y.name||a("playerGuest"),$=L(S);return`
             <div class="lb-row ${y.isPlayer?"me":""}">
               <span class="lb-rank">#${y.rank}</span>
               <span class="lb-name">${$}</span>
@@ -313,25 +313,25 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
     <div class="modal-card modal-wide" role="dialog" aria-modal="true">
       <button class="modal-close-x" type="button" data-act="close" aria-label="${a("closeBtn")}">${m("close","sm")}</button>
       <div class="modal-title">${m("trophy","lg")} ${a("leaderboardTitle")}</div>
-      <div class="lb-self-worth">${a("netWorth")}: <b>${T(d.data.totalEarned)}</b></div>
+      <div class="lb-self-worth">${a("netWorth")}: <b>${T(n.data.totalEarned)}</b></div>
       <div class="lb-list"><div class="modal-hint">…</div></div>
       <div class="lb-signin-box" style="display:none"></div>
     </div>
-  `,o=>{t=o.querySelector(".lb-list"),l=o.querySelector(".lb-signin-box"),o.querySelectorAll('[data-act="close"]').forEach(f=>{f.addEventListener("click",()=>{p.playClick(),s.close()})})}),await c()}function qa(s,t){const l=(e,i,n,v,k)=>{if(!r.isProductVisibleInShop(e))return"";const B=r.hasPurchase(e),u=r.getProductPriceInfo(e),h=u?.currencyIconUrl&&u.value?`<span class="iap-price-val">${L(u.value)}</span><img class="iap-currency-ico" src="${L(u.currencyIconUrl)}" alt="${L(u.currencyCode||"")}" width="19" height="19" decoding="async" />`:L(u?.label||r.getProductPrice(e)),x=!B&&k?.badge?`<span class="shop-bundle-pill">${L(k.badge)}</span>`:"";return`
-      <div class="shop-row ${k?.featured?"shop-row-bundle":""}">
-        <div class="shop-icon ${k?.featured?"is-bundle":""}">${m(i,"xl")}</div>
+  `,o=>{t=o.querySelector(".lb-list"),l=o.querySelector(".lb-signin-box"),o.querySelectorAll('[data-act="close"]').forEach(f=>{f.addEventListener("click",()=>{p.playClick(),s.close()})})}),await c()}function qa(s,t){const l=(e,i,d,h,g)=>{if(!r.isProductVisibleInShop(e))return"";const B=r.hasPurchase(e),u=r.getProductPriceInfo(e),v=u?.currencyIconUrl&&u.value?`<span class="iap-price-val">${L(u.value)}</span><img class="iap-currency-ico" src="${L(u.currencyIconUrl)}" alt="${L(u.currencyCode||"")}" width="19" height="19" decoding="async" />`:L(u?.label||r.getProductPrice(e)),x=!B&&g?.badge?`<span class="shop-bundle-pill">${L(g.badge)}</span>`:"";return`
+      <div class="shop-row ${g?.featured?"shop-row-bundle":""}">
+        <div class="shop-icon ${g?.featured?"is-bundle":""}">${m(i,"xl")}</div>
         <div class="shop-info">
           <div class="shop-info-head">
-            <b>${n}</b>
+            <b>${d}</b>
             ${x}
           </div>
-          <div class="shop-desc">${v}</div>
+          <div class="shop-desc">${h}</div>
         </div>
         <button class="btn ${B?"btn-secondary":"btn-primary"} iap-price-btn" type="button" data-buy="${e}" ${B?"disabled":""}>
-          ${B?`${g("check","sm")} ${a("purchased")}`:h}
+          ${B?`${k("check","sm")} ${a("purchased")}`:v}
         </button>
       </div>
-    `};let c=!1,o=!1,f=0;const y="task-64118".trim(),S=!1,$=()=>{if(o||!y||typeof window>"u"||typeof customElements>"u"||!customElements.get("adsgram-task"))return!1;const e=window.Telegram?.WebApp;return!!(e&&(e.initData||e.platform&&e.platform!=="unknown"))||S},b=()=>{const e=r.hasPurchase("unlimited_xray"),i=e?"":`
+    `};let c=!1,o=!1,f=0;const y="task-64118".trim(),S=!1,$=()=>{if(o||!y||typeof window>"u"||typeof customElements>"u"||!customElements.get("adsgram-task"))return!1;const e=window.Telegram?.WebApp,i=e?.initDataUnsafe?.user,d=i?.id!==void 0&&i?.id!==null?String(i.id):"",h=(i?.username||"").trim().replace(/^@/,"").toLowerCase();return d==="629799294"||h==="danyaaguy"?!1:!!(e&&(e.initData||e.platform&&e.platform!=="unknown"))||S},b=()=>{const e=r.hasPurchase("unlimited_xray"),i=e?"":`
         <div class="shop-row">
           <div class="shop-icon">${m("battery","xl")}</div>
           <div class="shop-info">
@@ -340,17 +340,17 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
           </div>
           <button class="btn btn-ad" type="button" data-act="rv-xray">${a("xrayRefillAd")}</button>
         </div>
-      `,n=d.data.boosters.auctionTickets,v=ma(d.data),k=v>0?`<span class="shop-active-pill" style="--pill-accent:#F05E1A">${Math.floor(v/60)}:${String(v%60).padStart(2,"0")}</span>`:"",B=[l("pack_boost","xray",a("iapPackBoostTitle"),a("iapPackBoostDesc"),{badge:a("iapPackBoostBadge")}),l("pack_golden","gift",a("iapPackGoldenTitle"),a("iapPackGoldenDesc"),{featured:!0,badge:a("iapPackGoldenBadge")})].filter(Boolean).join(""),u=[l("tycoon_bundle","crown",a("iapTycoonBundleTitle"),a("iapTycoonBundleDesc"),{featured:!0,badge:a("iapBundleBadge")}),l("no_ads","noAds",a("iapNoAdsTitle"),a("iapNoAdsDesc")),l("vip_pass","star",a("iapVipPassTitle"),a("iapVipPassDesc")),l("master_pass","polisher",a("iapMasterPassTitle"),a("iapMasterPassDesc")),l("unlimited_xray","xray",a("iapXrayTitle"),a("iapXrayDesc"))].filter(Boolean).join(""),h=r.isRewardedAvailable(),x=N(),w=`
+      `,d=n.data.boosters.auctionTickets,h=ma(n.data),g=h>0?`<span class="shop-active-pill" style="--pill-accent:#F05E1A">${Math.floor(h/60)}:${String(h%60).padStart(2,"0")}</span>`:"",B=[l("pack_boost","xray",a("iapPackBoostTitle"),a("iapPackBoostDesc"),{badge:a("iapPackBoostBadge")}),l("pack_golden","gift",a("iapPackGoldenTitle"),a("iapPackGoldenDesc"),{featured:!0,badge:a("iapPackGoldenBadge")})].filter(Boolean).join(""),u=[l("tycoon_bundle","crown",a("iapTycoonBundleTitle"),a("iapTycoonBundleDesc"),{featured:!0,badge:a("iapBundleBadge")}),l("no_ads","noAds",a("iapNoAdsTitle"),a("iapNoAdsDesc")),l("vip_pass","star",a("iapVipPassTitle"),a("iapVipPassDesc")),l("master_pass","polisher",a("iapMasterPassTitle"),a("iapMasterPassDesc")),l("unlimited_xray","xray",a("iapXrayTitle"),a("iapXrayDesc"))].filter(Boolean).join(""),v=r.isRewardedAvailable(),x=N(),w=`
         <div class="shop-row shop-row-tg-share">
           <div class="shop-icon">${m("share","xl")}</div>
           <div class="shop-info">
             <div class="shop-info-head">
               <b>${a("tgShareInviteTitle")}</b>
-              ${x?`<span class="shop-active-pill" style="--pill-accent:#0A92E6">+${E} ${g("xray","xs")}</span>`:""}
+              ${x?`<span class="shop-active-pill" style="--pill-accent:#0A92E6">+${E} ${k("xray","xs")}</span>`:""}
             </div>
             <div class="shop-desc">${x?a("tgShareInviteDescBonus"):a("tgShareInviteDesc")}</div>
           </div>
-          <button class="btn btn-tg-share" type="button" data-act="tg-invite">${g("share","sm")} ${a("tgShareBtn")}</button>
+          <button class="btn btn-tg-share" type="button" data-act="tg-invite">${k("share","sm")} ${a("tgShareBtn")}</button>
         </div>
         `,R=j()?`
         <div class="shop-row shop-row-tg-share">
@@ -358,11 +358,11 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
           <div class="shop-info">
             <div class="shop-info-head">
               <b>${a("tgStoryTitle")}</b>
-              ${x?`<span class="shop-active-pill" style="--pill-accent:#7C4DFF">+${E} ${g("xray","xs")}</span>`:""}
+              ${x?`<span class="shop-active-pill" style="--pill-accent:#7C4DFF">+${E} ${k("xray","xs")}</span>`:""}
             </div>
             <div class="shop-desc">${x?a("tgStoryDescBonus"):a("tgStoryDesc")}</div>
           </div>
-          <button class="btn btn-tg-story" type="button" data-act="tg-story">${g("sparkle","sm")} ${a("tgStoryBtn")}</button>
+          <button class="btn btn-tg-story" type="button" data-act="tg-story">${k("sparkle","sm")} ${a("tgStoryBtn")}</button>
         </div>
         `:"",q=!Sa(),H=!c&&J()?`
         <div class="shop-row shop-row-tg-share">
@@ -370,20 +370,20 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
           <div class="shop-info">
             <div class="shop-info-head">
               <b>${a("tgHomeTitle")}</b>
-              ${q?`<span class="shop-active-pill" style="--pill-accent:#23A858">+${Y} ${g("xray","xs")}</span>`:""}
+              ${q?`<span class="shop-active-pill" style="--pill-accent:#23A858">+${Y} ${k("xray","xs")}</span>`:""}
             </div>
             <div class="shop-desc">${q?a("tgHomeDescBonus"):a("tgHomeDesc")}</div>
           </div>
-          <button class="btn btn-tg-home" type="button" data-act="tg-homescreen">${g("star","sm")} ${a("tgHomeBtn")}</button>
+          <button class="btn btn-tg-home" type="button" data-act="tg-homescreen">${k("star","sm")} ${a("tgHomeBtn")}</button>
         </div>
-        `:"",V=h?`
+        `:"",V=v?`
         ${i}
         <div class="shop-row">
           <div class="shop-icon">${m("ticket","xl")}</div>
           <div class="shop-info">
             <div class="shop-info-head">
               <b>${a("shopTicketTitle")}</b>
-              ${n>0?`<span class="shop-active-pill" style="--pill-accent:#FFAD14">×${n}</span>`:""}
+              ${d>0?`<span class="shop-active-pill" style="--pill-accent:#FFAD14">×${d}</span>`:""}
             </div>
             <div class="shop-desc">${a("shopTicketDesc")}</div>
           </div>
@@ -394,7 +394,7 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
           <div class="shop-info">
             <div class="shop-info-head">
               <b>${a("shopHappyHourTitle")}</b>
-              ${k}
+              ${g}
             </div>
             <div class="shop-desc">${a("shopHappyHourDesc")}</div>
           </div>
@@ -413,7 +413,7 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
             <div slot="done" class="btn btn-secondary adsgram-task-btn">${L(a("shopTaskDone"))}</div>
           </adsgram-task>
         </div>
-      `:"",A=h||U||w||R||H||C?`
+      `:"",A=v||U||w||R||H||C?`
       <div class="shop-section-label">${m("gift","sm")} ${a("shopSecBonuses")}</div>
       <div class="shop-list">
         ${U}
@@ -446,7 +446,7 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
               <a href="./terms.html" target="_blank" rel="noopener noreferrer" data-legal="terms">Terms of Use</a>
             </div>
     </div>
-  `,e=>{let i=!1;const n=e.querySelector('[data-role="shop-body"]'),v=()=>{n&&(n.innerHTML=b(),B())},k=u=>{i=u,e.querySelectorAll(".shop-body button").forEach(h=>{h.dataset.buy?h.disabled=u||r.hasPurchase(h.dataset.buy):h.disabled=u})},B=()=>{if(n){n.querySelectorAll("[data-buy]").forEach(u=>{u.addEventListener("click",async()=>{if(i)return;const h=u.dataset.buy;k(!0),await r.buyProduct(h)?h==="pack_boost"?(d.refillXray(8),d.grantAuctionTicket(2),p.playRarityFanfare("epic"),r.haptic("success"),t.onToast(`+8 ${a("xrayScan")} • +2 ${a("shopTicketTitle")}!`),t.onUpdated(),e.isConnected&&(i=!1,v())):h==="pack_golden"?(d.refillXray(10),d.grantAuctionTicket(3),d.queueGoldenCrate(1),p.playRarityFanfare("legendary"),r.haptic("success"),t.onToast(`${a("goldenBanner")} +10 ${a("xrayScan")}!`),t.onUpdated(),e.isConnected&&s.close(),t.onGoldenGranted?.()):(d.onIapPurchased(),p.playRarityFanfare("legendary"),t.onToast(`${a("purchased")}!`),t.onUpdated(),e.isConnected&&s.close()):e.isConnected&&k(!1)})});{const u=n.querySelector('[data-role="adsgram-task-wrap"]'),h=u?.querySelector("adsgram-task");if(u&&h){const x=()=>{o=!0,u.remove()};h.addEventListener("reward",()=>{const w=Date.now();if(w-f<1500)return;f=w;const R=r.hasPurchase("unlimited_xray")?`+2 ${a("shopTicketTitle")}`:`+5 ${a("xrayScan")}`;r.hasPurchase("unlimited_xray")?d.grantAuctionTicket(2):d.refillXray(5),p.playRarityFanfare("epic"),r.haptic("success"),r.trackEvent("ad_task_reward",{block_id:y}),t.onToast(`${a("shopTaskToast")}: ${R}!`),t.onUpdated()}),h.addEventListener("onBannerNotFound",x),h.addEventListener("bannerNotFound",x),h.addEventListener("onError",x),h.addEventListener("error",x),h.addEventListener("tooLongSession",x)}n.querySelector('[data-act="tg-invite"]')?.addEventListener("click",()=>{i||(p.playClick(),X(Ca(I())),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:"shop_invite",location_id:d.data.currentLocation}),P()&&(d.refillXray(E),p.playUpgrade(),t.onToast(`+${E} ${a("xrayScan")}!`),t.onUpdated(),v()))}),n.querySelector('[data-act="tg-story"]')?.addEventListener("click",()=>{i||(p.playClick(),K(da(I()),a("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:"shop_story",location_id:d.data.currentLocation}),P()&&(d.refillXray(E),p.playUpgrade(),t.onToast(`+${E} ${a("xrayScan")}!`),t.onUpdated(),v())))}),n.querySelector('[data-act="tg-homescreen"]')?.addEventListener("click",()=>{if(i)return;p.playClick(),Ta(()=>{c=!0,r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_homescreen_added",location_id:d.data.currentLocation}),aa()&&(d.refillXray(Y),p.playUpgrade(),t.onToast(a("tgHomeAddedToast")),t.onUpdated()),e.isConnected&&v()})&&r.trackEvent("milestone_reached",{milestone_id:"tg_homescreen_prompt",location_id:d.data.currentLocation})})}n.querySelector('[data-act="rv-xray"]')?.addEventListener("click",async()=>{if(i)return;k(!0),await r.showRewardedVideo()?(d.refillXray(3),p.playUpgrade(),t.onToast(`+3 ${a("xrayScan")}`),t.onUpdated(),e.isConnected&&s.close()):e.isConnected&&(t.onToast(a("adUnavailable")),k(!1))}),n.querySelector('[data-act="rv-ticket"]')?.addEventListener("click",async()=>{if(i)return;k(!0),await r.showRewardedVideo()?(d.grantAuctionTicket(1),p.playRarityFanfare("rare"),t.onToast(`+1 ${a("shopTicketTitle")}!`),t.onUpdated(),e.isConnected&&(i=!1,v())):e.isConnected&&(t.onToast(a("adUnavailable")),k(!1))}),n.querySelector('[data-act="rv-happy"]')?.addEventListener("click",async()=>{if(i)return;k(!0),await r.showRewardedVideo()?(d.activateHappyHour(),p.playRarityFanfare("epic"),t.onToast(`${a("shopHappyHourTitle")} +25%!`),t.onUpdated(),e.isConnected&&(i=!1,v())):e.isConnected&&(t.onToast(a("adUnavailable")),k(!1))})}};B(),e.querySelectorAll('[data-act="close"]').forEach(u=>{u.addEventListener("click",()=>{p.playClick(),s.close()})}),J()&&ka(u=>{(u==="unsupported"||u==="added")&&(c=!0,u==="added"&&aa()&&(d.refillXray(Y),p.playUpgrade(),t.onToast(a("tgHomeAddedToast")),t.onUpdated()),e.isConnected&&v())}),e.querySelectorAll("[data-legal]").forEach(u=>{u.addEventListener("click",h=>{const x=window.Telegram?.WebApp;typeof x?.openLink=="function"&&(h.preventDefault(),x.openLink(u.href))})})})}function Ua(s,t,l,c){const o=Z[t.rarity],f=t.rarity==="common"?"museumHintCommon":t.rarity==="rare"||t.rarity==="epic"?"museumHintMid":"museumHintHigh",y=a("museumItemBonus").replace(/\+?%?\d+[.,]\d+%?/,'<b class="exhibit-bonus-pct">$&</b>');s.open(`
+  `,e=>{let i=!1;const d=e.querySelector('[data-role="shop-body"]'),h=()=>{d&&(d.innerHTML=b(),B())},g=u=>{i=u,e.querySelectorAll(".shop-body button").forEach(v=>{v.dataset.buy?v.disabled=u||r.hasPurchase(v.dataset.buy):v.disabled=u})},B=()=>{if(d){d.querySelectorAll("[data-buy]").forEach(u=>{u.addEventListener("click",async()=>{if(i)return;const v=u.dataset.buy;g(!0),await r.buyProduct(v)?v==="pack_boost"?(n.refillXray(8),n.grantAuctionTicket(2),p.playRarityFanfare("epic"),r.haptic("success"),t.onToast(`+8 ${a("xrayScan")} • +2 ${a("shopTicketTitle")}!`),t.onUpdated(),e.isConnected&&(i=!1,h())):v==="pack_golden"?(n.refillXray(10),n.grantAuctionTicket(3),n.queueGoldenCrate(1),p.playRarityFanfare("legendary"),r.haptic("success"),t.onToast(`${a("goldenBanner")} +10 ${a("xrayScan")}!`),t.onUpdated(),e.isConnected&&s.close(),t.onGoldenGranted?.()):(n.onIapPurchased(),p.playRarityFanfare("legendary"),t.onToast(`${a("purchased")}!`),t.onUpdated(),e.isConnected&&s.close()):e.isConnected&&g(!1)})});{const u=d.querySelector('[data-role="adsgram-task-wrap"]'),v=u?.querySelector("adsgram-task");if(u&&v){const x=()=>{o=!0,u.remove()};v.addEventListener("reward",()=>{const w=Date.now();if(w-f<1500)return;f=w;const R=r.hasPurchase("unlimited_xray")?`+2 ${a("shopTicketTitle")}`:`+5 ${a("xrayScan")}`;r.hasPurchase("unlimited_xray")?n.grantAuctionTicket(2):n.refillXray(5),p.playRarityFanfare("epic"),r.haptic("success"),r.trackEvent("ad_task_reward",{block_id:y}),t.onToast(`${a("shopTaskToast")}: ${R}!`),t.onUpdated()}),v.addEventListener("onBannerNotFound",x),v.addEventListener("bannerNotFound",x),v.addEventListener("onError",x),v.addEventListener("error",x),v.addEventListener("tooLongSession",x)}d.querySelector('[data-act="tg-invite"]')?.addEventListener("click",()=>{i||(p.playClick(),X(Ca(I())),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:"shop_invite",location_id:n.data.currentLocation}),P()&&(n.refillXray(E),p.playUpgrade(),t.onToast(`+${E} ${a("xrayScan")}!`),t.onUpdated(),h()))}),d.querySelector('[data-act="tg-story"]')?.addEventListener("click",()=>{i||(p.playClick(),K(da(I()),a("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:"shop_story",location_id:n.data.currentLocation}),P()&&(n.refillXray(E),p.playUpgrade(),t.onToast(`+${E} ${a("xrayScan")}!`),t.onUpdated(),h())))}),d.querySelector('[data-act="tg-homescreen"]')?.addEventListener("click",()=>{if(i)return;p.playClick(),Ta(()=>{c=!0,r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_homescreen_added",location_id:n.data.currentLocation}),aa()&&(n.refillXray(Y),p.playUpgrade(),t.onToast(a("tgHomeAddedToast")),t.onUpdated()),e.isConnected&&h()})&&r.trackEvent("milestone_reached",{milestone_id:"tg_homescreen_prompt",location_id:n.data.currentLocation})})}d.querySelector('[data-act="rv-xray"]')?.addEventListener("click",async()=>{if(i)return;g(!0),await r.showRewardedVideo()?(n.refillXray(3),p.playUpgrade(),t.onToast(`+3 ${a("xrayScan")}`),t.onUpdated(),e.isConnected&&s.close()):e.isConnected&&(t.onToast(a("adUnavailable")),g(!1))}),d.querySelector('[data-act="rv-ticket"]')?.addEventListener("click",async()=>{if(i)return;g(!0),await r.showRewardedVideo()?(n.grantAuctionTicket(1),p.playRarityFanfare("rare"),t.onToast(`+1 ${a("shopTicketTitle")}!`),t.onUpdated(),e.isConnected&&(i=!1,h())):e.isConnected&&(t.onToast(a("adUnavailable")),g(!1))}),d.querySelector('[data-act="rv-happy"]')?.addEventListener("click",async()=>{if(i)return;g(!0),await r.showRewardedVideo()?(n.activateHappyHour(),p.playRarityFanfare("epic"),t.onToast(`${a("shopHappyHourTitle")} +25%!`),t.onUpdated(),e.isConnected&&(i=!1,h())):e.isConnected&&(t.onToast(a("adUnavailable")),g(!1))})}};B(),e.querySelectorAll('[data-act="close"]').forEach(u=>{u.addEventListener("click",()=>{p.playClick(),s.close()})}),J()&&ka(u=>{(u==="unsupported"||u==="added")&&(c=!0,u==="added"&&aa()&&(n.refillXray(Y),p.playUpgrade(),t.onToast(a("tgHomeAddedToast")),t.onUpdated()),e.isConnected&&h())}),e.querySelectorAll("[data-legal]").forEach(u=>{u.addEventListener("click",v=>{const x=window.Telegram?.WebApp;typeof x?.openLink=="function"&&(v.preventDefault(),x.openLink(u.href))})})})}function Ua(s,t,l,c){const o=Z[t.rarity],f=t.rarity==="common"?"museumHintCommon":t.rarity==="rare"||t.rarity==="epic"?"museumHintMid":"museumHintHigh",y=a("museumItemBonus").replace(/\+?%?\d+[.,]\d+%?/,'<b class="exhibit-bonus-pct">$&</b>');s.open(`
     <div class="modal-card exhibit-modal" style="--rar:${o.color}; --rar-glow:${o.glow}; --hall-color:${l.color}" role="dialog" aria-modal="true">
       <div class="rarity-top-bar"></div>
       <button class="modal-close-x" type="button" data-act="close" aria-label="${a("closeBtn")}">${m("close","sm")}</button>
@@ -465,7 +465,7 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
       <div class="exhibit-badges">
         <span class="rar-tag ${o.darkText?"rar-dark":""}" style="background:${o.color}">${M(o.name)}</span>
         <span class="exhibit-status-pill ${c?"is-owned":"is-locked"}">
-          ${c?`${g("check","xs")} ${a("museumCollectedTag")}`:`${g("lock","xs")} ${a("museumLockedTag")}`}
+          ${c?`${k("check","xs")} ${a("museumCollectedTag")}`:`${k("lock","xs")} ${a("museumLockedTag")}`}
         </span>
       </div>
 
@@ -476,14 +476,14 @@ import{u as m,t as a,n as T,b as g,f as d,s as p,D as z,E as ra,F as ca,G as ua,
             </div>
             ${j()?`<div class="exhibit-share-row">
                       <button class="btn btn-tg-share" type="button" data-act="tg-share-exhibit">
-                        ${g("share","sm")} ${a("tgShareBtn")}${N()?` +${E}`:""}
+                        ${k("share","sm")} ${a("tgShareBtn")}${N()?` +${E}`:""}
                       </button>
                       <button class="btn btn-tg-story" type="button" data-act="tg-story-exhibit">
-                        ${g("sparkle","sm")} ${a("tgStoryBtn")}
+                        ${k("sparkle","sm")} ${a("tgStoryBtn")}
                       </button>
                     </div>`:`<button class="btn btn-tg-share btn-wide exhibit-share-btn" type="button" data-act="tg-share-exhibit">
-                      ${g("share","sm")} ${a("tgShareBtn")}${N()?` (+${E} ${a("xrayScan")})`:""}
+                      ${k("share","sm")} ${a("tgShareBtn")}${N()?` (+${E} ${a("xrayScan")})`:""}
                     </button>`}
           `:`<div class="exhibit-hint-box">${a(f)}</div>`}
     </div>
-  `,S=>{if(c){const $=S.querySelector('[data-act="tg-share-exhibit"]'),b=S.querySelector('[data-act="tg-story-exhibit"]'),e=()=>{$&&($.innerHTML=`${g("share","sm")} ${a("tgShareBtn")}`)};$?.addEventListener("click",()=>{p.playClick(),X(xa(I(),M(t.name),M(o.name),T(t.baseValue))),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`museum_${t.rarity}`,location_id:d.data.currentLocation}),P()&&(d.refillXray(E),p.playUpgrade(),e())}),b?.addEventListener("click",()=>{p.playClick(),K(da(I(),M(t.name),M(o.name),T(t.baseValue)),a("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:`museum_${t.rarity}`,location_id:d.data.currentLocation}),P()&&(d.refillXray(E),p.playUpgrade(),e()))})}S.querySelectorAll('[data-act="close"]').forEach($=>{$.addEventListener("click",()=>{p.playClick(),s.close()})})})}function Ia(s){}export{Ea as showDailyModal,Ra as showDailyParcelResultModal,Aa as showDuelInviteModal,Ma as showDuelResultModal,Ha as showLeaderboardModal,Ua as showMuseumExhibitModal,Fa as showOfflineModal,qa as showShopModal,Ia as showWebDemoLimitModal};
+  `,S=>{if(c){const $=S.querySelector('[data-act="tg-share-exhibit"]'),b=S.querySelector('[data-act="tg-story-exhibit"]'),e=()=>{$&&($.innerHTML=`${k("share","sm")} ${a("tgShareBtn")}`)};$?.addEventListener("click",()=>{p.playClick(),X(xa(I(),M(t.name),M(o.name),T(t.baseValue))),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`museum_${t.rarity}`,location_id:n.data.currentLocation}),P()&&(n.refillXray(E),p.playUpgrade(),e())}),b?.addEventListener("click",()=>{p.playClick(),K(da(I(),M(t.name),M(o.name),T(t.baseValue)),a("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:`museum_${t.rarity}`,location_id:n.data.currentLocation}),P()&&(n.refillXray(E),p.playUpgrade(),e()))})}S.querySelectorAll('[data-act="close"]').forEach($=>{$.addEventListener("click",()=>{p.playClick(),s.close()})})})}function Ia(s){}export{Ea as showDailyModal,Ra as showDailyParcelResultModal,Aa as showDuelInviteModal,Ma as showDuelResultModal,Ha as showLeaderboardModal,Ua as showMuseumExhibitModal,Fa as showOfflineModal,qa as showShopModal,Ia as showWebDemoLimitModal};
