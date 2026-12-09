@@ -1,4 +1,4 @@
-import{u as m,t as a,n as k,b as f,f as u,s as b,D as aa,C as va,E as ha,F as fa,G as ma,H as la,J as oa,g as Z,K as ga,L as ka,M as wa,N as j,l as F,O as xa,Q as na,S as Sa,r as _a,T as M,U as da,V as Ta,X as Ca}from"./bootstrapGame-JwQcOuyE.js";import{p as r}from"./index-Dm3TtA4p.js";import{a as ea,b as Ea,d as K,e as _,f as I,o as Q,g as U,h as X,i as Ba,j as ra,k as La,l as Da,m as G,n as Ra,p as ta,q as Fa}from"./telegramShare-_SyMSZZP.js";function w(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function Va(s,e,i,n){const d=r.isRewardedAvailable();s.open(`
+import{u as m,t as a,n as k,b as f,f as u,s as b,D as aa,C as va,E as ha,F as fa,G as ma,H as la,J as oa,g as Z,K as ga,L as ka,M as wa,N as j,l as F,O as xa,Q as na,S as Sa,r as _a,T as M,U as da,V as Ta,X as Ca}from"./bootstrapGame-HZ3hPYu3.js";import{p as r}from"./index-BQTWSWzf.js";import{a as ea,b as Ea,d as K,e as _,f as I,o as Q,g as U,h as X,i as Ba,j as ra,k as La,l as Da,m as G,n as Ra,p as ta,q as Fa}from"./telegramShare-_SyMSZZP.js";function w(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function Va(s,e,i,n){const d=r.isRewardedAvailable();s.open(`
     <div class="modal-card" role="dialog" aria-modal="true">
       <div class="modal-emoji">${m("manager","hero")} ${m("ruble","hero")}</div>
       <div class="modal-title">${a("offlineTitle")}</div>
@@ -325,14 +325,14 @@ import{u as m,t as a,n as k,b as f,f as u,s as b,D as aa,C as va,E as ha,F as fa
       <div class="lb-list"><div class="modal-hint">…</div></div>
       <div class="lb-signin-box" style="display:none"></div>
     </div>
-  `,d=>{e=d.querySelector(".lb-list"),i=d.querySelector(".lb-signin-box"),d.querySelectorAll('[data-act="close"]').forEach(h=>{h.addEventListener("click",()=>{b.playClick(),s.close()})})}),await n()}const Ma="lpe_tg_task_done_day_v1";let ua=!1;function Ua(){return new Date().toISOString().slice(0,10)}function pa(){if(typeof window>"u")return!1;const e=window.Telegram?.WebApp?.initDataUnsafe?.user,i=e?.id!==void 0&&e?.id!==null?String(e.id):"",n=(e?.username||"").trim().replace(/^@/,"").toLowerCase();return i==="629799294"||n==="danyaaguy"}function z(){return{blockId:"task-64118".trim(),debug:!1}}function ya(s=!1){const{blockId:e,debug:i}=z();if(s||ua||!e||typeof window>"u"||pa()||typeof customElements>"u"||!customElements.get("adsgram-task"))return!1;const n=window.Telegram?.WebApp;return!!(n&&(n.initData||n.platform&&n.platform!=="unknown"))||i}function $a(s){const{blockId:e}=z(),i=s?`${a("shopHappyHourTitle")} +25%`:`+5 ${a("xrayScan")}`;return`
+  `,d=>{e=d.querySelector(".lb-list"),i=d.querySelector(".lb-signin-box"),d.querySelectorAll('[data-act="close"]').forEach(h=>{h.addEventListener("click",()=>{b.playClick(),s.close()})})}),await n()}const Ma="lpe_tg_task_done_day_v1";let ua=!1;function Ua(){return new Date().toISOString().slice(0,10)}function pa(){if(typeof window>"u")return!1;const e=window.Telegram?.WebApp?.initDataUnsafe?.user,i=e?.id!==void 0&&e?.id!==null?String(e.id):"",n=(e?.username||"").trim().replace(/^@/,"").toLowerCase();return i==="629799294"||n==="danyaaguy"}function z(){return{blockId:"task-64118".trim(),debug:!1}}function ya(s=!1){const{blockId:e,debug:i}=z();if(s||ua||!e||typeof window>"u"||pa()||typeof customElements>"u"||!customElements.get("adsgram-task"))return!1;const n=window.Telegram?.WebApp;return!!(n&&(n.initData||n.platform&&n.platform!=="unknown"))||i}function $a(s){const{blockId:e}=z(),i=s?`<span slot="reward" class="shop-active-pill adsgram-task-reward" style="--pill-accent:#F05E1A">${w(a("shopHappyHourTitle"))} +25%</span>`:`<span slot="reward" class="shop-active-pill adsgram-task-reward" style="--pill-accent:#0A92E6">+5 ${f("xray","xs")}</span>`;return`
     <div class="shop-task-wrap" data-role="adsgram-task-wrap">
       <adsgram-task
         data-block-id="${w(e)}"
         
         class="adsgram-task-card"
       >
-        <span slot="reward" class="adsgram-task-reward">${w(i)}</span>
+        ${i}
         <div slot="button" class="btn btn-ad adsgram-task-btn">${w(a("shopTaskGo"))}</div>
         <div slot="claim" class="btn btn-primary adsgram-task-btn">${w(a("shopTaskClaim"))}</div>
         <div slot="done" class="btn btn-secondary adsgram-task-btn">${w(a("shopTaskDone"))}</div>
