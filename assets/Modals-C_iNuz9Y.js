@@ -1,34 +1,34 @@
-import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,G as ga,H as ia,J as la,K as ka,L as wa,M as xa,N as Sa,g as P,O as oa,Q as Ta,l as D,r as _a,S as M,T as da,U as Ca,V as Ea,R as Ba}from"./bootstrapGame-B6HDhfpD.js";import{p as r}from"./index-EDPGuibj.js";import{a as aa,b as La,d as Z,e as T,f as I,o as K,g as U,h as X,i as Ra,j as na,k as Da,l as Fa,m as j,n as Aa,p as ea,q as Ha}from"./telegramShare-_SyMSZZP.js";function w(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function O(t,a=!1){return t.map(s=>{const l=P[s];return`<span class="rar-tag ${a?"is-compact":""} ${l.darkText?"rar-dark":""}" style="background:${l.color}">${D(l.name)}</span>`}).join("")}function ra(t){const a=P[t];return`<span class="daily-tomorrow-rar"><i class="daily-rar-dot" style="background:${a.color}" aria-hidden="true"></i><b>${D(a.name)}</b></span>`}function ca(t){let a="common",s=0;for(const l of t){const d=Ba.indexOf(l);d>s&&(s=d,a=l)}return a}function Oa(t,a,s,l){const d=r.isRewardedAvailable();t.open(`
+import{u as f,t as e,n as w,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,G as ga,H as ia,J as la,K as ka,L as wa,M as xa,g as P,N as oa,O as Sa,l as D,r as Ta,Q as M,S as da,T as _a,U as Ca,R as Ea}from"./bootstrapGame-B5xhTAJF.js";import{p as r}from"./index-BpPv5vDm.js";import{a as aa,b as Ba,d as Z,e as T,f as I,o as K,g as U,h as X,i as La,j as na,k as Ra,l as Da,m as j,n as Fa,p as ea,q as Aa}from"./telegramShare-_SyMSZZP.js";function x(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function O(t,a=!1){return t.map(s=>{const l=P[s];return`<span class="rar-tag ${a?"is-compact":""} ${l.darkText?"rar-dark":""}" style="background:${l.color}">${D(l.name)}</span>`}).join("")}function ra(t){const a=P[t];return`<span class="daily-tomorrow-rar"><i class="daily-rar-dot" style="background:${a.color}" aria-hidden="true"></i><b>${D(a.name)}</b></span>`}function ca(t){let a="common",s=0;for(const l of t){const o=Ea.indexOf(l);o>s&&(s=o,a=l)}return a}function Na(t,a,s,l){const o=r.isRewardedAvailable();t.open(`
     <div class="modal-card" role="dialog" aria-modal="true">
       <div class="modal-emoji">${f("manager","hero")} ${f("ruble","hero")}</div>
       <div class="modal-title">${e("offlineTitle")}</div>
       <div class="modal-desc">${e("offlineDesc")}</div>
-      <div class="modal-big-amount">+${k(a)}</div>
+      <div class="modal-big-amount">+${w(a)}</div>
       <div class="modal-actions">
-        ${d?`<button class="btn btn-ad btn-wide" type="button" data-act="double">
-                ${m("video","sm")} ${e("collectDoubleAd")} (+${k(a*2)})
+        ${o?`<button class="btn btn-ad btn-wide" type="button" data-act="double">
+                ${m("video","sm")} ${e("collectDoubleAd")} (+${w(a*2)})
               </button>`:""}
         <button class="btn btn-primary btn-wide" type="button" data-act="normal">
-          ${m("ruble","md")} ${e("collectNormal")} (+${k(a)})
+          ${m("ruble","md")} ${e("collectNormal")} (+${w(a)})
         </button>
       </div>
     </div>
-  `,h=>{let i=!1;const u=Array.from(h.querySelectorAll("button")),n=y=>{u.forEach(c=>{c.disabled=y})};h.querySelector('[data-act="normal"]')?.addEventListener("click",()=>{i||p.pendingOfflineCoins<=0||(i=!0,n(!0),p.claimOfflineCoins(1),$.playCoins(),t.close(),s())}),h.querySelector('[data-act="double"]')?.addEventListener("click",async()=>{if(i||p.pendingOfflineCoins<=0)return;i=!0,n(!0);const y=await r.showRewardedVideo();if(h.isConnected){if(p.pendingOfflineCoins<=0){t.close();return}y?(p.claimOfflineCoins(2),$.playRarityFanfare("epic"),t.close(),s()):(i=!1,n(!1),l?.(e("adUnavailable")))}})},{dismissible:!1})}function ta(t){const a="#2B1B12",s="#FFF394",l="#FFE44D",d="#FFAD14",h="#DF8708",i="#FFFDF6",u=(c,v,o,b,g=!1)=>{const E=o*.72,L=b?Math.max(2,o*.14):Math.max(1.8,o*.12),F=g?d:l,R=g?"#EA930C":d,S=o/16,A=b?`<path d="M${(c+3.4*S).toFixed(1)} ${(v-3*S).toFixed(1)} A${(4.4*S).toFixed(1)} ${(4.4*S).toFixed(1)} 0 1 0 ${(c+3.4*S).toFixed(1)} ${(v+3*S).toFixed(1)} M${c.toFixed(1)} ${(v-5.8*S).toFixed(1)} V${(v+5.8*S).toFixed(1)}" fill="none" stroke="${a}" stroke-width="${(2.3*S).toFixed(1)}"/>`:"";return`
-      <circle cx="${c}" cy="${(v+L).toFixed(1)}" r="${o}" fill="${h}" stroke="${a}" stroke-width="2.5"/>
-      <circle cx="${c}" cy="${v}" r="${o}" fill="${F}" stroke="${a}" stroke-width="2.5"/>
+  `,h=>{let i=!1;const u=Array.from(h.querySelectorAll("button")),n=y=>{u.forEach(c=>{c.disabled=y})};h.querySelector('[data-act="normal"]')?.addEventListener("click",()=>{i||p.pendingOfflineCoins<=0||(i=!0,n(!0),p.claimOfflineCoins(1),$.playCoins(),t.close(),s())}),h.querySelector('[data-act="double"]')?.addEventListener("click",async()=>{if(i||p.pendingOfflineCoins<=0)return;i=!0,n(!0);const y=await r.showRewardedVideo();if(h.isConnected){if(p.pendingOfflineCoins<=0){t.close();return}y?(p.claimOfflineCoins(2),$.playRarityFanfare("epic"),t.close(),s()):(i=!1,n(!1),l?.(e("adUnavailable")))}})},{dismissible:!1})}function ta(t){const a="#2B1B12",s="#FFF394",l="#FFE44D",o="#FFAD14",h="#DF8708",i="#FFFDF6",u=(c,v,d,b,g=!1)=>{const E=d*.72,L=b?Math.max(2,d*.14):Math.max(1.8,d*.12),F=g?o:l,R=g?"#EA930C":o,S=d/16,A=b?`<path d="M${(c+3.4*S).toFixed(1)} ${(v-3*S).toFixed(1)} A${(4.4*S).toFixed(1)} ${(4.4*S).toFixed(1)} 0 1 0 ${(c+3.4*S).toFixed(1)} ${(v+3*S).toFixed(1)} M${c.toFixed(1)} ${(v-5.8*S).toFixed(1)} V${(v+5.8*S).toFixed(1)}" fill="none" stroke="${a}" stroke-width="${(2.3*S).toFixed(1)}"/>`:"";return`
+      <circle cx="${c}" cy="${(v+L).toFixed(1)}" r="${d}" fill="${h}" stroke="${a}" stroke-width="2.5"/>
+      <circle cx="${c}" cy="${v}" r="${d}" fill="${F}" stroke="${a}" stroke-width="2.5"/>
       <circle cx="${c}" cy="${v}" r="${E.toFixed(1)}" fill="${R}"/>
-      <path d="M${(c-o*.62).toFixed(1)} ${(v-o*.34).toFixed(1)} A${(o*.72).toFixed(1)} ${(o*.72).toFixed(1)} 0 0 1 ${(c+o*.25).toFixed(1)} ${(v-o*.68).toFixed(1)}" fill="none" stroke="${i}" stroke-width="2.2" opacity="0.88"/>
+      <path d="M${(c-d*.62).toFixed(1)} ${(v-d*.34).toFixed(1)} A${(d*.72).toFixed(1)} ${(d*.72).toFixed(1)} 0 0 1 ${(c+d*.25).toFixed(1)} ${(v-d*.68).toFixed(1)}" fill="none" stroke="${i}" stroke-width="2.2" opacity="0.88"/>
       ${A}
-    `},n=(c,v,o,b,g,E=!1)=>{const L=(c-o).toFixed(1),F=(c+o).toFixed(1),R=(v+g).toFixed(1),S=v.toFixed(1),A=`M${L} ${S} V${R} A${o} ${b} 0 0 0 ${F} ${R} V${S} Z`,q=`M${(c+o*.25).toFixed(1)} ${S} V${(v+g+b*.968).toFixed(1)} A${o} ${b} 0 0 0 ${F} ${R} V${S} Z`,G=`M${(c-o*.68).toFixed(1)} ${(v+b*.62).toFixed(1)} V${(v+g+b*.62).toFixed(1)}`,x=E?`
-        <ellipse cx="${c}" cy="${S}" rx="${(o*.64).toFixed(1)}" ry="${(b*.56).toFixed(1)}" fill="${d}"/>
-        <path d="M${(c-o*.56).toFixed(1)} ${(v-b*.2).toFixed(1)} Q${c} ${(v-b*.78).toFixed(1)} ${(c+o*.44).toFixed(1)} ${(v-b*.26).toFixed(1)}" fill="none" stroke="${i}" stroke-width="1.9" opacity="0.86"/>
+    `},n=(c,v,d,b,g,E=!1)=>{const L=(c-d).toFixed(1),F=(c+d).toFixed(1),R=(v+g).toFixed(1),S=v.toFixed(1),A=`M${L} ${S} V${R} A${d} ${b} 0 0 0 ${F} ${R} V${S} Z`,q=`M${(c+d*.25).toFixed(1)} ${S} V${(v+g+b*.968).toFixed(1)} A${d} ${b} 0 0 0 ${F} ${R} V${S} Z`,G=`M${(c-d*.68).toFixed(1)} ${(v+b*.62).toFixed(1)} V${(v+g+b*.62).toFixed(1)}`,k=E?`
+        <ellipse cx="${c}" cy="${S}" rx="${(d*.64).toFixed(1)}" ry="${(b*.56).toFixed(1)}" fill="${o}"/>
+        <path d="M${(c-d*.56).toFixed(1)} ${(v-b*.2).toFixed(1)} Q${c} ${(v-b*.78).toFixed(1)} ${(c+d*.44).toFixed(1)} ${(v-b*.26).toFixed(1)}" fill="none" stroke="${i}" stroke-width="1.9" opacity="0.86"/>
       `:"";return`
-      <path d="${A}" fill="${d}"/>
+      <path d="${A}" fill="${o}"/>
       <path d="${q}" fill="${h}" opacity="0.72"/>
       <path d="${G}" stroke="${s}" stroke-width="3" opacity="0.7"/>
       <path d="${A}" fill="none" stroke="${a}" stroke-width="2.4"/>
-      <ellipse cx="${c}" cy="${S}" rx="${o}" ry="${b}" fill="${l}" stroke="${a}" stroke-width="2.4"/>
-      ${x}
+      <ellipse cx="${c}" cy="${S}" rx="${d}" ry="${b}" fill="${l}" stroke="${a}" stroke-width="2.4"/>
+      ${k}
     `};let y="";switch(t){case 1:y=`
         <ellipse cx="32" cy="49" rx="15" ry="3.8" fill="rgba(43,27,18,0.15)"/>
         ${u(32,27,17,!0,!1)}
@@ -63,7 +63,7 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
         <circle cx="42" cy="17" r="2.6" fill="#FF5E7E" stroke="${a}" stroke-width="1.8"/>
         <!-- Crisp centered gold medallion with ₵ emblem -->
         <circle cx="32" cy="33.5" r="8.5" fill="${l}" stroke="${a}" stroke-width="2.2"/>
-        <circle cx="32" cy="33.5" r="6" fill="${d}"/>
+        <circle cx="32" cy="33.5" r="6" fill="${o}"/>
         <path d="M34.2 31.4 A3 3 0 1 0 34.2 35.6 M32 29.4 V37.6" fill="none" stroke="${a}" stroke-width="1.9"/>
         <!-- Grounding 3D coin in front-right -->
         ${n(46.5,43.5,8.2,3.6,3.2,!1)}
@@ -71,13 +71,13 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
         <ellipse cx="32" cy="50" rx="23" ry="4.4" fill="rgba(43,27,18,0.17)"/>
         <!-- Curved open wooden chest lid -->
         <path d="M14 23 C14 10.5 50 10.5 50 23 Z" fill="#A85524"/>
-        <path d="M21 13.4 V23 H26 V12.3 C24.2 12.5 22.5 12.9 21 13.4 Z" fill="${d}"/>
-        <path d="M38 12.3 V23 H43 V13.4 C41.5 12.9 39.8 12.5 38 12.3 Z" fill="${d}"/>
+        <path d="M21 13.4 V23 H26 V12.3 C24.2 12.5 22.5 12.9 21 13.4 Z" fill="${o}"/>
+        <path d="M38 12.3 V23 H43 V13.4 C41.5 12.9 39.8 12.5 38 12.3 Z" fill="${o}"/>
         <path d="M14 23 C14 10.5 50 10.5 50 23 Z" fill="none" stroke="${a}" stroke-width="2.5"/>
         <!-- Dark chest interior + brimming mound of golden coins -->
         <rect x="14" y="21.5" width="36" height="9" rx="2" fill="#472110" stroke="${a}" stroke-width="2.2"/>
-        <circle cx="23" cy="23.5" r="5.5" fill="${d}" stroke="${a}" stroke-width="2"/>
-        <circle cx="41" cy="23.5" r="5.5" fill="${d}" stroke="${a}" stroke-width="2"/>
+        <circle cx="23" cy="23.5" r="5.5" fill="${o}" stroke="${a}" stroke-width="2"/>
+        <circle cx="41" cy="23.5" r="5.5" fill="${o}" stroke="${a}" stroke-width="2"/>
         <circle cx="32" cy="21.8" r="6.5" fill="${l}" stroke="${a}" stroke-width="2.1"/>
         <path d="M29 19.6 Q32 17.8 35 19.4" fill="none" stroke="${i}" stroke-width="1.8" opacity="0.9"/>
         <!-- Sturdy front chest body with golden straps & lock clasp -->
@@ -100,7 +100,7 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
         <!-- Isometric Golden Cube faces (T=32,14 L=10,25 R=54,25 C=32,36 BL=10,46 BC=32,57 BR=54,46) -->
         <polygon points="32,14 54,25 32,36 10,25" fill="${s}"/>
         <polygon points="10,25 32,36 32,57 10,46" fill="${l}"/>
-        <polygon points="32,36 54,25 54,46 32,57" fill="${d}"/>
+        <polygon points="32,36 54,25 54,46 32,57" fill="${o}"/>
         <!-- Exact parametric crimson-coral silk ribbon aligned flush to both cube axes -->
         <!-- Left-front vertical ribbon + top cross -->
         <polygon points="18.6,29.3 23.4,31.7 23.4,52.7 18.6,50.3" fill="#FF4D6D"/>
@@ -122,21 +122,21 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
         <circle cx="31" cy="23.7" r="1.2" fill="#FFA3B5"/>
         <!-- Crisp well-spaced floating sparkle cleanly outside box -->
         <path d="M56 7 L57.4 10.6 L61 12 L57.4 13.4 L56 17 L54.6 13.4 L51 12 L54.6 10.6 Z" fill="${i}" stroke="${a}" stroke-width="1.3"/>
-      `,`<svg class="daily-hero-svg is-vip" viewBox="0 0 64 64" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round">${y}</g></svg>`}return`<svg class="daily-hero-svg" viewBox="0 0 64 56" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round">${y}</g></svg>`}function sa(){const t=new Date,a=new Date(t.getFullYear(),t.getMonth(),t.getDate()+1,0,0,0),s=Math.max(0,Math.floor((a.getTime()-t.getTime())/1e3)),l=String(Math.floor(s/3600)).padStart(2,"0"),d=String(Math.floor(s%3600/60)).padStart(2,"0"),h=String(s%60).padStart(2,"0");return`${l}:${d}:${h}`}function Ma(t,a,s,l,d){const h=p.canClaimDaily(),i=p.data.dailyStreak%J.length,u=h?i:-1,n=J.map((x,B)=>ha(B,p.data)),y=n[i],c=fa(),v=ma(),o=ga(),b=ia(),g=!!d,E=g?la():0,L=x=>h?x<i:i===0?!0:x<i,F=(x,B)=>{const V=L(B),H=B===u;return`
+      `,`<svg class="daily-hero-svg is-vip" viewBox="0 0 64 64" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round">${y}</g></svg>`}return`<svg class="daily-hero-svg" viewBox="0 0 64 56" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round">${y}</g></svg>`}function sa(){const t=new Date,a=new Date(t.getFullYear(),t.getMonth(),t.getDate()+1,0,0,0),s=Math.max(0,Math.floor((a.getTime()-t.getTime())/1e3)),l=String(Math.floor(s/3600)).padStart(2,"0"),o=String(Math.floor(s%3600/60)).padStart(2,"0"),h=String(s%60).padStart(2,"0");return`${l}:${o}:${h}`}function Ha(t,a,s,l,o){const h=p.canClaimDaily(),i=p.data.dailyStreak%J.length,u=h?i:-1,n=J.map((k,B)=>ha(B,p.data)),y=n[i],c=fa(),v=ma(),d=ga(),b=ia(),g=!!o,E=g?la():0,L=k=>h?k<i:i===0?!0:k<i,F=(k,B)=>{const V=L(B),H=B===u;return`
       <div
         class="daily-cell ${V?"claimed":""} ${H?"today":""}"
         ${H?'data-act="claim" role="button" tabindex="0"':""}
       >
         <div class="daily-cell-head">
           ${V?m("check","xs"):""}
-          <span>${H?e("dailyTodayTag"):`${e("dayLabel")} ${x.day}`}</span>
+          <span>${H?e("dailyTodayTag"):`${e("dayLabel")} ${k.day}`}</span>
         </div>
         <div class="daily-cell-art">
-          ${ta(x.day)}
+          ${ta(k.day)}
         </div>
         <div class="daily-cell-foot">
-          <div class="daily-coins">${k(x.coins)}</div>
-          <div class="daily-xray-chip">${m("xray","xs")} <span>+${x.xrayCharges}</span></div>
+          <div class="daily-coins">${w(k.coins)}</div>
+          <div class="daily-xray-chip">${m("xray","xs")} <span>+${k.xrayCharges}</span></div>
         </div>
       </div>
     `},R=n.slice(0,6).map(F).join(""),S=n[6],A=L(6),q=u===6,G=`
@@ -153,7 +153,7 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
           ${q?`<span class="daily-grand-pill">${e("dailyTodayTag")}</span>`:""}
         </div>
         <div class="daily-day7-chips">
-          <span class="daily-d7-coins">${k(S.coins)}</span>
+          <span class="daily-d7-coins">${w(S.coins)}</span>
           <span class="daily-d7-dot" aria-hidden="true">·</span>
           <span class="daily-d7-item is-xray">${m("xray","xs")} +${S.xrayCharges}</span>
           <span class="daily-d7-dot" aria-hidden="true">·</span>
@@ -180,13 +180,12 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
                 <div class="daily-challenge-info">
                   <div class="daily-challenge-title">
                     <span>${e("dailyBoxTitle")} #${v.num}</span>
-                    <span class="shop-active-pill" style="--pill-accent:#23A858">${k(v.totalValue)}</span>
                   </div>
-                  <div class="daily-challenge-rarities" aria-label="${w(v.rarities.join(", "))}">
+                  <div class="daily-challenge-rarities" aria-label="${x(v.rarities.join(", "))}">
                     ${O(v.rarities,!0)}
                   </div>
                   <div class="daily-challenge-meta">
-                    ${o.current>0?`<b class="daily-meta-streak">${e("dailyBoxStreakBadge")} ${o.current}${e("dayShortSuffix")}</b><span class="daily-meta-sep" aria-hidden="true">·</span>`:""}<span>${e("dailyBoxTomorrowHint")} #${b.num}:</span> ${ra(b.topRarity)}
+                    <span>${e("dailyBoxTomorrowHint")} #${b.num}:</span> ${ra(b.topRarity)}
                   </div>
                 </div>
               </div>
@@ -200,7 +199,7 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
               <div class="daily-challenge-info">
                 <div class="daily-challenge-title">
                   <span>${e("dailyBoxTitle")} #${c}</span>
-                  ${o.current>0?`<span class="shop-active-pill" style="--pill-accent:#D97706">${e("dailyBoxStreakBadge")} ${o.current}${e("dayShortSuffix")}</span>`:""}
+                  ${d.current>0?`<span class="shop-active-pill" style="--pill-accent:#D97706">${e("dailyBoxStreakBadge")} ${d.current}${e("dayShortSuffix")}</span>`:""}
                 </div>
                 <div class="daily-challenge-desc">${e("dailyBoxDesc")}</div>
                 <div class="daily-challenge-meta">
@@ -230,10 +229,10 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
       <div class="modal-actions daily-actions">
         ${h?`
               <button class="btn btn-primary btn-wide" type="button" data-act="claim">
-                ${m("check","md")} ${e("claimBtn")} ${k(y.coins)}
+                ${m("check","md")} ${e("claimBtn")} ${w(y.coins)}
               </button>
               ${r.isRewardedAvailable()?`<button class="btn btn-ad btn-wide" type="button" data-act="claim-double">
-                      ${m("video","sm")} ${e("collectDoubleAd")} (${k(y.coins*2)})
+                      ${m("video","sm")} ${e("collectDoubleAd")} (${w(y.coins*2)})
                     </button>`:""}
             `:`
               <div class="daily-claimed-banner">
@@ -250,17 +249,20 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
       </div>
       </div>
     </div>
-  `,x=>{let B=!1;const V=Array.from(x.querySelectorAll('[data-act="claim"], [data-act="claim-double"]')),H=_=>{V.forEach(C=>{C.disabled=_})},z=_=>{const C=p.claimDaily(_);C&&(s(`+${k(C.coins)} • +${C.xrayCharges} ${e("xrayScan")}`),t.close(),C.freeGolden&&a())};x.querySelectorAll('[data-act="claim"]').forEach(_=>{const C=()=>{B||(B=!0,H(!0),z(1))};_.addEventListener("click",C),_.tagName!=="BUTTON"&&_.addEventListener("keydown",W=>{(W.key==="Enter"||W.key===" ")&&(W.preventDefault(),C())})}),x.querySelector('[data-act="claim-double"]')?.addEventListener("click",async()=>{if(B)return;B=!0,H(!0);const _=await r.showRewardedVideo();if(!x.isConnected){if(_){const C=p.claimDaily(2);C&&(s(`+${k(C.coins)} • +${C.xrayCharges} ${e("xrayScan")}`),C.freeGolden&&a())}return}_?z(2):(B=!1,H(!1),s(e("adUnavailable")))}),x.querySelector('[data-act="daily-box-open"]')?.addEventListener("click",()=>{B||($.playClick(),t.close(),l?.())}),x.querySelector('[data-act="daily-box-share"]')?.addEventListener("click",()=>{v&&($.playClick(),ua(v,s))}),x.querySelector('[data-act="friend-duel-open"]')?.addEventListener("click",()=>{B||E<=0||($.playClick(),t.close(),d?.())});const N=x.querySelector('[data-act="tg-remind"]');N?.addEventListener("click",async()=>{if(B)return;N.disabled=!0,$.playClick();const _=await r.requestBotReminders();x.isConnected&&(_?(p.refillXray(1),$.playUpgrade(),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_reminders_enabled",target_id:"daily_modal",location_id:p.data.currentLocation}),s(e("tgRemindEnabledToast")),N.remove()):N.disabled=!1)}),x.querySelectorAll('[data-act="close"]').forEach(_=>{_.addEventListener("click",()=>{$.playClick(),t.close()})});const Y=x.querySelector('[data-role="daily-timer"]');if(Y){const _=window.setInterval(()=>{if(!Y.isConnected){window.clearInterval(_);return}if(p.canClaimDaily()){window.clearInterval(_),Ma(t,a,s,l,d);return}Y.textContent=sa()},1e3)}})}function ua(t,a){const s=k(t.totalValue),l=oa(M(),t,s);{const d=t.totalValue>0?da(`d${t.num}`,t.totalValue):Da;X(l,d),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`daily_duel_${t.num}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),a(`+${T} ${e("xrayScan")}!`));return}}function Ua(t,a){const s=k(t.totalValue),l=Ea(M(),t,s);{const d=da(t.seed,Math.max(1,t.totalValue));X(l,d),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`duel_${t.seed}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),a(`+${T} ${e("xrayScan")}!`));return}}function Xa(t,a,s){const l=k(a.totalValue),d=Z(),h=ia(a.date),i=P[ca(a.rarities)];t.open(`
+  `,k=>{let B=!1;const V=Array.from(k.querySelectorAll('[data-act="claim"], [data-act="claim-double"]')),H=_=>{V.forEach(C=>{C.disabled=_})},z=_=>{const C=p.claimDaily(_);C&&(s(`+${w(C.coins)} • +${C.xrayCharges} ${e("xrayScan")}`),t.close(),C.freeGolden&&a())};k.querySelectorAll('[data-act="claim"]').forEach(_=>{const C=()=>{B||(B=!0,H(!0),z(1))};_.addEventListener("click",C),_.tagName!=="BUTTON"&&_.addEventListener("keydown",W=>{(W.key==="Enter"||W.key===" ")&&(W.preventDefault(),C())})}),k.querySelector('[data-act="claim-double"]')?.addEventListener("click",async()=>{if(B)return;B=!0,H(!0);const _=await r.showRewardedVideo();if(!k.isConnected){if(_){const C=p.claimDaily(2);C&&(s(`+${w(C.coins)} • +${C.xrayCharges} ${e("xrayScan")}`),C.freeGolden&&a())}return}_?z(2):(B=!1,H(!1),s(e("adUnavailable")))}),k.querySelector('[data-act="daily-box-open"]')?.addEventListener("click",()=>{B||($.playClick(),t.close(),l?.())}),k.querySelector('[data-act="daily-box-share"]')?.addEventListener("click",()=>{v&&($.playClick(),ua(v,s))}),k.querySelector('[data-act="friend-duel-open"]')?.addEventListener("click",()=>{B||E<=0||($.playClick(),t.close(),o?.())});const N=k.querySelector('[data-act="tg-remind"]');N?.addEventListener("click",async()=>{if(B)return;N.disabled=!0,$.playClick();const _=await r.requestBotReminders();k.isConnected&&(_?(p.refillXray(1),$.playUpgrade(),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_reminders_enabled",target_id:"daily_modal",location_id:p.data.currentLocation}),s(e("tgRemindEnabledToast")),N.remove()):N.disabled=!1)}),k.querySelectorAll('[data-act="close"]').forEach(_=>{_.addEventListener("click",()=>{$.playClick(),t.close()})});const Y=k.querySelector('[data-role="daily-timer"]');if(Y){const _=window.setInterval(()=>{if(!Y.isConnected){window.clearInterval(_);return}if(p.canClaimDaily()){window.clearInterval(_),Ha(t,a,s,l,o);return}Y.textContent=sa()},1e3)}})}function ua(t,a){const s=w(t.totalValue),l=oa(M(),t,s);{const o=t.totalValue>0?da(`d${t.num}`,t.totalValue):Ra;X(l,o),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`daily_duel_${t.num}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),a(`+${T} ${e("xrayScan")}!`));return}}function Ma(t,a){const s=w(t.totalValue),l=Ca(M(),t,s);{const o=da(t.seed,Math.max(1,t.totalValue));X(l,o),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`duel_${t.seed}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),a(`+${T} ${e("xrayScan")}!`));return}}function Oa(t,a,s){const l=w(a.totalValue),o=Z(),h=ia(a.date),i=P[ca(a.rarities)];t.open(`
     <div class="modal-card daily-result-modal" style="--rar:${i.color}" role="dialog" aria-modal="true">
       <div class="rarity-top-bar"></div>
       <button class="modal-close-x" type="button" data-act="close" aria-label="${e("closeBtn")}">${f("close","sm")}</button>
       <div class="modal-title">${f("trophy","lg")} ${e("dailyBoxDoneTitle")} #${a.num}</div>
-      <div class="daily-streak-pill">
-        ${e("dailyBoxStreakBadge")}: <b>${a.streak}${e("dayShortSuffix")}</b>${a.streakRewardXray>0?` · +${a.streakRewardXray} ${m("xray","xs")}`:""}
+      <div class="daily-streak-row">
+        <div class="daily-streak-pill">
+          ${e("dailyBoxStreakBadge")}: <b>${a.streak}${e("dayShortSuffix")}</b>
+        </div>
+        ${a.streakRewardXray>0?`<div class="daily-streak-pill is-bonus">+${a.streakRewardXray} ${e("xrayScan")}</div>`:""}
       </div>
       <div class="daily-result-card">
         <div class="daily-result-total">${l}</div>
-        <div class="daily-result-rarities" aria-label="${w(a.rarities.join(", "))}">
+        <div class="daily-result-rarities" aria-label="${x(a.rarities.join(", "))}">
           ${O(a.rarities)}
         </div>
         <div class="daily-result-tomorrow">
@@ -272,7 +274,7 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
         <button class="btn btn-tg-share btn-wide" type="button" data-act="share-daily">
           ${m("share","sm")} ${`${e("duelShareBtn")}${I()?` (+${T} ${e("xrayScan")})`:""}`}
         </button>
-        ${d?`<button class="btn btn-tg-story btn-wide" type="button" data-act="story-daily">
+        ${o?`<button class="btn btn-tg-story btn-wide" type="button" data-act="story-daily">
                 ${m("sparkle","sm")} ${e("tgStoryTitle")}
               </button>`:""}
         ${r.canRequestBotReminders()?`<button class="btn btn-tg-remind btn-wide" type="button" data-act="tg-remind">
@@ -281,15 +283,15 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
         <button class="btn btn-secondary btn-wide" type="button" data-act="close">${e("closeBtn")}</button>
       </div>
     </div>
-    `,u=>{u.querySelector('[data-act="share-daily"]')?.addEventListener("click",()=>{$.playClick(),ua(a,s)});{u.querySelector('[data-act="story-daily"]')?.addEventListener("click",()=>{$.playClick();const y=oa(M(),a,l).replace(/\n/g," | ");K(y,e("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:`daily_box_${a.num}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),s(`+${T} ${e("xrayScan")}!`)))});const n=u.querySelector('[data-act="tg-remind"]');n?.addEventListener("click",async()=>{n.disabled=!0,$.playClick();const y=await r.requestBotReminders();u.isConnected&&(y?(p.refillXray(1),$.playUpgrade(),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_reminders_enabled",target_id:"daily_result",location_id:p.data.currentLocation}),s(e("tgRemindEnabledToast")),n.remove()):n.disabled=!1)})}u.querySelectorAll('[data-act="close"]').forEach(n=>{n.addEventListener("click",()=>{$.playClick(),t.close()})})})}function Ga(t,a,s){const l=a.dailyNum?`${e("dailyBoxTitle")} #${a.dailyNum}`:Sa(a.seed);t.open(`
+    `,u=>{u.querySelector('[data-act="share-daily"]')?.addEventListener("click",()=>{$.playClick(),ua(a,s)});{u.querySelector('[data-act="story-daily"]')?.addEventListener("click",()=>{$.playClick();const y=oa(M(),a,l).replace(/\n/g," | ");K(y,e("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:`daily_box_${a.num}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),s(`+${T} ${e("xrayScan")}!`)))});const n=u.querySelector('[data-act="tg-remind"]');n?.addEventListener("click",async()=>{n.disabled=!0,$.playClick();const y=await r.requestBotReminders();u.isConnected&&(y?(p.refillXray(1),$.playUpgrade(),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_reminders_enabled",target_id:"daily_result",location_id:p.data.currentLocation}),s(e("tgRemindEnabledToast")),n.remove()):n.disabled=!1)})}u.querySelectorAll('[data-act="close"]').forEach(n=>{n.addEventListener("click",()=>{$.playClick(),t.close()})})})}function Xa(t,a,s){const l=a.dailyNum?`${e("dailyBoxTitle")} #${a.dailyNum}`:"";t.open(`
     <div class="modal-card daily-result-modal" style="--rar:#2563EB" role="dialog" aria-modal="true">
       <div class="rarity-top-bar"></div>
       <button class="modal-close-x" type="button" data-act="close" aria-label="${e("closeBtn")}">${f("close","sm")}</button>
       <div class="modal-title">${f("trophy","lg")} ${e("duelInviteTitle")}</div>
-      <div class="daily-streak-pill">${w(l)}</div>
+      ${l?`<div class="daily-streak-pill">${x(l)}</div>`:""}
       <div class="daily-result-card">
         <div class="duel-score-label">${e("duelInviteTarget")}</div>
-        <div class="daily-result-total">${k(a.targetScore)}</div>
+        <div class="daily-result-total">${w(a.targetScore)}</div>
       </div>
       <div class="modal-desc daily-result-sub">${e("duelInviteSub")}</div>
       <div class="modal-actions daily-result-actions">
@@ -299,35 +301,33 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
         <button class="btn btn-secondary btn-wide" type="button" data-act="close">${e("closeBtn")}</button>
       </div>
     </div>
-    `,d=>{d.querySelector('[data-act="accept-duel"]')?.addEventListener("click",()=>{$.playClick(),t.close(),s()}),d.querySelectorAll('[data-act="close"]').forEach(h=>{h.addEventListener("click",()=>{$.playClick(),t.close()})})})}function Ya(t,a,s,l){const d=a.outcome==="win"?e("duelResultWinTitle"):a.outcome==="tie"?e("duelResultTieTitle"):a.outcome==="loss"?e("duelResultLossTitle"):e("duelResultNewTitle"),h=la()>0,i=a.diff>0?"+":"",u=a.outcome==="win"?"is-win":a.outcome==="loss"?"is-loss":"",n=a.outcome==="win"?"#23A858":a.outcome==="loss"?"#E05252":P[ca(a.rarities)].color;t.open(`
+    `,o=>{o.querySelector('[data-act="accept-duel"]')?.addEventListener("click",()=>{$.playClick(),t.close(),s()}),o.querySelectorAll('[data-act="close"]').forEach(h=>{h.addEventListener("click",()=>{$.playClick(),t.close()})})})}function Ga(t,a,s,l){const o=a.outcome==="win"?e("duelResultWinTitle"):a.outcome==="tie"?e("duelResultTieTitle"):a.outcome==="loss"?e("duelResultLossTitle"):e("duelResultNewTitle"),h=la()>0,i=a.diff>0?"+":"",u=a.outcome==="win"?"is-win":a.outcome==="loss"?"is-loss":"",n=a.outcome==="win"?"#23A858":a.outcome==="loss"?"#E05252":P[ca(a.rarities)].color;t.open(`
     <div class="modal-card daily-result-modal" style="--rar:${n}" role="dialog" aria-modal="true">
       <div class="rarity-top-bar"></div>
       <button class="modal-close-x" type="button" data-act="close" aria-label="${e("closeBtn")}">${f("close","sm")}</button>
-      <div class="modal-title">${f("trophy","lg")} ${d}</div>
-      <div class="daily-streak-pill">
-        ${w(a.label)}${a.outcome==="win"?` · ${e("duelResultWinBonus")} +${Ta} ${e("xrayScan")}`:""}
-      </div>
+      <div class="modal-title">${f("trophy","lg")} ${o}</div>
+      ${a.outcome==="win"?`<div class="daily-streak-pill">${e("duelResultWinBonus")} +${Sa} ${e("xrayScan")}</div>`:""}
       ${a.targetScore>0?`
             <div class="daily-result-card">
-              <div class="daily-result-rarities" aria-label="${w(a.rarities.join(", "))}">
+              <div class="daily-result-rarities" aria-label="${x(a.rarities.join(", "))}">
                 ${O(a.rarities)}
               </div>
               <div class="duel-score-grid">
                 <div class="duel-score-box ${a.outcome==="win"?"is-win":""}">
                   <div class="duel-score-label">${e("duelResultYou")}</div>
-                  <div class="duel-score-val">${k(a.totalValue)}</div>
+                  <div class="duel-score-val">${w(a.totalValue)}</div>
                 </div>
                 <div class="duel-score-box ${a.outcome==="loss"?"is-win":""}">
                   <div class="duel-score-label">${e("duelResultFriend")}</div>
-                  <div class="duel-score-val">${k(a.targetScore)}</div>
+                  <div class="duel-score-val">${w(a.targetScore)}</div>
                 </div>
               </div>
-              <div class="duel-diff-pill ${u}">${i}${k(a.diff)}</div>
+              <div class="duel-diff-pill ${u}">${i}${w(a.diff)}</div>
             </div>
           `:`
             <div class="daily-result-card">
-              <div class="daily-result-total">${k(a.totalValue)}</div>
-              <div class="daily-result-rarities" aria-label="${w(a.rarities.join(", "))}">
+              <div class="daily-result-total">${w(a.totalValue)}</div>
+              <div class="daily-result-rarities" aria-label="${x(a.rarities.join(", "))}">
                 ${O(a.rarities)}
               </div>
             </div>
@@ -341,11 +341,11 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
         <button class="btn btn-secondary btn-wide" type="button" data-act="close">${e("closeBtn")}</button>
       </div>
     </div>
-    `,y=>{y.querySelector('[data-act="share-duel"]')?.addEventListener("click",()=>{$.playClick(),Ua(a,l)}),y.querySelector('[data-act="rematch-duel"]')?.addEventListener("click",()=>{$.playClick(),t.close(),s()}),y.querySelectorAll('[data-act="close"]').forEach(c=>{c.addEventListener("click",()=>{$.playClick(),t.close()})})})}async function Wa(t){let a=null,s=null;const l=async()=>{await r.submitWealthScore(p.data.totalEarned,!0);const d=await r.getWealthLeaderboard();if(!a||!a.isConnected)return;const h=d.length===0?`<div class="modal-hint">${e("leaderboardEmpty")}</div>`:d.map((i,u)=>{const n=i.isPlayer&&i.name==="YOU"?e("playerYou"):i.name||e("playerGuest"),y=w(n),c=u>0?d[u-1].rank:0,v=c>0&&i.rank>c+1?'<div class="lb-divider">• • •</div>':"",o=i.rank===1?" rank-1":i.rank===2?" rank-2":i.rank===3?" rank-3":"";return`${v}
-            <div class="lb-row${o}${i.isPlayer?" me":""}">
+    `,y=>{y.querySelector('[data-act="share-duel"]')?.addEventListener("click",()=>{$.playClick(),Ma(a,l)}),y.querySelector('[data-act="rematch-duel"]')?.addEventListener("click",()=>{$.playClick(),t.close(),s()}),y.querySelectorAll('[data-act="close"]').forEach(c=>{c.addEventListener("click",()=>{$.playClick(),t.close()})})})}async function Ya(t){let a=null,s=null;const l=async()=>{await r.submitWealthScore(p.data.totalEarned,!0);const o=await r.getWealthLeaderboard();if(!a||!a.isConnected)return;const h=o.length===0?`<div class="modal-hint">${e("leaderboardEmpty")}</div>`:o.map((i,u)=>{const n=i.isPlayer&&i.name==="YOU"?e("playerYou"):i.name||e("playerGuest"),y=x(n),c=u>0?o[u-1].rank:0,v=c>0&&i.rank>c+1?'<div class="lb-divider">• • •</div>':"",d=i.rank===1?" rank-1":i.rank===2?" rank-2":i.rank===3?" rank-3":"";return`${v}
+            <div class="lb-row${d}${i.isPlayer?" me":""}">
               <span class="lb-rank">#${i.rank}</span>
               <span class="lb-name">${y}</span>
-              <span class="lb-score">${k(i.score)}</span>
+              <span class="lb-score">${w(i.score)}</span>
             </div>
           `}).join("");if(a.innerHTML=h,s&&s.isConnected)if(r.canSignIn()){s.style.display="flex",s.innerHTML=`
           <div class="modal-hint">${e("leaderboardSignInHint")}</div>
@@ -354,24 +354,24 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
     <div class="modal-card modal-wide" role="dialog" aria-modal="true">
       <button class="modal-close-x" type="button" data-act="close" aria-label="${e("closeBtn")}">${f("close","sm")}</button>
       <div class="modal-title">${f("trophy","lg")} ${e("leaderboardTitle")}</div>
-      <div class="lb-self-worth">${e("netWorth")}: <b>${k(p.data.totalEarned)}</b></div>
+      <div class="lb-self-worth">${e("netWorth")}: <b>${w(p.data.totalEarned)}</b></div>
       <div class="lb-list"><div class="modal-hint">…</div></div>
       <div class="lb-signin-box" style="display:none"></div>
     </div>
-  `,d=>{a=d.querySelector(".lb-list"),s=d.querySelector(".lb-signin-box"),d.querySelectorAll('[data-act="close"]').forEach(h=>{h.addEventListener("click",()=>{$.playClick(),t.close()})})}),await l()}const qa="lpe_tg_task_done_day_v1";let pa=!1;function Ia(){return new Date().toISOString().slice(0,10)}function ya(){if(typeof window>"u")return!1;const a=window.Telegram?.WebApp?.initDataUnsafe?.user,s=a?.id!==void 0&&a?.id!==null?String(a.id):"",l=(a?.username||"").trim().replace(/^@/,"").toLowerCase();return s==="629799294"||l==="danyaaguy"}function Q(){return{blockId:"task-64118".trim(),debug:!1}}function $a(t=!1){const{blockId:a,debug:s}=Q();if(t||pa||!a||typeof window>"u"||ya()||typeof customElements>"u"||!customElements.get("adsgram-task"))return!1;const l=window.Telegram?.WebApp;return!!(l&&(l.initData||l.platform&&l.platform!=="unknown"))||s}function va(){const{blockId:t}=Q();return`
+  `,o=>{a=o.querySelector(".lb-list"),s=o.querySelector(".lb-signin-box"),o.querySelectorAll('[data-act="close"]').forEach(h=>{h.addEventListener("click",()=>{$.playClick(),t.close()})})}),await l()}const Ua="lpe_tg_task_done_day_v1";let pa=!1;function qa(){return new Date().toISOString().slice(0,10)}function ya(){if(typeof window>"u")return!1;const a=window.Telegram?.WebApp?.initDataUnsafe?.user,s=a?.id!==void 0&&a?.id!==null?String(a.id):"",l=(a?.username||"").trim().replace(/^@/,"").toLowerCase();return s==="629799294"||l==="danyaaguy"}function Q(){return{blockId:"task-64118".trim(),debug:!1}}function $a(t=!1){const{blockId:a,debug:s}=Q();if(t||pa||!a||typeof window>"u"||ya()||typeof customElements>"u"||!customElements.get("adsgram-task"))return!1;const l=window.Telegram?.WebApp;return!!(l&&(l.initData||l.platform&&l.platform!=="unknown"))||s}function va(){const{blockId:t}=Q();return`
     <div class="shop-task-wrap" data-role="adsgram-task-wrap">
       <adsgram-task
-        data-block-id="${w(t)}"
+        data-block-id="${x(t)}"
         
         class="adsgram-task-card"
       >
-        <span slot="reward" class="adsgram-task-reward">${w(e("shopTaskRewardGolden"))}</span>
-        <div slot="button" class="btn btn-ad adsgram-task-btn">${w(e("shopTaskGo"))}</div>
-        <div slot="claim" class="btn btn-primary adsgram-task-btn">${w(e("shopTaskClaim"))}</div>
-        <div slot="done" class="btn btn-secondary adsgram-task-btn">${w(e("shopTaskDone"))}</div>
+        <span slot="reward" class="adsgram-task-reward">${x(e("shopTaskRewardGolden"))}</span>
+        <div slot="button" class="btn btn-ad adsgram-task-btn">${x(e("shopTaskGo"))}</div>
+        <div slot="claim" class="btn btn-primary adsgram-task-btn">${x(e("shopTaskClaim"))}</div>
+        <div slot="done" class="btn btn-secondary adsgram-task-btn">${x(e("shopTaskDone"))}</div>
       </adsgram-task>
     </div>
-  `}function ba(t,a){const s=t.querySelector('[data-role="adsgram-task-wrap"]'),l=s?.querySelector("adsgram-task");if(!s||!l)return;const{blockId:d}=Q();let h=0;const i=()=>{pa=!0;const u=s.closest('[data-role="adsgram-task-section"]');u?u.remove():s.remove(),a.onUnavailable?.(),a.onUpdated()};l.addEventListener("reward",()=>{const u=Date.now();if(!(u-h<1500)){h=u;try{localStorage.setItem(qa,Ia())}catch{}p.queueGoldenCrate(1),$.playRarityFanfare("legendary"),r.haptic("success"),r.trackEvent("ad_task_reward",{block_id:d,source:a.source,reward:"golden_crate"}),a.onToast(`${e("shopTaskToast")}: ${e("goldenShort")}!`),a.onUpdated(),a.onRewarded?.(),a.onGoldenGranted?.()}}),l.addEventListener("onBannerNotFound",i),l.addEventListener("bannerNotFound",i),l.addEventListener("onError",i),l.addEventListener("error",i),l.addEventListener("tooLongSession",i)}function ja(t,a){const s=(i,u,n,y,c)=>{if(!r.isProductVisibleInShop(i))return"";const v=r.hasPurchase(i),o=r.getProductPriceInfo(i),b=o?.currencyIconUrl&&o.value?`<span class="iap-price-val">${w(o.value)}</span><img class="iap-currency-ico" src="${w(o.currencyIconUrl)}" alt="${w(o.currencyCode||"")}" width="19" height="19" decoding="async" />`:w(o?.label||r.getProductPrice(i)),g=!v&&c?.badge?`<span class="shop-bundle-pill">${w(c.badge)}</span>`:"";return`
+  `}function ba(t,a){const s=t.querySelector('[data-role="adsgram-task-wrap"]'),l=s?.querySelector("adsgram-task");if(!s||!l)return;const{blockId:o}=Q();let h=0;const i=()=>{pa=!0;const u=s.closest('[data-role="adsgram-task-section"]');u?u.remove():s.remove(),a.onUnavailable?.(),a.onUpdated()};l.addEventListener("reward",()=>{const u=Date.now();if(!(u-h<1500)){h=u;try{localStorage.setItem(Ua,qa())}catch{}p.queueGoldenCrate(1),$.playRarityFanfare("legendary"),r.haptic("success"),r.trackEvent("ad_task_reward",{block_id:o,source:a.source,reward:"golden_crate"}),a.onToast(`${e("shopTaskToast")}: ${e("goldenShort")}!`),a.onUpdated(),a.onRewarded?.(),a.onGoldenGranted?.()}}),l.addEventListener("onBannerNotFound",i),l.addEventListener("bannerNotFound",i),l.addEventListener("onError",i),l.addEventListener("error",i),l.addEventListener("tooLongSession",i)}function Wa(t,a){const s=(i,u,n,y,c)=>{if(!r.isProductVisibleInShop(i))return"";const v=r.hasPurchase(i),d=r.getProductPriceInfo(i),b=d?.currencyIconUrl&&d.value?`<span class="iap-price-val">${x(d.value)}</span><img class="iap-currency-ico" src="${x(d.currencyIconUrl)}" alt="${x(d.currencyCode||"")}" width="19" height="19" decoding="async" />`:x(d?.label||r.getProductPrice(i)),g=!v&&c?.badge?`<span class="shop-bundle-pill">${x(c.badge)}</span>`:"";return`
       <div class="shop-row ${c?.featured?"shop-row-bundle":""}">
         <div class="shop-icon ${c?.featured?"is-bundle":""}">${f(u,"xl")}</div>
         <div class="shop-info">
@@ -385,7 +385,7 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
           ${v?`${m("check","sm")} ${e("purchased")}`:b}
         </button>
       </div>
-    `};let l=!1,d=!1;const h=()=>{r.hasPurchase("unlimited_xray")||`${f("battery","xl")}${e("xrayScan")}${e("xrayRefillDesc")}${m("video","sm")}`;const u=Ca(p.data);u>0&&`${Math.floor(u/60)}${String(u%60).padStart(2,"0")}`;const n=[s("pack_boost","xray",e("iapPackBoostTitle"),e("iapPackBoostDesc"),{badge:e("iapPackBoostBadge")}),s("pack_golden","gift",e("iapPackGoldenTitle"),e("iapPackGoldenDesc"),{featured:!0,badge:e("iapPackGoldenBadge")})].filter(Boolean).join(""),y=[s("tycoon_bundle","crown",e("iapTycoonBundleTitle"),e("iapTycoonBundleDesc"),{featured:!0,badge:e("iapBundleBadge")}),s("no_ads","noAds",e("iapNoAdsTitle"),e("iapNoAdsDesc")),s("vip_pass","star",e("iapVipPassTitle"),e("iapVipPassDesc")),s("master_pass","polisher",e("iapMasterPassTitle"),e("iapMasterPassDesc")),s("unlimited_xray","xray",e("iapXrayTitle"),e("iapXrayDesc"))].filter(Boolean).join("");r.isRewardedAvailable();const c=I(),v=`
+    `};let l=!1,o=!1;const h=()=>{r.hasPurchase("unlimited_xray")||`${f("battery","xl")}${e("xrayScan")}${e("xrayRefillDesc")}${m("video","sm")}`;const u=_a(p.data);u>0&&`${Math.floor(u/60)}${String(u%60).padStart(2,"0")}`;const n=[s("pack_boost","xray",e("iapPackBoostTitle"),e("iapPackBoostDesc"),{badge:e("iapPackBoostBadge")}),s("pack_golden","gift",e("iapPackGoldenTitle"),e("iapPackGoldenDesc"),{featured:!0,badge:e("iapPackGoldenBadge")})].filter(Boolean).join(""),y=[s("tycoon_bundle","crown",e("iapTycoonBundleTitle"),e("iapTycoonBundleDesc"),{featured:!0,badge:e("iapBundleBadge")}),s("no_ads","noAds",e("iapNoAdsTitle"),e("iapNoAdsDesc")),s("vip_pass","star",e("iapVipPassTitle"),e("iapVipPassDesc")),s("master_pass","polisher",e("iapMasterPassTitle"),e("iapMasterPassDesc")),s("unlimited_xray","xray",e("iapXrayTitle"),e("iapXrayDesc"))].filter(Boolean).join("");r.isRewardedAvailable();const c=I(),v=`
         <div class="shop-row shop-row-tg-share">
           <div class="shop-icon">${f("share","xl")}</div>
           <div class="shop-info">
@@ -397,7 +397,7 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
           </div>
           <button class="btn btn-tg-share" type="button" data-act="tg-invite">${m("share","sm")} ${e("tgShareBtn")}</button>
         </div>
-        `,o=Z()?`
+        `,d=Z()?`
         <div class="shop-row shop-row-tg-share">
           <div class="shop-icon">${f("sparkle","xl")}</div>
           <div class="shop-info">
@@ -409,7 +409,7 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
           </div>
           <button class="btn btn-tg-story" type="button" data-act="tg-story">${m("sparkle","sm")} ${e("tgStoryBtn")}</button>
         </div>
-        `:"",b=!Fa(),g=!l&&aa()?`
+        `:"",b=!Da(),g=!l&&aa()?`
         <div class="shop-row shop-row-tg-share">
           <div class="shop-icon">${f("parcel","xl")}</div>
           <div class="shop-info">
@@ -421,18 +421,18 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
           </div>
           <button class="btn btn-tg-home" type="button" data-act="tg-homescreen">${m("star","sm")} ${e("tgHomeBtn")}</button>
         </div>
-        `:"",E="",L="",F=$a(d)?`
+        `:"",E="",L="",F=$a(o)?`
       <div class="shop-task-section" data-role="adsgram-task-section">
         <div class="shop-section-label">${f("gift","sm")} ${e("shopSecFreeTask")}</div>
         <div class="shop-list">${va()}</div>
       </div>
-      `:"",R=v||o||g||L?`
+      `:"",R=v||d||g||L?`
       <div class="shop-section-label">${f("gift","sm")} ${e("shopSecBonuses")}</div>
       <div class="shop-list">
         ${L}
         ${g}
         ${v}
-        ${o}
+        ${d}
         ${E}
       </div>
       `:"";return`
@@ -464,13 +464,13 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
                   </div>`:""}`}
       </div>
     </div>
-  `,i=>{let u=!1;const n=i.querySelector('[data-role="shop-body"]'),y=()=>{n&&(n.innerHTML=h(),v())},c=o=>{u=o,i.querySelectorAll(".shop-body button").forEach(b=>{b.dataset.buy?b.disabled=o||r.hasPurchase(b.dataset.buy):b.disabled=o})},v=()=>{n&&(n.querySelectorAll("[data-buy]").forEach(o=>{o.addEventListener("click",async()=>{if(u)return;const b=o.dataset.buy;c(!0),await r.buyProduct(b)?b==="pack_boost"?(p.refillXray(8),p.activateHappyHour(10*6e4),$.playRarityFanfare("epic"),r.haptic("success"),a.onToast(`+8 ${e("xrayScan")} • ${e("shopHappyHourTitle")} +25%!`),a.onUpdated(),i.isConnected&&(u=!1,y())):b==="pack_golden"?(p.refillXray(10),p.activateHappyHour(15*6e4),p.queueGoldenCrate(1),$.playRarityFanfare("legendary"),r.haptic("success"),a.onToast(`${e("goldenShort")} + 10 ${e("xrayScan")} • ${e("shopHappyHourTitle")}!`),a.onUpdated(),i.isConnected&&t.close(),a.onGoldenGranted?.()):(p.onIapPurchased(),$.playRarityFanfare("legendary"),a.onToast(`${e("purchased")}!`),a.onUpdated(),i.isConnected&&t.close()):i.isConnected&&c(!1)})}),ba(n,{source:"shop",onUnavailable:()=>{d=!0},onRewarded:()=>{i.isConnected&&t.close()},onGoldenGranted:a.onGoldenGranted,onToast:a.onToast,onUpdated:a.onUpdated}),n.querySelector('[data-act="tg-invite"]')?.addEventListener("click",()=>{u||($.playClick(),X(Ha(M())),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:"shop_invite",location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),a.onToast(`+${T} ${e("xrayScan")}!`),a.onUpdated(),y()))}),n.querySelector('[data-act="tg-story"]')?.addEventListener("click",()=>{u||($.playClick(),K(na(M()),e("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:"shop_story",location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),a.onToast(`+${T} ${e("xrayScan")}!`),a.onUpdated(),y())))}),n.querySelector('[data-act="tg-homescreen"]')?.addEventListener("click",()=>{if(u)return;$.playClick(),Aa(()=>{l=!0,r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_homescreen_added",location_id:p.data.currentLocation}),ea()&&(p.refillXray(j),$.playUpgrade(),a.onToast(e("tgHomeAddedToast")),a.onUpdated()),i.isConnected&&y()})&&r.trackEvent("milestone_reached",{milestone_id:"tg_homescreen_prompt",location_id:p.data.currentLocation})}),n.querySelector('[data-act="rv-xray"]')?.addEventListener("click",async()=>{if(u)return;c(!0),await r.showRewardedVideo()?(p.refillXray(3),$.playUpgrade(),a.onToast(`+3 ${e("xrayScan")}`),a.onUpdated(),i.isConnected&&t.close()):i.isConnected&&(a.onToast(e("adUnavailable")),c(!1))}),n.querySelector('[data-act="rv-happy"]')?.addEventListener("click",async()=>{if(u)return;c(!0),await r.showRewardedVideo()?(p.activateHappyHour(),$.playRarityFanfare("epic"),a.onToast(`${e("shopHappyHourTitle")} +25%!`),a.onUpdated(),i.isConnected&&(u=!1,y())):i.isConnected&&(a.onToast(e("adUnavailable")),c(!1))}))};v(),i.querySelectorAll('[data-act="close"]').forEach(o=>{o.addEventListener("click",()=>{$.playClick(),t.close()})});{aa()&&La(b=>{(b==="unsupported"||b==="added")&&(l=!0,b==="added"&&ea()&&(p.refillXray(j),$.playUpgrade(),a.onToast(e("tgHomeAddedToast")),a.onUpdated()),i.isConnected&&y())}),i.querySelectorAll("[data-legal]").forEach(b=>{b.addEventListener("click",g=>{const E=window.Telegram?.WebApp;typeof E?.openLink=="function"&&(g.preventDefault(),E.openLink(b.href))})});const o=i.querySelector('[data-act="dev-reset"]');if(o){let b=!1,g=null;o.addEventListener("click",async()=>{if(!u){if($.playClick(),!b){b=!0,o.classList.add("is-armed"),o.textContent="Точно сбросить? Нажми ещё раз",g!==null&&window.clearTimeout(g),g=window.setTimeout(()=>{b=!1,o.isConnected&&(o.classList.remove("is-armed"),o.textContent="Сбросить прогресс (Dev)")},5e3);return}g!==null&&window.clearTimeout(g),c(!0),o.disabled=!0,o.textContent="Сбрасываю...",await p.resetProgressForDev(),window.location.reload()}})}}})}function Za(t,a){const s=r.isProductVisibleInShop("pack_boost")&&!r.hasPurchase("pack_boost"),l=$a(!1);if(!s&&!l)return!1;const d=r.getProductPriceInfo("pack_boost"),h=d?.currencyIconUrl&&d.value?`<span class="iap-price-val">${w(d.value)}</span><img class="iap-currency-ico" src="${w(d.currencyIconUrl)}" alt="${w(d.currencyCode||"")}" width="19" height="19" decoding="async" />`:w(d?.label||r.getProductPrice("pack_boost")),i=s?`
+  `,i=>{let u=!1;const n=i.querySelector('[data-role="shop-body"]'),y=()=>{n&&(n.innerHTML=h(),v())},c=d=>{u=d,i.querySelectorAll(".shop-body button").forEach(b=>{b.dataset.buy?b.disabled=d||r.hasPurchase(b.dataset.buy):b.disabled=d})},v=()=>{n&&(n.querySelectorAll("[data-buy]").forEach(d=>{d.addEventListener("click",async()=>{if(u)return;const b=d.dataset.buy;c(!0),await r.buyProduct(b)?b==="pack_boost"?(p.refillXray(8),p.activateHappyHour(10*6e4),$.playRarityFanfare("epic"),r.haptic("success"),a.onToast(`+8 ${e("xrayScan")} • ${e("shopHappyHourTitle")} +25%!`),a.onUpdated(),i.isConnected&&(u=!1,y())):b==="pack_golden"?(p.refillXray(10),p.activateHappyHour(15*6e4),p.queueGoldenCrate(1),$.playRarityFanfare("legendary"),r.haptic("success"),a.onToast(`${e("goldenShort")} + 10 ${e("xrayScan")} • ${e("shopHappyHourTitle")}!`),a.onUpdated(),i.isConnected&&t.close(),a.onGoldenGranted?.()):(p.onIapPurchased(),$.playRarityFanfare("legendary"),a.onToast(`${e("purchased")}!`),a.onUpdated(),i.isConnected&&t.close()):i.isConnected&&c(!1)})}),ba(n,{source:"shop",onUnavailable:()=>{o=!0},onRewarded:()=>{i.isConnected&&t.close()},onGoldenGranted:a.onGoldenGranted,onToast:a.onToast,onUpdated:a.onUpdated}),n.querySelector('[data-act="tg-invite"]')?.addEventListener("click",()=>{u||($.playClick(),X(Aa(M())),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:"shop_invite",location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),a.onToast(`+${T} ${e("xrayScan")}!`),a.onUpdated(),y()))}),n.querySelector('[data-act="tg-story"]')?.addEventListener("click",()=>{u||($.playClick(),K(na(M()),e("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:"shop_story",location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),a.onToast(`+${T} ${e("xrayScan")}!`),a.onUpdated(),y())))}),n.querySelector('[data-act="tg-homescreen"]')?.addEventListener("click",()=>{if(u)return;$.playClick(),Fa(()=>{l=!0,r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_homescreen_added",location_id:p.data.currentLocation}),ea()&&(p.refillXray(j),$.playUpgrade(),a.onToast(e("tgHomeAddedToast")),a.onUpdated()),i.isConnected&&y()})&&r.trackEvent("milestone_reached",{milestone_id:"tg_homescreen_prompt",location_id:p.data.currentLocation})}),n.querySelector('[data-act="rv-xray"]')?.addEventListener("click",async()=>{if(u)return;c(!0),await r.showRewardedVideo()?(p.refillXray(3),$.playUpgrade(),a.onToast(`+3 ${e("xrayScan")}`),a.onUpdated(),i.isConnected&&t.close()):i.isConnected&&(a.onToast(e("adUnavailable")),c(!1))}),n.querySelector('[data-act="rv-happy"]')?.addEventListener("click",async()=>{if(u)return;c(!0),await r.showRewardedVideo()?(p.activateHappyHour(),$.playRarityFanfare("epic"),a.onToast(`${e("shopHappyHourTitle")} +25%!`),a.onUpdated(),i.isConnected&&(u=!1,y())):i.isConnected&&(a.onToast(e("adUnavailable")),c(!1))}))};v(),i.querySelectorAll('[data-act="close"]').forEach(d=>{d.addEventListener("click",()=>{$.playClick(),t.close()})});{aa()&&Ba(b=>{(b==="unsupported"||b==="added")&&(l=!0,b==="added"&&ea()&&(p.refillXray(j),$.playUpgrade(),a.onToast(e("tgHomeAddedToast")),a.onUpdated()),i.isConnected&&y())}),i.querySelectorAll("[data-legal]").forEach(b=>{b.addEventListener("click",g=>{const E=window.Telegram?.WebApp;typeof E?.openLink=="function"&&(g.preventDefault(),E.openLink(b.href))})});const d=i.querySelector('[data-act="dev-reset"]');if(d){let b=!1,g=null;d.addEventListener("click",async()=>{if(!u){if($.playClick(),!b){b=!0,d.classList.add("is-armed"),d.textContent="Точно сбросить? Нажми ещё раз",g!==null&&window.clearTimeout(g),g=window.setTimeout(()=>{b=!1,d.isConnected&&(d.classList.remove("is-armed"),d.textContent="Сбросить прогресс (Dev)")},5e3);return}g!==null&&window.clearTimeout(g),c(!0),d.disabled=!0,d.textContent="Сбрасываю...",await p.resetProgressForDev(),window.location.reload()}})}}})}function ja(t,a){const s=r.isProductVisibleInShop("pack_boost")&&!r.hasPurchase("pack_boost"),l=$a(!1);if(!s&&!l)return!1;const o=r.getProductPriceInfo("pack_boost"),h=o?.currencyIconUrl&&o.value?`<span class="iap-price-val">${x(o.value)}</span><img class="iap-currency-ico" src="${x(o.currencyIconUrl)}" alt="${x(o.currencyCode||"")}" width="19" height="19" decoding="async" />`:x(o?.label||r.getProductPrice("pack_boost")),i=s?`
       <div class="shop-row shop-row-bundle">
         <div class="shop-icon is-bundle">${f("xray","xl")}</div>
         <div class="shop-info">
           <div class="shop-info-head">
             <b>${e("iapPackBoostTitle")}</b>
-            <span class="shop-bundle-pill">${w(e("starterOfferBadge"))}</span>
+            <span class="shop-bundle-pill">${x(e("starterOfferBadge"))}</span>
           </div>
           <div class="shop-desc">${e("iapPackBoostDesc")}</div>
         </div>
@@ -480,7 +480,7 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
       </div>
     `:"",u=l?`
       <div class="starter-offer-task-block" data-role="adsgram-task-section">
-        ${s?`<div class="starter-offer-or">${w(e("starterOfferOrFree"))}</div>`:""}
+        ${s?`<div class="starter-offer-or">${x(e("starterOfferOrFree"))}</div>`:""}
         ${va()}
       </div>
     `:"";return r.trackEvent("milestone_reached",{milestone_id:"starter_offer_shown",target_id:`${s?"iap":"noiap"}_${l?"task":"notask"}`,location_id:p.data.currentLocation}),t.open(`
@@ -492,8 +492,8 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
       ${u}
       <button class="btn btn-secondary starter-offer-later" type="button" data-act="close">${e("starterOfferLater")}</button>
     </div>
-  `,n=>{let y=!1;const c=n.querySelector('[data-act="buy-starter"]');c?.addEventListener("click",async()=>{if(y)return;y=!0,c.disabled=!0,await r.buyProduct("pack_boost")?(p.refillXray(8),p.activateHappyHour(10*6e4),$.playRarityFanfare("epic"),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"starter_offer_bought",target_id:"pack_boost",location_id:p.data.currentLocation}),a.onToast(`+8 ${e("xrayScan")} • ${e("shopHappyHourTitle")} +25%!`),a.onUpdated(),n.isConnected&&t.close()):n.isConnected&&(y=!1,c.disabled=!1)}),ba(n,{source:"starter_offer",onUnavailable:()=>{!s&&n.isConnected&&t.close()},onRewarded:()=>{n.isConnected&&t.close()},onGoldenGranted:a.onGoldenGranted,onToast:a.onToast,onUpdated:a.onUpdated}),n.querySelectorAll('[data-act="close"]').forEach(v=>{v.addEventListener("click",()=>{y||($.playClick(),t.close())})})}),!0}function Ka(t,a,s,l){const d=P[a.rarity],h=a.rarity==="common"?"museumHintCommon":a.rarity==="rare"||a.rarity==="epic"?"museumHintMid":"museumHintHigh",i=e("museumItemBonus").replace(/\+?%?\d+(?:[.,]\d+)?%?/,'<b class="exhibit-bonus-pct">$&</b>');t.open(`
-    <div class="modal-card exhibit-modal" style="--rar:${d.color}; --rar-glow:${d.glow}; --hall-color:${s.color}" role="dialog" aria-modal="true">
+  `,n=>{let y=!1;const c=n.querySelector('[data-act="buy-starter"]');c?.addEventListener("click",async()=>{if(y)return;y=!0,c.disabled=!0,await r.buyProduct("pack_boost")?(p.refillXray(8),p.activateHappyHour(10*6e4),$.playRarityFanfare("epic"),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"starter_offer_bought",target_id:"pack_boost",location_id:p.data.currentLocation}),a.onToast(`+8 ${e("xrayScan")} • ${e("shopHappyHourTitle")} +25%!`),a.onUpdated(),n.isConnected&&t.close()):n.isConnected&&(y=!1,c.disabled=!1)}),ba(n,{source:"starter_offer",onUnavailable:()=>{!s&&n.isConnected&&t.close()},onRewarded:()=>{n.isConnected&&t.close()},onGoldenGranted:a.onGoldenGranted,onToast:a.onToast,onUpdated:a.onUpdated}),n.querySelectorAll('[data-act="close"]').forEach(v=>{v.addEventListener("click",()=>{y||($.playClick(),t.close())})})}),!0}function Za(t,a,s,l){const o=P[a.rarity],h=a.rarity==="common"?"museumHintCommon":a.rarity==="rare"||a.rarity==="epic"?"museumHintMid":"museumHintHigh",i=e("museumItemBonus").replace(/\+?%?\d+(?:[.,]\d+)?%?/,'<b class="exhibit-bonus-pct">$&</b>');t.open(`
+    <div class="modal-card exhibit-modal" style="--rar:${o.color}; --rar-glow:${o.glow}; --hall-color:${s.color}" role="dialog" aria-modal="true">
       <div class="rarity-top-bar"></div>
       <button class="modal-close-x" type="button" data-act="close" aria-label="${e("closeBtn")}">${f("close","sm")}</button>
 
@@ -503,18 +503,18 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
       </div>
 
       <div class="exhibit-stage ${l?"is-owned":"is-locked"} ${a.rarity==="mythic"?"is-mythic":""}">
-        <div class="exhibit-art">${_a(a,{size:118})}</div>
+        <div class="exhibit-art">${Ta(a,{size:118})}</div>
       </div>
 
       <div class="exhibit-title">${l?D(a.name):"???"}</div>
 
       <div class="exhibit-badges">
-        <span class="rar-tag ${d.darkText?"rar-dark":""}" style="background:${d.color}">${D(d.name)}</span>
+        <span class="rar-tag ${o.darkText?"rar-dark":""}" style="background:${o.color}">${D(o.name)}</span>
       </div>
 
       ${l?`
             <div class="exhibit-info-box">
-              <div class="exhibit-val-line">${e("estValue")}: <b>${k(a.baseValue)}</b></div>
+              <div class="exhibit-val-line">${e("estValue")}: <b>${w(a.baseValue)}</b></div>
               <div class="exhibit-bonus-line">${i}</div>
             </div>
             ${Z()?`<div class="exhibit-share-row">
@@ -529,4 +529,4 @@ import{u as f,t as e,n as k,b as m,f as p,s as $,D as J,C as ha,E as fa,F as ma,
                     </button>`}
           `:`<div class="exhibit-hint-box">${e(h)}</div>`}
     </div>
-  `,u=>{if(l){const n=u.querySelector('[data-act="tg-share-exhibit"]'),y=u.querySelector('[data-act="tg-story-exhibit"]'),c=()=>{n&&(n.innerHTML=`${m("share","sm")} ${e("tgShareBtn")}`)};n?.addEventListener("click",()=>{$.playClick(),X(Ra(M(),D(a.name),D(d.name),k(a.baseValue))),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`museum_${a.rarity}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),c())}),y?.addEventListener("click",()=>{$.playClick(),K(na(M(),D(a.name),D(d.name),k(a.baseValue)),e("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:`museum_${a.rarity}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),c()))})}u.querySelectorAll('[data-act="close"]').forEach(n=>{n.addEventListener("click",()=>{$.playClick(),t.close()})})})}function Qa(t){}export{Ma as showDailyModal,Xa as showDailyParcelResultModal,Ga as showDuelInviteModal,Ya as showDuelResultModal,Wa as showLeaderboardModal,Ka as showMuseumExhibitModal,Oa as showOfflineModal,ja as showShopModal,Za as showStarterOfferModal,Qa as showWebDemoLimitModal};
+  `,u=>{if(l){const n=u.querySelector('[data-act="tg-share-exhibit"]'),y=u.querySelector('[data-act="tg-story-exhibit"]'),c=()=>{n&&(n.innerHTML=`${m("share","sm")} ${e("tgShareBtn")}`)};n?.addEventListener("click",()=>{$.playClick(),X(La(M(),D(a.name),D(o.name),w(a.baseValue))),r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_share",target_id:`museum_${a.rarity}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),c())}),y?.addEventListener("click",()=>{$.playClick(),K(na(M(),D(a.name),D(o.name),w(a.baseValue)),e("tgStoryWidgetName"))&&(r.haptic("success"),r.trackEvent("milestone_reached",{milestone_id:"tg_story",target_id:`museum_${a.rarity}`,location_id:p.data.currentLocation}),U()&&(p.refillXray(T),$.playUpgrade(),c()))})}u.querySelectorAll('[data-act="close"]').forEach(n=>{n.addEventListener("click",()=>{$.playClick(),t.close()})})})}function Ka(t){}export{Ha as showDailyModal,Oa as showDailyParcelResultModal,Xa as showDuelInviteModal,Ga as showDuelResultModal,Ya as showLeaderboardModal,Za as showMuseumExhibitModal,Na as showOfflineModal,Wa as showShopModal,ja as showStarterOfferModal,Ka as showWebDemoLimitModal};
