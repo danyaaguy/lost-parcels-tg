@@ -27,12 +27,12 @@
         "alternateName": "Lost Parcels: Unboxing Game",
         "url": "https://danyaaguy.github.io/lost-parcels-tg/play.html",
         "image": "https://danyaaguy.github.io/lost-parcels-tg/play-cover.jpg",
-        "description": "Free casual HTML5 unboxing and auction game inside Telegram. Buy unclaimed boxes off the conveyor belt, scan them with X-ray, clean rare finds, haggle with buyers, and fill a 66-item museum across 5 locations.",
+        "description": "Free casual HTML5 unboxing and auction game inside Telegram. Buy unclaimed boxes off the conveyor belt, scan them with X-ray, clean rare finds, haggle with buyers, and fill a 78-item museum across 10 locations.",
         "genre": ["Casual", "Simulation", "Tycoon"],
         "gamePlatform": ["Telegram Mini App", "Web Browser"],
         "applicationCategory": "Game",
         "operatingSystem": "Any",
-        "inLanguage": ["en", "ru", "es", "de", "tr"],
+        "inLanguage": ["en", "ru", "es", "de", "tr", "fr", "pt", "ko"],
         "author": {
           "@type": "Organization",
           "name": "DanPixel Games"
@@ -168,13 +168,13 @@
         <ul class="facts">
           <li>Free to play</li>
           <li>No download</li>
-          <li>5 locations</li>
+          <li>10 locations</li>
           <li>Mobile &amp; desktop</li>
         </ul>
         <a
           id="tg-cta"
           class="cta"
-          href="https://t.me/LostParcelsGameBot/play?startapp=ref_pin"
+          href="https://t.me/LostParcelsGameBot/play?startapp=ref_play"
           rel="noopener noreferrer"
         >
           Play Free in Telegram (+2 X-Ray)
@@ -230,7 +230,7 @@
         if (host === 'localhost' || host === '127.0.0.1' || host === '') return;
         if (navigator.webdriver) return;
         var ua = navigator.userAgent || '';
-        if (/bot|crawl|spider|preview|facebookexternalhit|slackbot|twitterbot|telegrambot|pinterestbot|whatsapp|headless/i.test(ua)) return;
+        if (/bot|crawl|spider|preview|facebookexternalhit|slackbot|twitterbot|telegrambot|pinterestbot|headless/i.test(ua)) return;
 
         function randId(len) {
           var c = 'abcdefghijklmnopqrstuvwxyz0123456789', o = '';
@@ -261,7 +261,9 @@
         var rawLang = String(navigator.language || 'en').toLowerCase().slice(0, 2);
         var lang = (rawLang === 'ru' || rawLang === 'be' || rawLang === 'kk' || rawLang === 'uk')
           ? 'ru'
-          : (rawLang === 'tr' || rawLang === 'es' || rawLang === 'de') ? rawLang : 'en';
+          : (rawLang === 'tr' || rawLang === 'es' || rawLang === 'de' || rawLang === 'fr' || rawLang === 'pt' || rawLang === 'ko')
+            ? rawLang
+            : 'en';
         var dev = /android|iphone|ipad|ipod|mobile/i.test(ua) ? 'mobile' : 'desktop';
         var endpoint = 'https://firestore.googleapis.com/v1/projects/' + encodeURIComponent(pid) + '/databases/(default)/documents:commit?key=' + encodeURIComponent(key);
 
