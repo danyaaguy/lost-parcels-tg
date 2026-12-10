@@ -224,9 +224,8 @@
           tgBtn.href = 'https://t.me/LostParcelsGameBot/play?startapp=' + encodeURIComponent(sourceTag);
         }
 
-        var pid = 'lost-parcels-stats';
-        var key = 'AIzaSyDZcDrbERf-if2Ae6p4jKdFamshaM8Konc';
-        if (!pid || !key || pid.indexOf('__PLAY_') === 0) return;
+        var workerUrl = 'https://lost-parcels-bot.danniels-krouser.workers.dev'.replace(/\/+$/, '');
+        if (!workerUrl || workerUrl.indexOf('__PLAY_') === 0) return;
         if (host === 'localhost' || host === '127.0.0.1' || host === '') return;
         if (navigator.webdriver) return;
         var ua = navigator.userAgent || '';
@@ -265,47 +264,30 @@
             ? rawLang
             : 'en';
         var dev = /android|iphone|ipad|ipod|mobile/i.test(ua) ? 'mobile' : 'desktop';
-        var endpoint = 'https://firestore.googleapis.com/v1/projects/' + encodeURIComponent(pid) + '/databases/(default)/documents:commit?key=' + encodeURIComponent(key);
+        var endpoint = workerUrl + '/api/telemetry';
 
         function send(name, keepalive) {
           var s = seq++;
-          var d = { start_param: { stringValue: sourceTag } };
-          if (refHost) d.ref_host = { stringValue: refHost };
-          if (utmMed) d.utm_medium = { stringValue: utmMed };
+          var d = { start_param: sourceTag };
+          if (refHost) d.ref_host = refHost;
+          if (utmMed) d.utm_medium = utmMed;
           var body = JSON.stringify({
-            writes: [{
-              update: {
-                name: 'projects/' + pid + '/databases/(default)/documents/telemetry_batches/' + sid + '_' + s,
-                fields: {
-                  platform: { stringValue: 'telegram' },
-                  sessionId: { stringValue: sid },
-                  anonUserId: { stringValue: uid },
-                  buildVersion: { stringValue: 'play-landing' },
-                  deviceType: { stringValue: dev },
-                  lang: { stringValue: lang },
-                  clientPlatform: { stringValue: 'landing' },
-                  seq: { integerValue: String(s) },
-                  events: {
-                    arrayValue: {
-                      values: [{
-                        mapValue: {
-                          fields: {
-                            name: { stringValue: name },
-                            t: { integerValue: String(Math.max(0, Math.min(86400000, Date.now() - started))) },
-                            d: { mapValue: { fields: d } }
-                          }
-                        }
-                      }]
-                    }
-                  }
-                }
-              },
-              updateTransforms: [{ fieldPath: 'createdAt', setToServerValue: 'REQUEST_TIME' }],
-              currentDocument: { exists: false }
+            platform: 'telegram',
+            sessionId: sid,
+            anonUserId: uid,
+            buildVersion: 'play-landing',
+            deviceType: dev,
+            lang: lang,
+            clientPlatform: 'landing',
+            seq: s,
+            events: [{
+              name: name,
+              t: Math.max(0, Math.min(86400000, Date.now() - started)),
+              d: d
             }]
           });
           try {
-            fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: body, keepalive: !!keepalive }).catch(function () {});
+            fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: body, keepalive: !!keepalive }).catch(function () {});
           } catch (e) {}
         }
 
